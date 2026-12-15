@@ -9,10 +9,10 @@ man_p = ROOT / "content" / "fotos.yaml"
 man = yaml.safe_load(man_p.read_text(encoding="utf-8"))
 by_id = {str(v["id"]): k for k, v in man.items()}
 out = ROOT / "static" / "img" / "fotos"; out.mkdir(parents=True, exist_ok=True)
-FOCO = {}  # chave -> posição vertical do recorte (0 = topo, 0.5 = centro)
+FOCO = {"medicamento": 0.42, "idoso": 0.25, "falso-coletivo": 0.55, "faixa-etaria": 0.5, "reajuste": 0.5, "acao-contra-plano": 0.35}
 feitos = []
 for f in sorted(Path(sys.argv[1]).iterdir()):
-    m = re.search(r"(\d{5,})", f.name)
+    m = re.search(r"(\d{5,})\D*$", f.name)
     if not m or m.group(1) not in by_id: continue
     k = by_id[m.group(1)]
     im = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
