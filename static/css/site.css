@@ -350,3 +350,10 @@ aside .sticky{position:sticky;top:90px;display:grid;gap:16px}
 @media(max-width:1479px){.top .cta-top{display:none!important}}
 @media(min-width:900px) and (max-width:1399px){.brand img{height:54px}.top .wrap{gap:10px}}
 @media(min-width:900px) and (max-width:1179px){.nav>a[href*="acao-contra-plano-de-saude"]{display:none}.nav a,.nav .dd>button{font-size:.86rem;padding:8px 6px}}
+
+/* Página de notícia: conferência da fonte oficial */
+.conferir{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:22px 24px;margin:34px 0 10px}
+.conferir-t{font-family:var(--hf);font-size:1.2rem;color:var(--navy);margin:0 0 10px;font-weight:700}
+.conferir ul{list-style:none;padding:0;margin:0 0 16px}
+.conferir li{margin:4px 0}
+.conferir-n{font-size:.9rem;color:var(--muted);margin:14px 0 0}

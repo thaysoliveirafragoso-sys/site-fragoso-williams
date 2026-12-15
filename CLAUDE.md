@@ -10,7 +10,7 @@ Site estático gerado por `build.py` (Python + Jinja2 + Markdown) e publicado no
 - Cada página tem mensagem de WhatsApp própria (`wa_msg`, `wa_tema`) identificando o assunto.
 
 ## Estrutura
-- `content/areas/` páginas principais (nichos); `content/paginas/` institucionais; `content/dados.yaml` menus, FAQ, decisões; `config.yaml` telefone e IDs de medição (GA4, Google Ads, Pixel do Meta).
+- `content/areas/` páginas principais (nichos); `content/noticias/` uma página de explicação por notícia do Judiciário (só STJ e Tribunais de Justiça, com link oficial e processo no fim; `status: revisao` até aprovação; 9 por página na listagem); `content/paginas/` institucionais; `content/dados.yaml` menus, FAQ, decisões; `config.yaml` telefone e IDs de medição (GA4, Google Ads, Pixel do Meta).
 - `python3 build.py` gera `dist/`; `python3 preview.py` gera uma cópia com caminhos relativos para prévia.
 
 ## Imagens e textos

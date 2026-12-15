@@ -8,12 +8,13 @@
     </ol>
     <h1>{{ page.h1 }}</h1>
     {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
-    <p class="meta">{% if page.kind == "artigo" %}<span class="cat">{{ page.categoria }}</span> · {% endif %}Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · {% if page.kind == "artigo" %}Publicado{% else %}Atualizado{% endif %} em {{ page.date_human }}</p>
+    {% if page.kind == "noticia" %}<p class="meta"><span class="cat">{{ page.fonte }}</span> · Notícia de {{ page.data }} · Explicação por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }}</p>{% else %}
+    <p class="meta">{% if page.kind == "artigo" %}<span class="cat">{{ page.categoria }}</span> · {% endif %}Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · {% if page.kind == "artigo" %}Publicado{% else %}Atualizado{% endif %} em {{ page.date_human }}</p>{% endif %}
   </div>
 </section>
 <div class="wrap layout">
   <article class="prose">
-    {% if page.status == "revisao" %}<p class="draft">Rascunho em revisão: este artigo só será publicado após a aprovação da Dra. Thays.</p>{% endif %}
+    {% if page.status == "revisao" %}<p class="draft">Rascunho em revisão: esta página só será publicada após a aprovação da Dra. Thays.</p>{% endif %}
     {% if page.entenda %}<section class="entenda" aria-label="Entenda o caso"><p class="entenda-t">Entenda o caso</p>{{ page.entenda|safe }}</section>{% endif %}
     {% if page.imagem and not page.youtube and page.kind != "artigo" %}<figure class="page-fig">{{ m.foto(fotos, page.imagem, page.imagem_alt or "", true) }}<figcaption>Imagem ilustrativa. {{ m.credito(fotos, page.imagem) if fotos.get(page.imagem) and fotos[page.imagem].ok else "" }}</figcaption></figure>{% endif %}
     {% if page.kind == "artigo" and not page.youtube %}<div class="video-ph"><strong>Espaço do vídeo deste artigo</strong>O vídeo gravado sobre o tema entra aqui, logo no início da leitura.</div>{% endif %}
@@ -23,6 +24,23 @@
       <ol>{% for t in page.toc %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ol>
     </nav>{% endif %}
     {{ page.html|safe }}
+    {% if page.kind == "noticia" %}
+    <section class="conferir" aria-label="Conferir a notícia oficial">
+      <p class="conferir-t">Confira a fonte oficial</p>
+      <ul>
+        <li><strong>Tribunal:</strong> {{ page.tribunal }}</li>
+        {% if page.orgao %}<li><strong>Órgão julgador:</strong> {{ page.orgao }}</li>{% endif %}
+        {% if page.processo %}<li><strong>Processo:</strong> {{ page.processo }}</li>{% endif %}
+        <li><strong>Notícia publicada em:</strong> {{ page.data }}</li>
+      </ul>
+      <a class="btn btn-line" href="{{ page.url_fonte }}" target="_blank" rel="noopener">Ler a notícia completa no site do {{ page.fonte }} ↗</a>
+      <p class="conferir-n">A decisão vale para o caso julgado. Ela mostra como o tribunal tem interpretado o tema, mas o resultado de outro processo depende do contrato, dos documentos e das circunstâncias de cada beneficiário.</p>
+    </section>
+    {% endif %}
+    {% if page.noticias_rel %}
+    <h2 id="noticias-do-tema">{% if page.kind == "noticia" %}Outras decisões sobre o tema{% else %}Notícias do Judiciário sobre este tema{% endif %}</h2>
+    <ul class="art-list">{% for x in page.noticias_rel %}<li><a href="{{ x.url }}">{{ x.titulo }}</a><span>{{ x.fonte }} · {{ x.data }}</span></li>{% endfor %}</ul>
+    {% endif %}
     {% if page.artigos_rel %}
     <h2 id="artigos-do-tema">Artigos sobre este tema</h2>
     <ul class="art-list">{% for x in page.artigos_rel %}<li><a href="{{ x.url }}">{{ x.h1 }}</a><span>{{ x.date_human }}</span></li>{% endfor %}</ul>

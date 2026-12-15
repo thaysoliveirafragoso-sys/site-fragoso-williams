@@ -26,11 +26,12 @@
     </div>
     {% endfor %}
   {% elif page.template_extra == "decisoes" %}
+    {% if not noticias_lista %}<div class="em-construcao"><strong>Página em construção</strong>As primeiras notícias estão em revisão e serão publicadas em breve.</div>{% endif %}
     <div class="grid grid-3">
       {% for d in noticias_lista %}
-      <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
+      <a class="media-card" href="{{ d.url }}">
         {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
+        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
       </a>
       {% endfor %}
     </div>
@@ -41,7 +42,7 @@
       {% if pag.prox %}<a class="seta" href="{{ pag.prox }}" rel="next">Mais notícias →</a>{% endif %}
     </nav>
     {% endif %}
-    <p class="note">Os links levam às notícias publicadas nos sites oficiais do STJ e dos Tribunais de Justiça. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+    <p class="note">Cada notícia tem uma página com a explicação do caso e, ao final, o link para a publicação oficial do tribunal. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
   {% elif page.template_extra == "videos" %}
     {% if videos %}
     <div class="grid grid-3 videos">

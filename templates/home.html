@@ -127,6 +127,7 @@
   </div>
 </section>
 
+{% if decisions %}
 <section class="sec" id="noticias">
   <div class="wrap">
     <div class="sec-head">
@@ -136,15 +137,16 @@
     </div>
     <div class="grid grid-3">
       {% for d in decisions[:3] %}
-      <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
+      <a class="media-card" href="{{ d.url }}">
         {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ d.fonte }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
+        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
       </a>
       {% endfor %}
     </div>
     <p style="margin-top:22px"><a class="btn btn-line" href="/noticias-do-judiciario/">Ver todas as notícias</a></p>
   </div>
 </section>
+{% endif %}
 
 <section class="sec sec-alt" id="sinais">
   <div class="wrap">

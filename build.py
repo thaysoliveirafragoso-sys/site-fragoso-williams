@@ -111,7 +111,7 @@ def main():
     for k, f in fotos.items():
         f["ok"] = (ROOT / "static" / "img" / "fotos" / f"{k}-1200.webp").exists()
     common = dict(site=site, tracking=tracking, nav_groups=nav_groups, nav_main=data["nav_main"],
-                  year=today.year, build_id=build_id, decisions=data["decisoes"], fotos=fotos)
+                  year=today.year, build_id=build_id, decisions=[], fotos=fotos)
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -167,7 +167,7 @@ def main():
                     resumo=md(a["resumo"]) if a.get("resumo") else "",
                     entenda=md(a["entenda"]) if a.get("entenda") else "",
                     related_pages=[by_slug[s] for s in a.get("relacionados", []) if s in by_slug])
-        art = {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"],
+        art = {"@context": "https://schema.org", "@type": "NewsArticle" if kind == "noticia" else "Article", "headline": a["h1"],
                "description": a["description"], "inLanguage": "pt-BR",
                "datePublished": a.get("publicado", d).isoformat() if hasattr(a.get("publicado", d), "isoformat") else str(a.get("publicado")),
                "dateModified": d.isoformat(), "author": {"@id": person["@id"]},
@@ -195,12 +195,37 @@ def main():
             artigos.append(meta)
     artigos.sort(key=lambda x: str(x.get("publicado")), reverse=True)
 
+    # Notícias do Judiciário: cada uma tem página própria de explicação
+    noticias = []
+    for p in sorted((ROOT / "content" / "noticias").glob("*.md")):
+        meta, body = read_md(p)
+        status = meta.get("status", "rascunho")
+        if status == "publicado" or (PREVIEW and status == "revisao"):
+            meta["url"] = f"/noticias-do-judiciario/{meta['slug']}/"
+            meta["body"] = body
+            d = meta["data_iso"]
+            if isinstance(d, str):
+                d = dt.date.fromisoformat(d)
+            meta["data_iso"] = d
+            meta.setdefault("atualizado", d)
+            meta.setdefault("publicado", d)
+            meta.setdefault("imagem", meta.get("img"))
+            meta["area_page"] = by_slug.get(meta.get("area"))
+            noticias.append(meta)
+    noticias.sort(key=lambda x: x["data_iso"], reverse=True)
+    common["decisions"] = noticias
+
     for a in areas:
         a["artigos_rel"] = [x for x in artigos if x.get("area") == a["slug"]]
+        a["noticias_rel"] = [x for x in noticias if x.get("area") == a["slug"]][:4]
         build_article(a, "area", crumbs(("Áreas de atuação", "/areas-de-atuacao/"), (a["menu"], a["url"])))
     for a in artigos:
         a.setdefault("relacionados", [a["area"]] if a.get("area") else [])
         build_article(a, "artigo", crumbs(("Artigos", "/artigos/"), (a["h1"][:40] + "…", a["url"])))
+    for a in noticias:
+        a.setdefault("relacionados", [a["area"]] if a.get("area") else [])
+        a["noticias_rel"] = [x for x in noticias if x.get("area") == a.get("area") and x is not a][:3]
+        build_article(a, "noticia", crumbs(("Notícias do Judiciário", "/noticias-do-judiciario/"), (a["h1"][:40] + "…", a["url"])))
 
     # Páginas institucionais
     for p in sorted((ROOT / "content" / "paginas").glob("*.md")):
@@ -237,7 +262,7 @@ def main():
         if meta.get("template_extra") == "decisoes":
             # Notícias em páginas de 9, da mais recente para a mais antiga
             por = 9
-            lista = data["decisoes"]
+            lista = noticias
             total = max(1, -(-len(lista) // por))
             def purl(n):
                 return url if n == 1 else f"{url}pagina/{n}/"
