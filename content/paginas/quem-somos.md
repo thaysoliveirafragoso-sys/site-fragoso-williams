@@ -11,7 +11,7 @@ palavras_chave: ["thays fragoso williams", "fragoso williams advocacia", "advoga
 ---
 Thays Fragoso Williams é advogada, inscrita na OAB de Pernambuco sob o nº 59.801, e dedica sua atuação exclusivamente ao Direito da Saúde. Não mantém atuação paralela em outras áreas. O trabalho do escritório gira em torno de contratos de plano de saúde, mensalidades que mudaram de valor sem explicação clara, negativas de tratamento e famílias que precisam entender o que ainda podem fazer.
 
-A dedicação exclusiva tem uma razão prática. As regras dos planos de saúde mudam com frequência: a ANS edita novas resoluções, o STJ e o STF firmam entendimentos e cada operadora redige seus contratos de um jeito. Acompanhar esse movimento de perto é o que permite analisar cada caso com segurança e explicar, com clareza, o que pode e o que não pode ser questionado.
+A dedicação exclusiva é uma exigência da própria área. O Direito da Saúde Suplementar muda o tempo todo: o STJ fixa teses em recursos repetitivos que passam a orientar todos os tribunais do país, o STF julga temas de repercussão geral que alcançam milhões de contratos, os Tribunais de Justiça estaduais consolidam entendimentos próprios e a ANS publica novas resoluções normativas sobre reajuste, cobertura, atendimento e cancelamento. Acompanhar essas mudanças de perto, decisão a decisão e norma a norma, é o que permite analisar cada caso com base no entendimento vigente e explicar, com clareza, o que pode e o que não pode ser questionado.
 
 A Fragoso Williams Advocacia da Saúde nasceu dessa escolha: um escritório voltado somente à defesa de beneficiários de planos de saúde, com atendimento on-line para todo o Brasil.
 

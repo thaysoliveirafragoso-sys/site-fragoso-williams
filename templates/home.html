@@ -104,7 +104,6 @@
   </div>
 </section>
 
-{% if artigos_home %}
 <section class="sec sec-alt" id="artigos">
   <div class="wrap">
     <div class="sec-head">
@@ -112,6 +111,7 @@
       <h2>Artigos do escritório</h2>
       <p>Textos escritos pela advogada a partir de decisões e normas recentes, com explicação do que muda na prática para quem tem plano de saúde.</p>
     </div>
+    {% if artigos_home %}
     <div class="grid grid-3">
       {% for a in artigos_home %}
       <a class="media-card" href="{{ a.url }}">
@@ -121,9 +121,11 @@
       {% endfor %}
     </div>
     <p style="margin-top:22px"><a class="btn btn-line" href="/artigos/">Ver todos os artigos</a></p>
+    {% else %}
+    <div class="em-construcao"><strong>Seção em construção</strong>Os primeiros artigos do escritório estão sendo preparados e serão publicados em breve.</div>
+    {% endif %}
   </div>
 </section>
-{% endif %}
 
 <section class="sec" id="noticias">
   <div class="wrap">

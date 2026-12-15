@@ -4,6 +4,7 @@ grupos:
   - "Dependentes e cancelamento"
 
 nav_main:
+  - {label: "Ação contra plano de saúde", url: "/acao-contra-plano-de-saude/"}
   - {label: "Artigos", url: "/artigos/"}
   - {label: "Notícias do Judiciário", url: "/noticias-do-judiciario/"}
   - {label: "Quem somos", url: "/quem-somos/"}

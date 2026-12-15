@@ -326,3 +326,10 @@ aside .sticky{position:sticky;top:90px;display:grid;gap:16px}
 .chips a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.92rem}
 .lead-muted{color:var(--muted);font-size:1.05rem}
 .btn-wa,.wa-float{font-weight:800}
+.em-construcao{background:#fff;border:2px dashed var(--line);border-radius:16px;padding:28px 24px;text-align:center;color:var(--muted);max-width:720px;margin:0 auto}
+.em-construcao strong{display:block;margin-bottom:6px;color:var(--navy);font-family:var(--hf);font-size:1.25rem}
+@media(min-width:900px) and (max-width:1179px){.nav a,.nav .dd>button{font-size:.88rem;padding:8px 7px}}
+.nav a,.nav .dd>button{white-space:nowrap}
+.top .cta-top{white-space:nowrap}
+@media(min-width:1180px){.nav a,.nav .dd>button{font-size:.92rem;padding:8px 8px}.top .cta-top{padding:10px 14px;font-size:.78rem}}
+@media(max-width:1299px){.top .cta-top{display:none!important}}
