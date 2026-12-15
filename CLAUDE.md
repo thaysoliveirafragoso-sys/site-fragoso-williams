@@ -12,3 +12,8 @@ Site estático gerado por `build.py` (Python + Jinja2 + Markdown) e publicado no
 ## Estrutura
 - `content/areas/` páginas principais (nichos); `content/paginas/` institucionais; `content/dados.yaml` menus, FAQ, decisões; `config.yaml` telefone e IDs de medição (GA4, Google Ads, Pixel do Meta).
 - `python3 build.py` gera `dist/`; `python3 preview.py` gera uma cópia com caminhos relativos para prévia.
+
+## Imagens e textos
+- Imagens: só fotos reais de bancos gratuitos, com crédito ao fotógrafo, registradas em `content/fotos.yaml` e processadas por `tools/fotos.py`. Não usar ícones ou vetores como capa.
+- Páginas-artigo começam com a tarja "Entenda o caso" (`entenda:`). Não usar "Resumo rápido" nem copiar estrutura ou textos de outros escritórios.
+- Fonte dos títulos: variável `--hf` em `static/css/site.css` (opções comparadas em `tools/opcoes_fonte.html`).

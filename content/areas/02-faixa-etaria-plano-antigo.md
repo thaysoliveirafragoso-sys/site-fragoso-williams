@@ -11,11 +11,10 @@ title: "Reajuste por faixa etária em plano antigo (antes de 1999) | Fragoso Wil
 description: "Plano de saúde antigo, contratado antes de 1999, com aumento por idade? Veja o que dizem a Lei 9.656, o Estatuto da Pessoa Idosa, o STJ e o STF."
 h1: "Reajuste por faixa etária em plano de saúde antigo: o que pode ser questionado"
 lead: "Planos contratados antes de 1999 e nunca adaptados à Lei dos Planos de Saúde seguem regras próprias. Mesmo assim, aumentos por idade muito elevados ou aplicados a beneficiários idosos podem ser analisados."
-resumo: |
-  - Plano “antigo” é o contratado **antes de 2 de janeiro de 1999** e **não adaptado** à Lei 9.656/1998.
-  - Nesses contratos, o STJ entende que se observa o que foi previsto no contrato, mas a cláusula precisa ser **clara** e os percentuais **não podem ser desarrazoados**.
-  - A aplicação do **Estatuto da Pessoa Idosa** a contratos firmados antes de 2004 está em julgamento no **STF** (Tema 381 e ADC 90).
-  - Cada contrato antigo tem redação própria, por isso a **análise individual** é indispensável.
+entenda: |
+  Você tem o mesmo plano de saúde há décadas, contratado antes de 1999. Ao mudar de faixa de idade, muitas vezes já depois dos 60 anos, a mensalidade deu um salto. A operadora diz que o aumento está no contrato e que as regras novas não valem para planos antigos.
+
+  Esta página explica o que vale para esses contratos, o que o STJ já decidiu, em que ponto está o julgamento no STF e quando o aumento pode ser questionado.
 wa_msg: "Olá! Tenho um plano de saúde antigo (contratado antes de 1999) e recebi um reajuste por mudança de idade. Gostaria de uma análise."
 wa_tema: "faixa-etaria-plano-antigo"
 cta_mid_title: "O seu plano é anterior a 1999?"
@@ -44,45 +43,74 @@ fontes:
   - t: "STF – Discussão sobre o Estatuto da Pessoa Idosa nos planos de saúde deve ter solução conjunta"
     u: "https://noticias.stf.jus.br/postsnoticias/discussao-no-stf-sobre-aplicacao-do-estatuto-da-pessoa-idosa-a-planos-de-saude-deve-ter-solucao-conjunta/"
 ---
-## O que é um plano de saúde antigo
+Os planos antigos guardam uma contradição. São os contratos de pessoas que estão há mais tempo no plano, quase sempre idosas, e são justamente os que menos se beneficiaram das proteções criadas pela lei de 1998 e pelo Estatuto da Pessoa Idosa. Mesmo assim, “plano antigo” não significa ausência de limites.
 
-A Lei 9.656/1998 passou a valer para os contratos firmados a partir de 2 de janeiro de 1999. Os planos assinados antes dessa data, e que nunca foram adaptados à nova lei, são chamados de **planos antigos** ou **não regulamentados**.
+## O que é um plano de saúde antigo?
 
-Esses contratos têm regras próprias de cobertura e de reajuste, escritas no próprio contrato. Por isso, muitos beneficiários com décadas de plano ainda recebem aumentos por mudança de idade em percentuais que não seriam admitidos nos contratos mais novos.
+É o contrato assinado **antes de 2 de janeiro de 1999** e que nunca foi adaptado à Lei 9.656/1998. Também é chamado de plano “não regulamentado”.
 
-## O que o STJ diz sobre o aumento por idade nos contratos antigos
+A lei de 1998 passou a valer para os contratos firmados a partir da sua vigência. Os anteriores continuam regidos, em grande parte, pelo que está escrito no próprio contrato. Para saber se o seu plano é antigo, confira a data de contratação no contrato ou na carteirinha e verifique se você já assinou algum termo de **adaptação** ou **migração**.
 
-No julgamento do **Tema 952**, o STJ definiu que o reajuste por mudança de faixa etária é válido quando:
+## O plano antigo pode reajustar por idade?
 
-1. está **previsto no contrato** de forma clara, com as faixas e os percentuais;
-2. respeita as **normas aplicáveis** ao contrato;
-3. não aplica **percentuais desarrazoados ou aleatórios** que onerem excessivamente o consumidor ou discriminem o idoso.
+Pode, se o contrato prever, mas com limites. O aumento por mudança de faixa etária precisa estar previsto de forma clara e não pode ser desarrazoado.
 
-Para os contratos antigos não adaptados, o tribunal indicou que se observa o que foi pactuado, mas isso **não autoriza** qualquer percentual: aumentos concentrados nas últimas faixas, sem base técnica, podem ser considerados abusivos.
+Ao julgar o **Tema 952**, o STJ fixou que o reajuste por idade é válido quando:
 
-## E o Estatuto da Pessoa Idosa?
+1. está **previsto no contrato**, com as faixas e os percentuais;
+2. respeita as **normas aplicáveis** àquele contrato;
+3. não aplica **percentuais desarrazoados ou aleatórios** que, sem base atuarial, onerem excessivamente o consumidor ou discriminem o idoso.
 
-O Estatuto da Pessoa Idosa (Lei 10.741/2003) proíbe a cobrança de valores diferenciados em razão da idade nos planos de saúde. A dúvida é se essa proteção alcança os contratos firmados **antes** de 2004.
+Para os contratos antigos não adaptados, o tribunal indicou que se observa o que foi pactuado, mas isso não autoriza qualquer percentual. Aumentos concentrados nas últimas faixas, sem justificativa técnica, continuam sujeitos ao controle de abusividade pelo Código de Defesa do Consumidor.
 
-O tema está no **Supremo Tribunal Federal**, no Tema 381 de repercussão geral, em conjunto com a ADC 90. Houve maioria de votos pela aplicação do Estatuto quando a pessoa ingressa na faixa protegida depois da vigência da lei, mas o resultado ainda depende do desfecho conjunto das duas ações. Por isso, cada caso precisa considerar o estágio atual do julgamento.
+## E o Estatuto da Pessoa Idosa vale para o meu contrato?
+
+Essa é a grande questão em aberto. O Estatuto da Pessoa Idosa (Lei 10.741/2003) proíbe a cobrança de valores diferenciados em razão da idade nos planos de saúde. A dúvida é se essa proteção alcança contratos assinados **antes** da sua vigência, em 2004.
+
+O tema está no **Supremo Tribunal Federal**, em dois processos: o Recurso Extraordinário 630.852 (Tema 381 da repercussão geral) e a Ação Declaratória de Constitucionalidade 90. Em outubro de 2025, formou-se maioria no Tema 381 pela aplicação do Estatuto, mas o resultado não foi proclamado, à espera da ADC 90. Em **1º de outubro de 2026**, ao retomar a ADC 90, o Supremo suspendeu a discussão e enviou as duas ações ao seu Núcleo de Solução Consensual de Conflitos, para buscar uma solução conjunta.
+
+Até a conclusão, não há uma resposta definitiva do STF. Isso não impede a discussão do reajuste com base no contrato, no Tema 952 e no controle de abusividade, mas torna a análise individual ainda mais importante.
 
 [[CTA]]
 
-## Quando vale pedir uma análise
+## Quando o aumento pode ser questionado?
 
-- O contrato é anterior a 1999 e nunca foi adaptado.
-- A mensalidade teve um aumento expressivo ao mudar de faixa etária.
-- O reajuste ocorreu depois dos 60 anos de idade.
-- O contrato não traz uma tabela clara de faixas e percentuais.
-- A operadora ofereceu “adaptação” ou “migração” com aumento de preço e você não sabe se vale a pena.
+Alguns sinais costumam indicar que vale a pena examinar o contrato:
 
-## Documentos que ajudam
+- a mensalidade teve um aumento expressivo ao mudar de faixa etária;
+- o reajuste aconteceu depois dos 60 anos de idade;
+- o contrato não traz uma tabela clara de faixas e percentuais;
+- o percentual da última faixa é muito maior do que os das faixas anteriores;
+- a operadora ofereceu “adaptação” ou “migração” com aumento de preço.
+
+## Devo aceitar a adaptação ou a migração?
+
+Depende do caso, e vale entender antes de assinar. A adaptação traz as coberturas da lei atual, mas também muda o preço e as regras de reajuste. Em alguns contratos, aceitar significa abrir mão de uma discussão que poderia ser favorável. Em outros, a adaptação compensa. Não existe resposta única.
+
+## O que pode ser pedido numa ação?
+
+- A **revisão ou o afastamento** do percentual de reajuste por idade considerado abusivo.
+- O **recálculo** da mensalidade atual sem esse aumento.
+- A **devolução** do que foi pago a mais, em regra nos três anos anteriores ao início da ação (Tema 610 do STJ).
+- Quando a mensalidade compromete a permanência no plano, um **pedido de liminar** para que o valor recalculado seja aplicado desde o início do processo.
+
+Beneficiários com 60 anos ou mais têm **prioridade na tramitação** do processo, mediante prova da idade.
+
+## O que a operadora costuma alegar, e o que se responde
+
+**“O contrato é anterior à lei e o reajuste está previsto.”** A previsão contratual é o ponto de partida, não um cheque em branco. O percentual continua sujeito ao controle de abusividade.
+
+**“O Estatuto da Pessoa Idosa não se aplica.”** A questão ainda está pendente no STF, com maioria já formada no Tema 381 pela aplicação do Estatuto. Enquanto não há decisão final, cada caso deve considerar o estágio do julgamento.
+
+**“O idoso usa mais o plano.”** O custo maior com a idade justifica faixas etárias, mas não um aumento que, na prática, expulsa o idoso do contrato.
+
+## Quais documentos separar?
 
 - Contrato original e eventuais aditivos.
 - Boletos ou extratos antes e depois do aumento.
-- Comunicados da operadora sobre reajustes e propostas de adaptação.
+- Comunicados da operadora sobre reajustes e propostas de adaptação ou migração.
 - Documento que comprove a data de entrada no plano.
 
-## Como funciona o atendimento
+## Como é o atendimento
 
-Pelo WhatsApp, você informa a operadora, o ano de contratação, a idade de cada beneficiário e o valor atual da mensalidade. Com o contrato e o histórico de valores, a cláusula de reajuste é analisada e você recebe a explicação do cenário e dos riscos antes de qualquer decisão.
+Pelo WhatsApp, você me informa a operadora, o ano de contratação, a idade de cada beneficiário e o valor atual da mensalidade. Com o contrato e o histórico de valores, examino a cláusula de reajuste, refaço a conta e explico o que pode ser questionado, considerando o estágio atual do julgamento no STF.

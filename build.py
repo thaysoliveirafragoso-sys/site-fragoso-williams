@@ -107,8 +107,11 @@ def main():
     for gname in data["grupos"]:
         nav_groups.append({"name": gname, "pages": [a for a in areas if a["grupo_nome"] == gname]})
 
+    fotos = yaml.safe_load((ROOT / "content" / "fotos.yaml").read_text(encoding="utf-8")) or {}
+    for k, f in fotos.items():
+        f["ok"] = (ROOT / "static" / "img" / "fotos" / f"{k}-1200.webp").exists()
     common = dict(site=site, tracking=tracking, nav_groups=nav_groups, nav_main=data["nav_main"],
-                  year=today.year, build_id=build_id, decisions=data["decisoes"])
+                  year=today.year, build_id=build_id, decisions=data["decisoes"], fotos=fotos)
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -145,7 +148,7 @@ def main():
 
     def build_article(a, kind, cr):
         h = md(a["body"])
-        cta = ('<div class="cta-band"><div><h3>{t}</h3><p>{p}</p></div>'
+        cta = ('<div class="cta-mid"><div><h3>{t}</h3><p>{p}</p></div>'
                '<a class="btn btn-wa" href="https://wa.me/{ph}?text={msg}" target="_blank" rel="noopener" '
                'data-wa="{tema}" data-pos="meio">{icon}<span>Falar no WhatsApp</span></a></div>')
         icon = env.get_template("macros.html").module.wa_icon()
@@ -162,6 +165,7 @@ def main():
         page = dict(a, kind=kind, html=h, toc=toc, faq=prep_faq(a.get("faq")), crumbs=cr,
                     date_human=data_br(d), lastmod=d.isoformat(),
                     resumo=md(a["resumo"]) if a.get("resumo") else "",
+                    entenda=md(a["entenda"]) if a.get("entenda") else "",
                     related_pages=[by_slug[s] for s in a.get("relacionados", []) if s in by_slug])
         art = {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"],
                "description": a["description"], "inLanguage": "pt-BR",
@@ -202,7 +206,7 @@ def main():
                         "url": site["url"] + "/", "inLanguage": "pt-BR"}, faq_schema(faq_home)]
             alert = [dict(r, url=by_slug[r["area"]]["url"]) for r in data["alertas"]]
             write("/", "home.html", page, schemas,
-                  extra=dict(faq_home=faq_home, alert_rows=alert, bio_short=data["bio_curta"]),
+                  extra=dict(faq_home=faq_home, alert_rows=alert, bio_short=data["bio_curta"], bio_short_html=md(data["bio_curta"])),
                   keywords="advogado plano de saude advogada")
             continue
         cr = crumbs((meta["menu"], url))

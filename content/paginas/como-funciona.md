@@ -4,35 +4,34 @@ menu: "Como funciona"
 title: "Como funciona o atendimento | Fragoso Williams Advocacia da Saúde"
 description: "Como funciona o atendimento on-line da Fragoso Williams: contato pelo WhatsApp, envio de documentos, análise do contrato, proposta por escrito e acompanhamento."
 h1: "Como funciona o atendimento"
-lead: "Atendimento on-line para todo o Brasil, com etapas claras do primeiro contato ao acompanhamento do processo."
+lead: "Atendimento on-line para todo o Brasil, conduzido diretamente pela advogada, do primeiro contato ao fim do processo."
 palavras_chave: ["atendimento online advogado plano de saude", "como contratar advogado plano de saude"]
 ---
-## 1. Primeiro contato pelo WhatsApp
 
-Você clica no botão de WhatsApp da página que corresponde ao seu caso. A mensagem já chega identificando o assunto. Em seguida, pedimos algumas informações rápidas:
+## Tudo começa com uma conversa
+
+Você clica no botão de WhatsApp da página que tem a ver com o seu caso, e a mensagem já chega dizendo o assunto. A partir daí, eu pergunto o essencial para entender a situação:
 
 - qual é a operadora do plano;
 - quando o plano foi contratado;
 - quantas pessoas estão no plano;
-- qual é o valor atual da mensalidade;
-- se você tem o histórico de boletos ou comunicados.
+- quanto você paga hoje;
+- se você tem os boletos, os comunicados de reajuste ou a negativa por escrito.
 
-## 2. Envio de documentos
+Não precisa ter tudo em mãos nesse momento. Se faltar algum documento, eu explico onde conseguir.
 
-Você recebe a lista de documentos específica para a sua situação: contrato, boletos, comunicados de reajuste, negativa por escrito ou relatório médico, conforme o caso. Os documentos são tratados com sigilo profissional.
+## Eu leio os seus documentos
 
-## 3. Análise individual
+Cada tipo de caso pede uma leitura diferente. Num reajuste, eu refaço a conta do que foi cobrado ao longo dos anos e comparo com o índice ou a regra que deveria ter sido aplicada. Numa negativa, examino o relatório médico, a recusa da operadora e o contrato. Os documentos ficam protegidos pelo sigilo profissional.
 
-O contrato e o histórico de cobranças são analisados à luz da Lei dos Planos de Saúde, das normas da ANS e da jurisprudência. Nos casos de reajuste, o histórico de valores é recalculado.
+## Você recebe uma resposta clara
 
-## 4. Explicação e proposta
+Depois da análise, explico o que encontrei em linguagem simples: se há fundamento para questionar, qual seria o caminho, quanto tempo costuma levar, quais são os custos e os riscos. Se não valer a pena entrar com uma ação, eu digo. Se valer, as condições do meu trabalho são apresentadas **por escrito**, antes de qualquer contratação.
 
-Você recebe a explicação do cenário: o que pode ser questionado, quais são os riscos e qual estratégia faz sentido. Se houver medida a tomar, as condições de honorários são apresentadas **por escrito**, antes de qualquer contratação.
+## Durante o processo
 
-## 5. Contratação e acompanhamento
+Com o contrato de honorários assinado digitalmente, preparo a ação. Você acompanha cada etapa e fala diretamente comigo. Sempre que houver uma decisão importante, você recebe uma explicação do que ela significa na prática.
 
-Com o contrato de honorários assinado digitalmente, a ação é preparada. Você acompanha cada etapa do processo, com explicações em linguagem simples sempre que houver uma decisão importante.
+## Casos urgentes
 
-## Urgências
-
-Negativas de tratamento, cancelamentos com pessoa em tratamento e exclusão de dependentes podem exigir pedido de liminar. Nesses casos, informe a urgência logo na primeira mensagem.
+Tratamento negado, plano cancelado com alguém em tratamento ou dependente excluído podem exigir pedido de liminar. Nesses casos, diga logo na primeira mensagem que é urgente, para que o seu caso seja analisado primeiro.

@@ -29,18 +29,23 @@
     <div class="grid grid-3">
       {% for d in decisions %}
       <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
-        <img src="/img/ilu/{{ d.img }}.webp" alt="" width="1200" height="675" loading="lazy">
-        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span></div>
+        {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
+        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
       </a>
       {% endfor %}
     </div>
-    <p class="note">Os links levam às páginas oficiais dos tribunais e da ANS. As imagens são ilustrações. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+    <p class="note">Os links levam às páginas oficiais dos tribunais e da ANS. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
   {% elif page.template_extra == "faq" %}
     <div class="read faq">
       {% for g in faq_groups %}
       <h2 id="{{ g.id }}">{{ g.name }}</h2>
       {% for f in g["itens"] %}<details><summary>{{ f.q }}</summary><div>{{ f.a_html|safe }}</div></details>{% endfor %}
       {% endfor %}
+    </div>
+  {% elif page.foto %}
+    <div class="about sobre">
+      <picture><source type="image/webp" srcset="/img/{{ page.foto }}-480.webp 480w, /img/{{ page.foto }}-900.webp 900w" sizes="(min-width:900px) 420px, 100vw"><img src="/img/{{ page.foto }}-900.jpg" alt="{{ page.foto_alt }}" width="600" height="900"></picture>
+      <div class="prose">{{ page.html|safe }}</div>
     </div>
   {% else %}
     <div class="prose">{{ page.html|safe }}</div>

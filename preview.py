@@ -28,3 +28,6 @@ b = json.loads((dst/"busca.json").read_text())
 for x in b: x["u"] = x["u"].lstrip("/") + ("index.html" if x["u"].endswith("/") else "")
 (dst/"busca.json").write_text(json.dumps(b, ensure_ascii=False))
 print("ok")
+# página auxiliar só da prévia: comparação de fontes
+(dst / "opcoes-de-fonte").mkdir(exist_ok=True)
+shutil.copy("tools/opcoes_fonte.html", dst / "opcoes-de-fonte" / "index.html")

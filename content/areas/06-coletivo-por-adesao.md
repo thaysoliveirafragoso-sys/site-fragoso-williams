@@ -11,11 +11,10 @@ title: "Reajuste em plano coletivo por adesão: quando é abusivo | Fragoso Will
 description: "Plano coletivo por adesão (associação, sindicato ou administradora) com reajuste alto? Entenda sinistralidade, VCMH, o dever de transparência e quando revisar."
 h1: "Reajuste em plano coletivo por adesão: o que a operadora precisa demonstrar"
 lead: "Nos planos contratados por meio de associações, sindicatos, conselhos de classe ou administradoras de benefícios, o reajuste anual não segue o teto da ANS. Ainda assim, ele precisa ser justificado."
-resumo: |
-  - Plano **coletivo por adesão** é o contratado por meio de uma **entidade** (associação, sindicato, conselho de classe) e, muitas vezes, de uma **administradora de benefícios**.
-  - O reajuste anual é **negociado**, não fica limitado ao índice da ANS para planos individuais.
-  - Mesmo assim, reajustes por **sinistralidade** e **VCMH** precisam ser **demonstrados** com base técnica; aumentos sem justificativa podem ser revistos.
-  - Reajustes por **faixa etária** seguem os mesmos critérios dos planos individuais (Tema 1.016 do STJ).
+entenda: |
+  Você contratou o plano de saúde por meio de uma associação, sindicato ou entidade de classe, quase sempre com uma administradora de benefícios no meio do caminho. Todo ano chega uma carta com um reajuste alto, justificado por “sinistralidade” ou “aumento dos custos médicos”, sem nenhuma conta que mostre de onde saiu o número.
+
+  Esta página explica como funciona o reajuste desses planos, o que a operadora precisa demonstrar e quando o aumento pode ser revisto.
 wa_msg: "Olá! Tenho um plano de saúde coletivo por adesão (por associação ou administradora) e gostaria de uma análise do reajuste."
 wa_tema: "coletivo-por-adesao"
 cta_mid_title: "O seu plano é por adesão?"
@@ -42,28 +41,55 @@ fontes:
   - t: "ANS – Cartilha de reajuste de mensalidade (2025)"
     u: "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_reajuste_de_mensalidade_2025.pdf"
 ---
-## O que é plano coletivo por adesão
+O plano coletivo por adesão virou, para muitas famílias e profissionais, a única opção disponível, porque os planos individuais quase desapareceram das prateleiras. O preço inicial costuma ser atraente. O problema aparece nos reajustes dos anos seguintes.
 
-O plano **coletivo por adesão** é aquele contratado por meio de uma **pessoa jurídica de caráter profissional, classista ou setorial**: associações, sindicatos, conselhos e entidades de classe. Muitas vezes há também uma **administradora de benefícios**, que intermedeia a relação entre a entidade, a operadora e os beneficiários.
+## O que é plano coletivo por adesão?
 
-É uma forma comum de contratação para profissionais liberais, servidores e famílias que não encontram plano individual à venda.
+É o plano contratado por meio de uma **pessoa jurídica de caráter profissional, classista ou setorial**: associações, sindicatos, conselhos profissionais e entidades de classe. O beneficiário adere ao contrato por causa do seu vínculo com essa entidade.
 
-## Como funciona o reajuste anual
+Muitas vezes existe também uma **administradora de benefícios**, que intermedeia a relação entre a entidade, a operadora e os beneficiários, cuidando da cobrança e da comunicação dos reajustes.
 
-Nesses contratos, o reajuste anual **não fica limitado ao índice da ANS** para planos individuais. O percentual é negociado entre a operadora e a entidade contratante e costuma ser justificado por:
+## Por que o reajuste é tão alto?
 
-- **sinistralidade**: aumento da utilização do plano pelo grupo;
-- **VCMH**: variação dos custos médico-hospitalares.
+Porque, nos planos coletivos, o reajuste anual **não fica limitado ao índice da ANS** para planos individuais (5,11% no ciclo de maio de 2026 a abril de 2027). O percentual é negociado entre a operadora e a entidade contratante e costuma ser justificado por dois fatores:
 
-Na prática, o beneficiário recebe apenas o percentual final, sem acesso ao cálculo. É aí que surgem os questionamentos.
+- **sinistralidade**: a relação entre o que a operadora gastou com o grupo e o que recebeu em mensalidades;
+- **VCMH**: a variação dos custos médico-hospitalares.
 
-## Quando o reajuste pode ser revisto
+Na prática, o beneficiário recebe apenas o percentual final. A negociação acontece entre empresas, e quem paga não participa dela nem tem acesso aos números.
 
-Os tribunais têm entendido que reajustes por sinistralidade e VCMH **precisam ser demonstrados** com dados claros e base técnica. Aumentos aplicados sem essa demonstração, ou desproporcionais ao que foi justificado, podem ser revistos, com recálculo da mensalidade e devolução das diferenças.
+## Quando o reajuste pode ser revisto?
 
-Os **reajustes por idade** também se aplicam aos planos coletivos e seguem os mesmos critérios dos planos individuais: previsão contratual, respeito às normas da ANS e percentuais razoáveis (Tema 1.016 do STJ).
+Quando a operadora não demonstra, com dados claros e base técnica, que o aumento era necessário e proporcional.
+
+Os tribunais têm entendido que reajustes por sinistralidade e VCMH não podem ser uma caixa-preta. Cabe à operadora, que detém as informações, comprovar o cálculo. Quando essa demonstração não vem, ou quando o percentual aplicado é desproporcional ao que foi justificado, o reajuste pode ser afastado e substituído por um índice de referência, normalmente o da ANS para planos individuais.
+
+Os **reajustes por idade** também valem para os planos coletivos e seguem os mesmos critérios dos individuais: previsão contratual, respeito às normas da ANS e percentuais razoáveis (Tema 1.016 do STJ).
 
 [[CTA]]
+
+## O que pode ser pedido numa ação?
+
+- O **afastamento dos reajustes** não demonstrados e a sua substituição por um índice de referência.
+- O **recálculo** da mensalidade atual.
+- A **devolução** do que foi pago a mais, em regra nos três anos anteriores ao início da ação (Tema 610 do STJ).
+- Quando a mensalidade compromete a permanência no plano, **pedido de liminar** para aplicar desde logo o valor recalculado.
+
+## A administradora de benefícios também responde?
+
+Conforme o caso, sim. As administradoras integram a cadeia de fornecimento do serviço, participam da cobrança e da comunicação dos reajustes e, por isso, podem responder junto com a operadora. A análise do contrato define quem deve integrar a ação.
+
+## Vale pedir a memória de cálculo antes?
+
+Vale. É recomendável pedir **por escrito**, à administradora e à operadora, a demonstração do cálculo do reajuste. A resposta, ou a falta dela, é um documento importante. Se a resposta trouxer apenas frases genéricas, isso também ajuda a mostrar que o aumento não foi demonstrado.
+
+## O que a operadora costuma alegar, e o que se responde
+
+**“A ANS não limita o reajuste dos planos coletivos.”** É verdade que não há teto, mas isso não autoriza percentuais sem demonstração. A falta de teto não dispensa transparência.
+
+**“O percentual foi negociado com a entidade.”** O beneficiário não participou da negociação e é quem paga. Ele tem o direito de saber como o número foi calculado.
+
+**“O grupo usou muito o plano.”** A sinistralidade precisa ser comprovada com dados do próprio grupo, e não apenas afirmada.
 
 ## Sinais de alerta
 
@@ -72,13 +98,13 @@ Os **reajustes por idade** também se aplicam aos planos coletivos e seguem os m
 - Aumento por idade concentrado na faixa dos 59 anos.
 - Troca de administradora ou de operadora acompanhada de aumento expressivo.
 
-## Documentos que ajudam
+## Quais documentos separar?
 
 - Contrato ou proposta de adesão e comprovante de vínculo com a entidade.
 - Boletos dos últimos anos.
 - Comunicados de reajuste da administradora ou da operadora.
-- Pedido de memória de cálculo e a resposta recebida.
+- Pedido de memória de cálculo e a resposta recebida, se houver.
 
-## Como funciona o atendimento
+## Como é o atendimento
 
-Pelo WhatsApp, você informa a operadora, a administradora, o ano de contratação, quantas pessoas estão no plano e o valor atual. Com os documentos, os reajustes são analisados e você recebe a explicação do cenário, das possibilidades e dos riscos antes de decidir.
+Pelo WhatsApp, você me informa a operadora, a administradora, o ano de contratação, quantas pessoas estão no plano e o valor atual. Com os documentos, comparo os reajustes aplicados com os índices de referência e explico a diferença estimada, os caminhos possíveis e os riscos antes de você decidir.

@@ -6,7 +6,7 @@
     <span class="kicker">Fragoso Williams · Advocacia da Saúde</span>
     <h1>Advogada especialista em <em>plano de saúde</em></h1>
     <p class="sub">Atendimento jurídico em todo o Brasil.</p>
-    <p class="lead">Atuação ética e especializada em Direito da Saúde, com atendimento digital em âmbito nacional: reajustes abusivos, negativas de tratamento, cirurgia e medicamento, dependentes e cancelamentos.</p>
+    <p class="lead">Atuação especializada na revisão judicial de planos de saúde individuais e coletivos, com foco na redução de mensalidades abusivas e na restituição de valores cobrados acima do devido. Atuação também em negativas de cobertura, manutenção e inclusão de dependentes, cancelamentos indevidos e demais conflitos entre beneficiários e operadoras de saúde.</p>
     <div class="actions">
       {{ m.wa(site, site.wa_default, "Solicitar análise do caso", "geral", "hero") }}
       <a class="btn btn-ghost" href="#areas">Áreas de atuação</a>
@@ -88,7 +88,7 @@
 
 <section class="sec">
   <div class="wrap feature">
-    <img src="/img/ilu/acao-contra-plano.webp" alt="Ilustração de balança da Justiça e documento de plano de saúde" width="1200" height="675" loading="lazy">
+    <figure class="feat-fig">{{ m.foto(fotos, "acao-contra-plano", "", false, "(min-width:900px) 560px, 100vw") }}<figcaption>Imagem ilustrativa. {{ m.credito(fotos, "acao-contra-plano") if fotos.get("acao-contra-plano") and fotos["acao-contra-plano"].ok else "" }}</figcaption></figure>
     <div>
       <span class="kicker" style="color:var(--gold-ink)">Ação contra plano de saúde</span>
       <h2>Quando vale a pena processar o plano de saúde?</h2>
@@ -127,15 +127,15 @@
 <section class="sec sec-navy">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Como funciona</span>
-      <h2>Do primeiro contato à definição da estratégia</h2>
-      <p>Transparência em cada etapa: você sabe o que será analisado, quais documentos são necessários e quais são os riscos antes de qualquer decisão.</p>
+      <span class="kicker">Como eu trabalho</span>
+      <h2>Primeiro eu entendo o seu caso. Depois, você decide o caminho.</h2>
+      <p>Não existe atendimento padrão, porque não existe contrato igual. Quem conduz cada etapa sou eu, do primeiro contato ao fim do processo.</p>
     </div>
     <ol class="steps">
-      <li><strong>Contato pelo WhatsApp</strong>Você conta o que aconteceu e informa a operadora, o tipo de plano e o valor da mensalidade.</li>
-      <li><strong>Envio de documentos</strong>Contrato, boletos, comunicados de reajuste, negativa por escrito ou relatório médico, conforme o caso.</li>
-      <li><strong>Análise individual</strong>O contrato e os documentos são analisados à luz das normas da ANS e da jurisprudência.</li>
-      <li><strong>Orientação e estratégia</strong>Você recebe a explicação do cenário, das possibilidades e dos riscos, e decide como seguir.</li>
+      <li><strong>Você me conta o que aconteceu</strong>Pelo WhatsApp, sem formulário. Pergunto o essencial: a operadora, quando o plano foi contratado, quantas pessoas estão nele e quanto você paga hoje.</li>
+      <li><strong>Eu leio os seus documentos</strong>Contrato, boletos, cartas de reajuste, negativa ou relatório médico. Nos casos de reajuste, refaço a conta do que foi cobrado ao longo dos anos.</li>
+      <li><strong>Você recebe uma resposta honesta</strong>Explico se há fundamento para questionar, qual seria o caminho, quanto tempo costuma levar e quais são os riscos. Se não valer a pena, eu também digo.</li>
+      <li><strong>Se decidir seguir, acompanho de perto</strong>As condições ficam por escrito antes de qualquer passo. Durante o processo, você fala diretamente comigo e entende cada decisão.</li>
     </ol>
   </div>
 </section>
@@ -143,13 +143,13 @@
 <section class="sec">
   <div class="wrap about">
     <picture>
-      <source type="image/webp" srcset="/img/thays-sobre-480.webp">
-      <img src="/img/thays-sobre-480.jpg" alt="Retrato da advogada Thays Fragoso Williams" width="480" height="720" loading="lazy">
+      <source type="image/webp" srcset="/img/thays-retrato-480.webp 480w, /img/thays-retrato-900.webp 900w" sizes="(min-width:900px) 420px, 100vw">
+      <img src="/img/thays-retrato-480.jpg" alt="Retrato da advogada Thays Fragoso Williams" width="480" height="720" loading="lazy">
     </picture>
     <div>
-      <span class="kicker" style="color:var(--gold-ink)">Quem conduz o seu caso</span>
+      <span class="kicker" style="color:var(--gold-ink)">Conheça a advogada</span>
       <h2>Thays Fragoso Williams</h2>
-      <p>{{ bio_short }}</p>
+      {{ bio_short_html|safe }}
       <div class="badges">
         <span class="badge">OAB/PE {{ site.oab }}</span>
         <span class="badge">Pós-graduada em Direito Médico e da Saúde</span>
@@ -171,8 +171,8 @@
     <div class="grid grid-3">
       {% for d in decisions[:3] %}
       <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
-        <img src="/img/ilu/{{ d.img }}.webp" alt="" width="1200" height="675" loading="lazy">
-        <div class="bd"><span class="src">{{ d.fonte }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span></div>
+        {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
+        <div class="bd"><span class="src">{{ d.fonte }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
       </a>
       {% endfor %}
     </div>

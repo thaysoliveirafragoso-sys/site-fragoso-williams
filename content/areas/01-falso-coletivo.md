@@ -11,11 +11,10 @@ title: "Plano falso coletivo: reajuste em plano empresarial familiar | Fragoso W
 description: "Plano empresarial pelo CNPJ que cobre só a sua família teve reajuste alto? Entenda o “falso coletivo”, o que o STJ decide e quando vale analisar o contrato."
 h1: "Plano de saúde “falso coletivo”: quando o plano empresarial da sua família pode ser revisto"
 lead: "Muitas famílias contratam o plano por meio de um CNPJ e passam a receber reajustes de plano coletivo, bem acima do índice da ANS para planos individuais. Entenda quando isso pode ser questionado."
-resumo: |
-  - “Falso coletivo” é o plano contratado como **coletivo empresarial**, pelo CNPJ, mas que na prática cobre **um pequeno grupo da mesma família**.
-  - Nesses casos, a Justiça tem admitido tratar o contrato como **plano familiar**, com reajustes anuais limitados ao índice da ANS para planos individuais.
-  - Quando o reajuste é revisto, pode haver **devolução** das diferenças pagas nos três anos anteriores à ação.
-  - O enquadramento depende da **análise individual** do contrato, da composição do grupo e do histórico de reajustes.
+entenda: |
+  Você contratou o plano de saúde pelo CNPJ (do seu MEI, do consultório, da clínica ou da pequena empresa da família) porque disseram que era o único jeito ou que sairia mais barato. No contrato estão você, seu cônjuge e seus filhos. Todo ano chega um reajuste bem acima do que é aplicado aos planos individuais, e hoje a mensalidade pesa no orçamento a ponto de você pensar em cancelar.
+
+  Esta página explica por que isso acontece, o que a Justiça tem decidido sobre esse tipo de contrato e o que pode ser pedido numa ação.
 wa_msg: "Olá! Tenho um plano de saúde empresarial (pelo CNPJ) só com a minha família e gostaria de uma análise do reajuste."
 wa_tema: "falso-coletivo"
 cta_mid_title: "O seu plano empresarial cobre só a sua família?"
@@ -43,51 +42,87 @@ fontes:
     u: "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm"
   - t: "ANS – Cartilha de reajuste de mensalidade (2025)"
     u: "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_reajuste_de_mensalidade_2025.pdf"
+  - t: "ANS – Teto de 5,11% para reajuste de planos individuais e familiares (2026/2027)"
+    u: "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares"
 ---
-## O que é plano de saúde “falso coletivo”
+Na prática, muitas famílias têm um plano “empresarial” que de empresarial só tem o nome. Não existe um grupo de funcionários: existe uma família. Mesmo assim, a operadora aplica a esse contrato as regras de reajuste dos planos coletivos, que não têm o teto fixado pela ANS para os planos individuais. Em poucos anos, a diferença se acumula e a mensalidade se torna desproporcional.
 
-A Lei dos Planos de Saúde e a ANS separam os contratos em três tipos: **individual ou familiar**, **coletivo empresarial** e **coletivo por adesão**. A diferença é importante porque muda a forma de reajuste:
+É esse cenário que os tribunais passaram a chamar de **falso coletivo**.
 
-- no plano **individual ou familiar**, o reajuste anual tem um teto definido pela ANS;
-- no plano **coletivo**, o reajuste é negociado entre a operadora e a empresa contratante e costuma ser calculado por “sinistralidade” e pela variação dos custos médicos (VCMH).
+## O que é um plano falso coletivo?
 
-O problema aparece quando uma família contrata o plano por meio de um CNPJ (MEI, consultório, clínica, escritório ou pequena empresa) porque o corretor diz que é a única opção ou que sai mais barato. O contrato passa a ser “empresarial”, mas quem está no plano são o titular, o cônjuge e os filhos. Não há uma coletividade de trabalhadores que dilua o risco.
+É o plano contratado como coletivo empresarial, por meio de um CNPJ, mas que na realidade atende um pequeno grupo da mesma família, sem uma coletividade verdadeira de trabalhadores.
 
-É a esse cenário que se dá o nome de **falso coletivo**: um plano familiar com rótulo de empresarial.
+A Lei dos Planos de Saúde e a ANS dividem os contratos em três tipos: **individual ou familiar**, **coletivo empresarial** e **coletivo por adesão**. A divisão importa porque muda a forma de reajuste. No plano individual ou familiar, o aumento anual fica limitado ao índice aprovado pela ANS (5,11% para os contratos com aniversário entre maio de 2026 e abril de 2027). No plano coletivo, o percentual é definido pela operadora com base em cálculos de sinistralidade e de variação de custos médicos, sem um teto fixado pela agência.
 
-## Por que a mensalidade sobe tanto
+Quando a família é colocada num contrato empresarial, perde a proteção do teto, mas continua sendo, na essência, um plano familiar.
 
-Nos planos coletivos, o percentual de reajuste não fica limitado ao índice da ANS para planos individuais. Em contratos pequenos, os aumentos anuais podem ser muito superiores a esse índice, ano após ano. Somados, os reajustes podem tornar a mensalidade incompatível com o orçamento da família, que acaba pensando em cancelar o plano.
+## Por que a mensalidade sobe tanto nesse tipo de contrato?
 
-## O que a Justiça tem decidido
+Porque o reajuste dos contratos pequenos costuma ser calculado de um jeito que não dilui o risco entre muitas pessoas.
 
-O Superior Tribunal de Justiça (STJ) admite, em caráter excepcional, que o contrato coletivo com número reduzido de beneficiários receba o **tratamento de plano individual ou familiar**, por exemplo no AgInt no REsp 1.880.442/SP (Quarta Turma, 2022). Tribunais estaduais, inclusive o de Pernambuco, têm aplicado esse entendimento a contratos empresariais com poucas vidas da mesma família.
+Nos contratos com menos de 30 vidas, a ANS determina que a operadora agrupe esses contratos num **pool de risco** e aplique a todos um percentual único. Ainda assim, os índices aplicados a esses grupos ficaram, em muitos anos, bem acima do índice dos planos individuais. Somados ano após ano, os aumentos fazem a mensalidade dobrar ou triplicar em relação ao que seria cobrado num plano familiar.
 
-Quando o contrato é reconhecido como falso coletivo, as consequências mais comuns são:
+Os comunicados que chegam à família costumam citar apenas palavras como “sinistralidade”, “VCMH” ou “agrupamento de contratos”, sem mostrar a conta.
 
-1. **substituição dos reajustes anuais** aplicados pela operadora pelos índices da ANS para planos individuais;
-2. **recálculo da mensalidade atual** a partir desse novo histórico;
-3. **devolução das diferenças** pagas a mais, em regra nos três anos anteriores ao início da ação.
+## O que a Justiça tem decidido?
 
-Cada caso é examinado individualmente. Há decisões que rejeitam a tese quando existe uma coletividade real ou vínculo empresarial efetivo, por isso a análise dos documentos vem antes de qualquer medida.
+O Superior Tribunal de Justiça admite que um contrato coletivo com número reduzido de beneficiários receba, em caráter excepcional, o **tratamento de plano individual ou familiar**. Um exemplo é o AgInt no REsp 1.880.442/SP, julgado pela Quarta Turma em 2022. Tribunais estaduais, inclusive o de Pernambuco, têm aplicado esse entendimento a planos empresariais formados por poucas pessoas do mesmo núcleo familiar.
+
+Os tribunais costumam olhar para o conjunto do contrato:
+
+- quantas pessoas estão no plano e se são da mesma família;
+- se existe uma coletividade real de empregados ou apenas o titular e seus parentes;
+- como o plano foi oferecido e vendido;
+- se a empresa contratante tem atividade própria ou foi usada apenas para viabilizar a contratação.
+
+Não existe um número exato de vidas fixado em lei. Há decisões que rejeitam a tese quando o contrato tem muitos beneficiários ou vínculo empresarial efetivo. Por isso, a análise individual vem antes de qualquer medida.
 
 [[CTA]]
 
-## Sinais de que o seu plano pode ser falso coletivo
+## O que pode ser pedido numa ação?
 
-- O plano foi contratado pelo CNPJ de um MEI, consultório, clínica ou pequena empresa da família.
-- Estão no contrato apenas o titular e seus familiares, ou poucas pessoas.
-- O plano foi vendido como “plano familiar pelo CNPJ”.
-- Os reajustes anuais vieram bem acima do índice divulgado pela ANS para planos individuais.
-- A comunicação de reajuste fala em “sinistralidade”, “VCMH” ou “pool de risco”, sem demonstrar o cálculo.
+Quando o contrato é reconhecido como falso coletivo, os pedidos mais comuns são três.
 
-## Documentos que ajudam na análise
+**1. Trocar os reajustes aplicados pelos índices da ANS.** Os percentuais de cada ano são substituídos pelos índices autorizados pela ANS para os planos individuais e familiares no mesmo período.
+
+**2. Recalcular a mensalidade atual.** A partir desse novo histórico, chega-se ao valor que deveria estar sendo pago hoje, que passa a ser a referência para os próximos boletos.
+
+**3. Devolver o que foi pago a mais.** A diferença entre o que foi cobrado e o que seria devido pode ser restituída, em regra nos pagamentos feitos nos **três anos anteriores** ao início da ação (Tema 610 do STJ).
+
+Os reajustes por mudança de faixa etária, quando previstos no contrato, seguem regras próprias e também podem ser conferidos na mesma análise.
+
+## Dá para pedir liminar?
+
+Em muitos casos, sim. Quando o valor cobrado compromete a permanência da família no plano, é possível pedir ao juiz que, desde o início do processo, a mensalidade passe a ser cobrada pelo valor recalculado. O pedido precisa vir acompanhado de um cálculo claro e dos documentos do contrato. A concessão depende da avaliação de cada juiz.
+
+## O que a operadora costuma alegar, e o que se responde
+
+**“O contrato é empresarial e foi assinado pela empresa.”** O nome do contrato não define sozinho a sua natureza. O que os tribunais examinam é quem está de fato no plano e se existe uma coletividade real.
+
+**“O reajuste segue o pool de risco da ANS.”** O agrupamento é uma regra para contratos pequenos, mas não impede que o Judiciário reconheça que aquele contrato, na realidade, é familiar.
+
+**“A família escolheu o plano empresarial porque era mais barato.”** O preço inicial menor não autoriza reajustes que tornem o plano inviável depois. Muitas vezes, a opção foi apresentada como a única disponível.
+
+## Vou perder o plano se entrar na Justiça?
+
+Não é esse o objetivo da ação. Discutir o reajuste não é motivo de cancelamento. A ação busca manter o mesmo plano, com a mesma rede e as mesmas coberturas, revendo apenas a forma de reajuste e o valor cobrado.
+
+Durante o processo, é importante manter as mensalidades em dia, no valor do boleto ou no valor fixado pelo juiz.
+
+## Quanto tempo leva?
+
+Depende da vara, da necessidade de perícia nos cálculos e dos recursos. O pedido de liminar costuma ser examinado no início do processo. A sentença pode levar meses. Se houver recurso, o processo se estende, mas a decisão liminar continua valendo enquanto não for modificada.
+
+## Quais documentos separar?
 
 - Contrato ou proposta de adesão e o cartão do CNPJ contratante.
 - Relação de beneficiários e carteirinhas.
-- Boletos ou extratos dos últimos anos, para reconstruir o histórico de valores.
-- Comunicados de reajuste enviados pela operadora ou pela corretora.
+- Boletos, extratos do aplicativo da operadora ou do banco, dos últimos anos.
+- Cartas e e-mails de reajuste enviados pela operadora ou pela corretora.
 
-## Como funciona o atendimento
+Se faltar algum ano de boletos, não é motivo para desistir. Há formas de reconstruir o histórico, e isso é visto na análise.
 
-Pelo WhatsApp, você informa a operadora, o ano de contratação, quantas pessoas estão no plano e o valor atual da mensalidade. Com os documentos, o contrato e o histórico de reajustes são analisados e você recebe a explicação do cenário, das possibilidades e dos riscos antes de decidir qualquer medida.
+## Como é o atendimento
+
+Pelo WhatsApp, você me informa a operadora, o ano de contratação, quantas pessoas estão no plano e o valor atual da mensalidade. Com os documentos, refaço o histórico de reajustes do seu contrato e comparo com os índices da ANS. Depois, explico o que encontrei, a diferença estimada e os riscos, para que você decida com segurança se vale a pena seguir.

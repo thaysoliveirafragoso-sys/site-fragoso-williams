@@ -11,11 +11,10 @@ title: "Plano de saúde negou medicamento: alto custo e oncológico | Fragoso Wi
 description: "O plano negou medicamento de alto custo, oncológico ou imunobiológico? Veja o que diz a Lei 9.656, o rol da ANS, a ADI 7.265 do STF e quando cabe liminar."
 h1: "Plano de saúde negou medicamento: quando a cobertura pode ser exigida"
 lead: "Medicamentos de alto custo estão entre as negativas mais frequentes. A resposta depende do tipo de medicamento, de onde ele é aplicado e do que diz o rol da ANS."
-resumo: |
-  - Medicamentos usados **durante a internação** e na **quimioterapia ambulatorial** têm cobertura obrigatória.
-  - A lei exclui, em regra, os medicamentos de **uso domiciliar**, mas **ressalva os antineoplásicos orais** (tratamento do câncer em casa) e outros previstos no rol.
-  - Medicamentos **fora do rol** podem ser exigidos quando atendidos os **critérios fixados pelo STF** na ADI 7.265.
-  - O STJ entende que o plano **não é obrigado** a fornecer medicamento **sem registro na Anvisa** (Tema 990).
+entenda: |
+  O médico prescreveu um medicamento, muitas vezes de alto custo, e o plano recusou. A justificativa varia: “uso domiciliar”, “fora do rol”, “fora da bula”, “não previsto no contrato”. Comprar por conta própria é inviável, e o tratamento não pode esperar.
+
+  Esta página explica quando o medicamento tem cobertura obrigatória, quais exclusões a lei permite e como funciona o pedido de liminar.
 wa_msg: "Olá! Meu plano de saúde negou um medicamento prescrito pelo médico e gostaria de uma análise."
 wa_tema: "negativa-medicamento"
 cta_mid_title: "O seu medicamento foi negado?"
@@ -41,36 +40,71 @@ fontes:
     u: "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14454.htm"
   - t: "STF – Critérios para cobertura de tratamentos fora do rol da ANS (ADI 7.265)"
     u: "https://noticias.stf.jus.br/postsnoticias/stf-fixa-criterios-para-que-planos-de-saude-cubram-tratamentos-fora-da-lista-da-ans/"
+  - t: "ANS – Novas regras de atendimento: negativa de cobertura por escrito (RN 623/2024)"
+    u: "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-tem-novas-regras-para-o-relacionamento-entre-operadoras-e-beneficiarios"
 ---
-## Quando o medicamento tem cobertura obrigatória
+A negativa de medicamento é das mais frequentes nos planos de saúde, e também das que mais exigem análise cuidadosa. A lei permite algumas exclusões, mas a forma como as operadoras as aplicam nem sempre corresponde ao que a lei autoriza.
+
+## Quando o plano é obrigado a cobrir o medicamento?
 
 A Lei dos Planos de Saúde e o rol da ANS garantem a cobertura de medicamentos em várias situações:
 
 - **durante a internação** hospitalar, inclusive em UTI;
 - na **quimioterapia e na imunoterapia** feitas em ambiente ambulatorial ou hospitalar;
-- nos **antineoplásicos orais**, usados em casa no tratamento do câncer;
-- nos **medicamentos e terapias previstos no rol**, conforme as diretrizes de utilização da ANS.
+- nos **antineoplásicos orais**, usados em casa no tratamento do câncer, conforme as regras da ANS;
+- nos **medicamentos e terapias previstos no rol**, observadas as diretrizes de utilização.
 
-## A exclusão de medicamentos de uso domiciliar
+## O plano pode negar medicamento de uso domiciliar?
 
-A lei permite que o contrato exclua o fornecimento de medicamentos para **tratamento domiciliar**, com as ressalvas previstas na própria lei, como os antineoplásicos orais. Por isso, é comum a operadora negar medicamentos aplicados em casa.
+Em parte. A Lei 9.656/1998 (art. 10, VI) permite que o contrato exclua o fornecimento de medicamentos para **tratamento domiciliar**, com ressalvas previstas na própria lei, como os **antineoplásicos orais** e outros casos definidos nas normas da ANS.
 
-A análise, porém, precisa verificar se o medicamento é de fato de uso domiciliar, se está no rol, se a aplicação exige ambiente de saúde e se a situação se enquadra em alguma das ressalvas.
+Por isso, a análise precisa verificar:
 
-## Medicamentos fora do rol e sem registro
+- se o medicamento é, de fato, de uso domiciliar ou exige aplicação em ambiente de saúde;
+- se ele está no rol da ANS para aquela indicação;
+- se a situação se enquadra em alguma das ressalvas legais.
 
-- **Fora do rol:** desde a ADI 7.265, o STF exige critérios técnicos cumulativos para a cobertura de tratamentos não listados, como prescrição fundamentada e evidência científica de eficácia e segurança.
-- **Sem registro na Anvisa:** pelo **Tema 990** do STJ, a operadora não é obrigada a fornecer medicamento sem registro.
+Medicamentos aplicados em clínica, hospital ou sob supervisão de profissional de saúde, por exemplo, não costumam se enquadrar como uso domiciliar.
+
+## E se o medicamento não estiver no rol?
+
+A **Lei 14.454/2022** passou a admitir a cobertura fora do rol em determinadas condições, e o Supremo Tribunal Federal, ao julgar a **ADI 7.265** em setembro de 2025, fixou **critérios técnicos que devem estar presentes ao mesmo tempo**, como a prescrição pelo médico assistente, a inexistência de alternativa adequada no rol, a comprovação científica de eficácia e segurança e o registro na Anvisa.
+
+Para medicamentos **sem registro na Anvisa**, o STJ fixou no **Tema 990** que a operadora não é obrigada a fornecê-los.
+
+## E o uso fora da bula (off-label)?
+
+O uso fora da bula é analisado caso a caso. Considera-se o registro do medicamento na Anvisa, a fundamentação da prescrição e os critérios técnicos fixados pelo STF para coberturas fora do rol. A indicação off-label, por si só, não autoriza a negativa automática.
 
 [[CTA]]
 
+## Quando cabe liminar?
+
+Quando a demora no início ou na continuidade do tratamento puder causar dano à saúde, o que é frequente em tratamentos oncológicos, doenças autoimunes graves e doenças raras. A liminar obriga o plano a fornecer o medicamento enquanto a ação continua.
+
+O relatório médico é a peça central. Ele deve trazer o diagnóstico, o medicamento, a dose e a duração do tratamento, os tratamentos já tentados, as evidências que justificam a indicação e os riscos de interromper ou atrasar.
+
+## O que pode ser pedido numa ação?
+
+- O **fornecimento do medicamento** pela operadora, ou o custeio, conforme a forma de aplicação.
+- O **reembolso** do que você já pagou por conta própria, quando a cobertura era devida.
+- Conforme o caso, **danos morais**.
+
+## O que a operadora costuma alegar, e o que se responde
+
+**“É uso domiciliar.”** A exclusão tem ressalvas legais, como os antineoplásicos orais, e não alcança medicamentos que exigem aplicação em ambiente de saúde.
+
+**“Não está no rol.”** Preenchidos os critérios da Lei 14.454/2022 e da ADI 7.265, a cobertura é devida, mesmo fora do rol.
+
+**“É uso fora da bula.”** A prescrição fundamentada e a evidência científica são avaliadas caso a caso. Não há negativa automática.
+
 ## O que fazer agora
 
-- Peça a **negativa por escrito**, com o motivo e o protocolo.
-- Solicite ao médico um **relatório detalhado**: diagnóstico, medicamento, dose, duração, tratamentos anteriores, urgência e evidências que justificam a indicação.
-- Guarde a receita, exames e orçamentos.
+- Peça a **negativa por escrito**, com o motivo e o número do protocolo. A operadora é obrigada a fornecê-la (RN 623/2024 da ANS).
+- Solicite ao médico um **relatório detalhado**.
+- Guarde a receita, os exames e os orçamentos do medicamento.
 - Se houver urgência, procure orientação imediatamente.
 
-## Como funciona o atendimento
+## Como é o atendimento
 
-Pelo WhatsApp, você informa a operadora, o medicamento, o diagnóstico e o motivo da negativa. Casos de tratamento oncológico ou urgente têm prioridade. Com os documentos, você recebe a orientação sobre as possibilidades e os riscos, inclusive sobre pedido de liminar.
+Pelo WhatsApp, você me informa a operadora, o medicamento, o diagnóstico e o motivo da negativa. Tratamentos oncológicos e casos urgentes são analisados primeiro. Com a negativa e o relatório médico, explico se há fundamento para o pedido e se cabe liminar.

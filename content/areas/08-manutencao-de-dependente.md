@@ -11,11 +11,10 @@ title: "Manutenção de dependente no plano de saúde | Fragoso Williams"
 description: "Titular faleceu, foi demitido ou se aposentou e o plano quer excluir os dependentes? Entenda a Lei 9.656, a Súmula Normativa 13 da ANS e a RN 488/2022."
 h1: "Manutenção do plano de saúde para dependentes: morte do titular, demissão e aposentadoria"
 lead: "A morte do titular, a demissão ou a aposentadoria não significam, por si só, o fim do plano de saúde da família. Em muitos casos, a lei garante a permanência, assumindo o pagamento."
-resumo: |
-  - Com a **morte do titular**, os dependentes já inscritos podem permanecer no plano, assumindo o pagamento (art. 30, §3º, da Lei 9.656/1998 e **Súmula Normativa 13** da ANS).
-  - O **fim da remissão** (período gratuito após o óbito) **não extingue** o contrato.
-  - O **demitido sem justa causa** e o **aposentado** que contribuíam para o plano empresarial podem ter direito a mantê-lo (arts. 30 e 31 da Lei 9.656/1998 e **RN 488/2022**).
-  - Em caso de exclusão indevida, pode caber pedido de **liminar** para restabelecer o plano.
+entenda: |
+  O titular do plano faleceu, foi demitido ou se aposentou. Pouco depois, chegou o aviso: o plano dos dependentes será encerrado, ou só poderá continuar com um contrato novo, mais caro e com novas carências. Muitas vezes isso acontece num momento de luto ou de tratamento em curso.
+
+  Esta página explica quando os dependentes podem continuar no mesmo plano, nas mesmas condições, e o que fazer se a operadora recusar.
 wa_msg: "Olá! Preciso de ajuda para manter o plano de saúde de um dependente (morte do titular, demissão ou aposentadoria)."
 wa_tema: "manutencao-dependente"
 cta_mid_title: "A operadora quer encerrar o plano dos dependentes?"
@@ -44,39 +43,66 @@ fontes:
   - t: "TJDFT – Falecimento do titular e manutenção dos dependentes"
     u: "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/saude-e-justica/plano-de-saude/plano-de-saude-falecimento-do-titular-manutencao-dos-dependentes"
 ---
-## Morte do titular: os dependentes podem continuar no plano
+Perder a cobertura de saúde de uma hora para outra é especialmente grave para quem já está em tratamento, para idosos e para crianças. A lei e as normas da ANS preveem a continuidade do plano em várias dessas situações, mas nem sempre as operadoras cumprem essa regra espontaneamente.
 
-Quando o titular falece, muitas operadoras comunicam o encerramento do plano dos dependentes, às vezes logo após o óbito, às vezes ao fim do período de remissão. Essa prática costuma ser indevida.
+## Os dependentes podem continuar no plano depois da morte do titular?
 
-A Lei 9.656/1998 (art. 30, §3º) garante a manutenção dos dependentes, e a **Súmula Normativa 13 da ANS** estabelece que **o término da remissão não extingue o contrato** de plano familiar: os dependentes já inscritos podem permanecer **nas mesmas condições**, assumindo o pagamento. Os tribunais têm aplicado esse entendimento também a planos coletivos.
+Em regra, sim. Os dependentes já inscritos podem permanecer no plano, **nas mesmas condições**, assumindo o pagamento das mensalidades.
 
-Na prática, isso significa manter a mesma rede, as mesmas coberturas e as carências já cumpridas.
+A **Súmula Normativa 13 da ANS** estabelece que o término da **remissão** não extingue o contrato de plano familiar. Remissão é o período, previsto em alguns contratos, em que os dependentes continuam cobertos sem pagar depois da morte do titular. Quando esse período termina, o contrato continua: os dependentes apenas passam a pagar.
 
-## Demissão sem justa causa
+A Lei 9.656/1998 também assegura a manutenção dos dependentes em caso de morte do titular nas hipóteses dos planos empresariais (art. 30, § 3º). Os tribunais têm aplicado essa proteção também a planos coletivos.
 
-O empregado demitido sem justa causa que **contribuía** para o pagamento do plano empresarial pode continuar no plano, com seus dependentes, assumindo o pagamento integral (art. 30 da Lei 9.656/1998). O prazo é de **um terço do tempo de contribuição**, com **mínimo de 6 e máximo de 24 meses**. As regras de detalhe estão na **RN 488/2022** da ANS.
+Na prática, isso significa manter **a mesma rede, as mesmas coberturas e as carências já cumpridas**.
 
-## Aposentadoria
+## E quando o titular é demitido?
 
-O aposentado que contribuiu para o plano empresarial por **10 anos ou mais** pode permanecer **por tempo indeterminado**, assumindo o pagamento integral. Com menos de 10 anos, o direito é de **um ano para cada ano** de contribuição (art. 31 da Lei 9.656/1998).
+O empregado demitido **sem justa causa** que **contribuía** para o pagamento do plano empresarial pode continuar no plano, com os seus dependentes, assumindo o pagamento integral (art. 30 da Lei 9.656/1998).
+
+O prazo é de **um terço do tempo de contribuição**, com **mínimo de 6 e máximo de 24 meses**. As regras de detalhe estão na **RN 488/2022** da ANS, que também trata de como a empresa deve informar esse direito ao empregado.
+
+## E na aposentadoria?
+
+O aposentado que contribuiu para o plano empresarial por **10 anos ou mais** pode permanecer **por tempo indeterminado**, com os dependentes, assumindo o pagamento integral. Com menos de 10 anos, o direito é de **um ano para cada ano de contribuição** (art. 31 da Lei 9.656/1998).
 
 [[CTA]]
 
-## Sinais de que vale uma análise
+## O que a operadora costuma fazer, e por que pode ser indevido
 
-- A operadora comunicou o cancelamento após o óbito do titular.
-- O fim da remissão foi tratado como fim do contrato.
-- A empresa ou a operadora negou a permanência após demissão ou aposentadoria.
-- Foi exigida nova carência ou novo contrato com preço maior.
+**Comunicar o cancelamento logo após o óbito.** A morte do titular, por si só, não encerra o plano dos dependentes já inscritos.
 
-## Documentos que ajudam
+**Tratar o fim da remissão como fim do contrato.** A Súmula Normativa 13 da ANS diz expressamente o contrário.
+
+**Exigir um contrato novo, com carências e preço maior.** Se os dependentes têm direito à manutenção, o que muda é apenas quem paga, não as condições.
+
+**Negar a permanência ao demitido ou ao aposentado.** Quando os requisitos dos arts. 30 e 31 estão preenchidos, a recusa pode ser questionada.
+
+## Dá para pedir liminar?
+
+Sim, especialmente quando há alguém em tratamento, uma criança, um idoso ou o risco de ficar sem cobertura. A liminar pode determinar que o plano seja mantido, ou reativado, nas mesmas condições enquanto o processo continua. O pagamento das mensalidades deve seguir em dia, no valor do contrato.
+
+## O que pode ser pedido numa ação?
+
+- A **manutenção** dos dependentes no mesmo plano, nas mesmas condições.
+- A **transferência da titularidade** para um dos dependentes, quando necessária.
+- A **reativação** do plano cancelado indevidamente.
+- Conforme o caso, **reembolso** de despesas e **danos morais**.
+
+## O que fazer agora
+
+- Não assine um contrato novo antes de entender o seu direito à manutenção.
+- Guarde o comunicado de cancelamento ou de fim da remissão.
+- Mantenha o pagamento em dia, se a operadora emitir boletos.
+- Se houver tratamento em curso, reúna os relatórios médicos.
+
+## Quais documentos separar?
 
 - Certidão de óbito, quando for o caso.
 - Contrato e carteirinhas dos dependentes.
 - Comunicado de cancelamento ou de fim da remissão.
-- Documentos da demissão ou aposentadoria e comprovantes de contribuição para o plano.
+- Documentos da demissão ou da aposentadoria e comprovantes de contribuição para o plano.
 - Comprovantes de pagamento das mensalidades.
 
-## Como funciona o atendimento
+## Como é o atendimento
 
-Pelo WhatsApp, você informa a operadora, o tipo de plano e o que aconteceu. Se houver tratamento em curso ou risco de ficar sem cobertura, o caso é tratado com prioridade, podendo caber pedido de liminar.
+Pelo WhatsApp, você me informa a operadora, o tipo de plano e o que aconteceu. Se houver tratamento em curso ou risco de ficar sem cobertura, o caso é analisado com prioridade, e explico se cabe pedido de liminar.

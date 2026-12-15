@@ -11,11 +11,10 @@ title: "Plano de saúde cancelado: quando é ilegal e como reativar | Fragoso Wi
 description: "Plano de saúde cancelado ou suspenso? Veja as regras de notificação da ANS (RN 593/2023), o Tema 1.082 do STJ e quando o plano pode ser restabelecido."
 h1: "Plano de saúde cancelado: quando o cancelamento é indevido e como agir"
 lead: "O cancelamento do plano de saúde precisa seguir regras. Atrasos sem notificação adequada, cancelamentos durante tratamento ou rescisões sem motivo em contratos pequenos podem ser revertidos."
-resumo: |
-  - Nos planos **individuais e familiares**, a operadora só pode cancelar por **fraude** ou **inadimplência superior a 60 dias** nos últimos 12 meses, com **notificação prévia**, e nunca durante internação (art. 13 da Lei 9.656/1998).
-  - A **RN ANS 593/2023** define como a operadora deve notificar o beneficiário antes de suspender ou cancelar por falta de pagamento.
-  - Mesmo nos **planos coletivos**, a operadora deve manter o tratamento de quem está internado ou em tratamento até a alta (**Tema 1.082 do STJ**).
-  - Em contratos coletivos com **menos de 30 beneficiários**, o STJ exige **motivo idôneo** para a rescisão pela operadora.
+entenda: |
+  Você tentou marcar uma consulta e descobriu que o plano estava suspenso. Ou recebeu uma carta dizendo que o contrato seria cancelado, às vezes por um atraso que você já pagou, às vezes sem motivo nenhum, às vezes com alguém da família em pleno tratamento.
+
+  Esta página explica quando o plano pode, de fato, ser cancelado, quais regras a operadora precisa seguir e como agir quando o cancelamento é indevido.
 wa_msg: "Olá! Meu plano de saúde foi cancelado ou suspenso e gostaria de uma análise."
 wa_tema: "plano-cancelado"
 cta_mid_title: "O seu plano foi cancelado?"
@@ -44,42 +43,75 @@ fontes:
   - t: "TJPE/Nugep – Tema 1.082 do STJ"
     u: "https://portal.tjpe.jus.br/web/vice-presidencia/nugep/noticias/-/asset_publisher/ycFvOoAr1XZ2/content/tema-1082-stj-definir-a-possibilidade-ou-nao-de-cancelamento-unilateral-por-iniciativa-da-operadora-de-contrato-de-plano-de-saude-coletivo-enquanto-pe"
 ---
-## Plano individual ou familiar: quando pode ser cancelado
+O cancelamento do plano de saúde é uma das medidas mais graves que uma operadora pode tomar, e por isso a lei e a ANS impõem regras rígidas. Quando essas regras não são cumpridas, o cancelamento pode ser revertido, em muitos casos com pedido de liminar.
 
-A Lei 9.656/1998 (art. 13) protege especialmente os planos individuais e familiares. A operadora **só pode suspender ou cancelar** o contrato em duas situações:
+## Quando um plano individual ou familiar pode ser cancelado?
+
+Só em duas situações, segundo o art. 13 da Lei 9.656/1998:
 
 1. **fraude**;
-2. **falta de pagamento por mais de 60 dias**, consecutivos ou não, nos últimos 12 meses, **com notificação** do beneficiário.
+2. **falta de pagamento por mais de 60 dias**, consecutivos ou não, nos últimos 12 meses, **com notificação prévia** do beneficiário.
 
-E, em qualquer caso, **não pode cancelar durante internação** do titular.
+Em qualquer caso, o plano **não pode ser cancelado durante a internação** do titular.
 
-## As regras de notificação da ANS
+Fora dessas hipóteses, a operadora não pode encerrar o contrato individual ou familiar por conta própria. A idade do beneficiário ou o fato de ele usar muito o plano não são motivos legais de cancelamento.
 
-A **Resolução Normativa ANS 593/2023** detalhou como deve ser feita a notificação por inadimplência: quem deve ser notificado, os meios aceitos (inclusive eletrônicos), as informações obrigatórias, como o valor exato do débito, e o prazo para pagamento antes da suspensão ou do cancelamento. Cancelamentos sem notificação válida podem ser revertidos.
+## Como deve ser a notificação por falta de pagamento?
 
-## Planos coletivos: tratamento em curso e contratos pequenos
+A **Resolução Normativa ANS 593/2023** detalhou as regras. A notificação precisa:
 
-Nos planos **coletivos**, a operadora pode rescindir o contrato em situações mais amplas, mas há limites importantes:
+- ser enviada ao beneficiário pelos meios previstos, inclusive eletrônicos, com comprovação;
+- informar o **valor exato do débito** e os meses em atraso;
+- dar um **prazo para pagamento** antes da suspensão ou do cancelamento.
 
-- **Tratamento em curso:** pelo **Tema 1.082** do STJ, mesmo após a rescisão regular do plano coletivo, a operadora deve **manter os cuidados** de quem está internado ou em tratamento essencial à sobrevivência ou à integridade física, **até a alta**, desde que a mensalidade seja paga.
-- **Contratos com menos de 30 beneficiários:** o STJ tem exigido **motivação idônea** para a rescisão unilateral pela operadora.
+Cancelamentos feitos sem notificação válida, ou com notificação incompleta, podem ser revertidos.
+
+## E nos planos coletivos?
+
+Nos planos coletivos, empresariais ou por adesão, a rescisão é admitida em situações mais amplas, conforme o contrato e as normas da ANS. Ainda assim, há limites importantes:
+
+- **Contratos com menos de 30 beneficiários:** o STJ tem exigido **motivo idôneo** para a rescisão unilateral pela operadora. Esse é o caso de muitos planos empresariais familiares.
+- **Contratos com 30 ou mais beneficiários:** a rescisão sem motivo é admitida após 12 meses de vigência e com aviso prévio de 60 dias.
 
 [[CTA]]
+
+## E se alguém estiver em tratamento?
+
+Pelo **Tema 1.082** do STJ, mesmo quando a rescisão do plano coletivo é regular, a operadora deve **manter os cuidados** de quem está internado ou em tratamento essencial à sobrevivência ou à integridade física **até a alta**, desde que a mensalidade continue sendo paga.
+
+Isso vale, por exemplo, para pacientes em tratamento oncológico, em terapia contínua ou internados. Há decisões aplicando esse entendimento a crianças com TEA em tratamento.
+
+## Dá para pedir liminar?
+
+Sim, quando o cancelamento for indevido e houver urgência, especialmente se alguém estiver em tratamento. A liminar pode determinar a **reativação imediata** do plano, nas mesmas condições, enquanto o processo continua.
+
+## O que pode ser pedido numa ação?
+
+- A **reativação** do plano nas mesmas condições, sem novas carências.
+- A **manutenção do tratamento** em curso.
+- O **reembolso** de despesas pagas durante o período sem cobertura.
+- Conforme o caso, **danos morais**.
+
+## O que a operadora costuma alegar, e o que se responde
+
+**“O beneficiário estava inadimplente.”** É preciso verificar se o atraso passou de 60 dias nos últimos 12 meses e se houve notificação válida, nos termos da RN 593/2023.
+
+**“O contrato coletivo permite rescisão.”** Nos contratos pequenos, o STJ exige motivo idôneo. E, havendo tratamento em curso, o Tema 1.082 garante a continuidade até a alta.
 
 ## O que fazer agora
 
 - Guarde o aviso de cancelamento e verifique a data e a forma da notificação.
 - Separe os comprovantes de pagamento.
-- Se alguém estiver em tratamento, reúna relatórios médicos.
-- Não faça novo contrato com carências antes de entender se o cancelamento pode ser revertido.
+- Se alguém estiver em tratamento, reúna os relatórios médicos.
+- Não assine um contrato novo, com carências, antes de entender se o cancelamento pode ser revertido.
 
-## Documentos que ajudam
+## Quais documentos separar?
 
 - Contrato e carteirinhas.
 - Comunicado de cancelamento ou suspensão.
 - Comprovantes de pagamento.
 - Relatórios médicos, se houver tratamento em curso.
 
-## Como funciona o atendimento
+## Como é o atendimento
 
-Pelo WhatsApp, você informa a operadora, o tipo de plano, a data e o motivo informado e se há alguém em tratamento. Casos com tratamento em curso são tratados com prioridade, podendo caber pedido de liminar.
+Pelo WhatsApp, você me informa a operadora, o tipo de plano, a data e o motivo do cancelamento e se há alguém em tratamento. Casos com tratamento em curso são analisados com prioridade, e explico se cabe pedido de liminar para reativar o plano.

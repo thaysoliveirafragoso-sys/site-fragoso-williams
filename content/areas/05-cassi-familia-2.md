@@ -11,11 +11,10 @@ title: "CASSI Família II: reajuste anual e revisão da mensalidade | Fragoso Wi
 description: "Reajuste no CASSI Família II acima do previsto? Entenda o critério de reajuste do regulamento, como conferir o histórico e quando cabe pedir recálculo."
 h1: "CASSI Família II: como saber se o reajuste da mensalidade está correto"
 lead: "O regulamento do CASSI Família II define um índice de referência para o reajuste anual. Quando os percentuais cobrados se afastam desse critério, a mensalidade pode ser recalculada."
-resumo: |
-  - O **CASSI Família II** tem regulamento próprio, que prevê o critério de **reajuste anual** das mensalidades.
-  - Quando o reajuste aplicado **não corresponde ao índice previsto**, é possível pedir a recondução das mensalidades a esse critério e a **devolução** das diferenças.
-  - A CASSI é uma **autogestão**: o CDC não se aplica (Súmula 608 do STJ), e a discussão se apoia no **regulamento**, na Lei 9.656/1998 e no Código Civil.
-  - O cálculo exige comparar, ano a ano, o percentual cobrado com o índice de referência.
+entenda: |
+  Você está no CASSI Família II e percebeu que a mensalidade cresce todo ano num ritmo maior do que deveria. Pequenas diferenças anuais, somadas ao longo de uma década ou mais, transformaram o valor em algo bem acima do que você esperava pagar.
+
+  Esta página explica qual é o critério de reajuste desse plano, como conferir se ele foi respeitado e o que pode ser pedido quando não foi.
 wa_msg: "Olá! Sou beneficiário(a) da CASSI Família II e gostaria de uma análise dos reajustes do meu plano."
 wa_tema: "cassi-familia-2"
 cta_mid_title: "Você é beneficiário da CASSI Família II?"
@@ -40,37 +39,63 @@ fontes:
   - t: "Banco Central – Sistema Gerenciador de Séries Temporais (SGS)"
     u: "https://www3.bcb.gov.br/sgspub/"
 ---
-## Como funciona o reajuste do CASSI Família II
+No CASSI Família II, o problema raramente é um único aumento assustador. Costuma ser o contrário: reajustes anuais aparentemente moderados, mas que, ano após ano, ficam acima do critério previsto. A diferença só aparece quando o histórico inteiro é recalculado.
 
-O CASSI Família II é um plano da CASSI para familiares de associados. Diferentemente dos planos individuais comuns, o reajuste anual **não segue automaticamente o índice divulgado pela ANS**: o critério está no **regulamento do plano**, que estabelece um índice de referência para a atualização das mensalidades.
+## Como funciona o reajuste do CASSI Família II?
 
-O problema surge quando os percentuais aplicados ao longo dos anos não correspondem a esse critério. Pequenas diferenças anuais, acumuladas por vários anos, podem resultar em uma mensalidade bem acima do que seria devido.
+O reajuste anual **não segue automaticamente o índice da ANS** para planos individuais. O critério está nas **condições gerais do plano**, que preveem a atualização das mensalidades com base em um índice de referência de preços de saúde, o **IPC-FIPE Saúde**.
 
-## Como o histórico é conferido
+Isso significa que, para saber se o reajuste está correto, é preciso comparar cada percentual cobrado com a variação desse índice no período correspondente, e não com os percentuais da ANS.
 
-A análise segue três passos:
+## Por que pequenas diferenças viram um valor alto?
 
-1. **Identificar o critério** de reajuste previsto no regulamento vigente em cada período.
-2. **Levantar o índice de referência** oficial de cada ano, a partir das séries publicadas.
-3. **Comparar** o percentual efetivamente cobrado com o percentual devido e recalcular a mensalidade atual.
+Porque os reajustes se acumulam. Cada aumento incide sobre a mensalidade já reajustada no ano anterior. Uma diferença de poucos pontos percentuais por ano, ao longo de dez ou quinze anos, produz uma mensalidade bem maior do que a devida, e uma diferença acumulada considerável em tudo o que já foi pago.
 
-Se a diferença for confirmada, é possível pedir a recondução das mensalidades ao critério do regulamento e a devolução dos valores pagos a mais.
+## Como o histórico é conferido?
+
+A conferência segue um método objetivo:
+
+1. **Identificar o critério** previsto nas condições gerais vigentes em cada período.
+2. **Levantar a variação oficial do índice** de referência ano a ano, a partir das séries públicas.
+3. **Reconstruir o histórico** de mensalidades, com os extratos ou contracheques.
+4. **Comparar** o percentual cobrado com o percentual devido e recalcular a mensalidade atual.
+
+O resultado é uma planilha que mostra, mês a mês, a diferença entre o que foi cobrado e o que seria devido.
 
 [[CTA]]
 
-## Pontos de atenção
+## O Código de Defesa do Consumidor se aplica?
 
-- A CASSI é uma **autogestão**: o Código de Defesa do Consumidor não se aplica (Súmula 608 do STJ), mas o regulamento, a Lei 9.656/1998 e o Código Civil sim.
-- Reajustes por **faixa etária** seguem regras próprias e podem ser analisados em conjunto.
-- O resultado depende dos documentos, das versões do regulamento e da prova técnica do cálculo.
+Não. A CASSI é uma **autogestão**, e a **Súmula 608 do STJ** afasta o Código de Defesa do Consumidor desses planos. A discussão, porém, não depende do CDC: ela se baseia nas próprias **condições gerais do plano**, que obrigam a CASSI, na Lei dos Planos de Saúde e no Código Civil.
 
-## Documentos que ajudam
+Em outras palavras, o que se pede é que a CASSI cumpra a regra que ela mesma estabeleceu.
 
-- Regulamento do CASSI Família II.
+## O que pode ser pedido numa ação?
+
+- A **recondução dos reajustes anuais** ao índice previsto nas condições gerais.
+- O **recálculo** da mensalidade atual.
+- A **devolução** das diferenças pagas a mais, em regra nos três anos anteriores ao início da ação (Tema 610 do STJ).
+- Quando cabível, **pedido de liminar** para aplicar desde logo a mensalidade recalculada.
+
+Os **reajustes por faixa etária** seguem regras próprias e podem ser analisados em conjunto, quando houver.
+
+## O que a CASSI costuma alegar, e o que se responde
+
+**“Os reajustes foram aprovados pelos órgãos da CASSI.”** A aprovação interna não afasta o critério previsto nas condições gerais. O que importa é se o percentual cobrado corresponde a ele.
+
+**“O plano precisa de equilíbrio financeiro.”** O equilíbrio é legítimo, mas deve ser buscado pelos meios previstos no regulamento, não por reajustes fora do critério combinado.
+
+## A ação afeta meu atendimento pela CASSI?
+
+Não. A ação discute apenas o valor das mensalidades. Coberturas, rede e atendimento continuam normalmente. Não é preciso ser aposentado do Banco do Brasil: o que importa é ser beneficiário do Família II e ter sofrido os reajustes.
+
+## Quais documentos separar?
+
+- Condições gerais ou regulamento do CASSI Família II.
 - Extratos de cobrança ou contracheques com os descontos do plano.
 - Comunicados de reajuste enviados pela CASSI.
 - Data de inclusão e data de nascimento de cada beneficiário.
 
-## Como funciona o atendimento
+## Como é o atendimento
 
-Pelo WhatsApp, você informa a data de entrada no plano, a idade dos beneficiários e o valor atual. Com os documentos, o histórico de reajustes é comparado com o índice de referência e você recebe a explicação do cenário, das possibilidades e dos riscos.
+Pelo WhatsApp, você me informa a data de entrada no plano, a idade dos beneficiários e o valor atual. Com os documentos, comparo o histórico de reajustes com o índice previsto e explico o resultado, a diferença estimada e os riscos, para que você decida com segurança.

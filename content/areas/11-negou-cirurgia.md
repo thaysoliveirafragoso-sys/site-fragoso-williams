@@ -11,11 +11,10 @@ title: "Plano de saúde negou cirurgia: o que fazer | Fragoso Williams"
 description: "O plano de saúde negou sua cirurgia ou os materiais indicados pelo médico? Veja seus direitos, o que diz o STJ, quando cabe liminar e quais documentos reunir."
 h1: "Plano de saúde negou cirurgia: o que fazer e quais são os seus direitos"
 lead: "A negativa de cirurgia costuma vir com justificativas como “procedimento fora do rol”, “carência”, “doença preexistente” ou “material não autorizado”. Nem sempre essas justificativas se sustentam."
-resumo: |
-  - Se a doença tem cobertura no contrato, o plano em regra **não pode escolher o tratamento** no lugar do médico assistente.
-  - Os **materiais** (órteses, próteses e materiais especiais) ligados ao ato cirúrgico devem ser fornecidos; havendo divergência técnica, a ANS prevê a **junta médica**.
-  - Cirurgias **reparadoras após bariátrica** têm cobertura obrigatória quando têm caráter funcional ou reparador (**Tema 1.069 do STJ**).
-  - Em casos urgentes, é possível pedir **liminar** para que a cirurgia seja autorizada rapidamente.
+entenda: |
+  O médico indicou a cirurgia, os exames estão prontos e a data está próxima. Aí vem a resposta do plano: a cirurgia foi negada, ou foi autorizada sem os materiais pedidos, ou com uma técnica diferente da indicada. A justificativa costuma ser “fora do rol”, “carência” ou “material não necessário”.
+
+  Esta página explica quando a negativa de cirurgia pode ser questionada, quem decide o tratamento e como funciona o pedido de liminar.
 wa_msg: "Olá! Meu plano de saúde negou uma cirurgia (ou os materiais da cirurgia) e gostaria de uma análise."
 wa_tema: "negativa-cirurgia"
 cta_mid_title: "A sua cirurgia foi negada?"
@@ -39,42 +38,68 @@ fontes:
     u: "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm"
   - t: "STF – Critérios para cobertura de tratamentos fora do rol da ANS (ADI 7.265)"
     u: "https://noticias.stf.jus.br/postsnoticias/stf-fixa-criterios-para-que-planos-de-saude-cubram-tratamentos-fora-da-lista-da-ans/"
+  - t: "ANS – Novas regras de atendimento: negativa de cobertura por escrito (RN 623/2024)"
+    u: "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-tem-novas-regras-para-o-relacionamento-entre-operadoras-e-beneficiarios"
 ---
-## Por que o plano nega cirurgias
+A negativa de cirurgia é uma das situações mais angustiantes para quem tem plano de saúde, porque mistura urgência médica e incerteza. A boa notícia é que boa parte dessas negativas segue padrões conhecidos, que podem ser enfrentados com o contrato, a lei e um bom relatório médico.
 
-As justificativas mais comuns para a negativa de cirurgia são:
+## Por que o plano nega cirurgias?
+
+As justificativas mais frequentes são:
 
 - o procedimento **não estaria no rol da ANS** ou não cumpriria a diretriz de utilização;
 - o beneficiário estaria em **carência** ou teria **doença preexistente**;
-- os **materiais** indicados pelo médico (próteses, órteses, materiais especiais) não seriam “necessários”;
-- a técnica indicada (por exemplo, por vídeo ou robótica) seria “experimental” ou mais cara.
+- os **materiais** indicados pelo médico (próteses, órteses, materiais especiais) não seriam necessários ou poderiam ser substituídos;
+- a **técnica** indicada, como a cirurgia por vídeo ou robótica, seria experimental ou mais cara.
 
-Cada justificativa precisa ser analisada à luz do contrato, da lei e do relatório médico. Muitas vezes, ela não resiste a essa análise.
+## Quem decide qual cirurgia fazer?
 
-## Quem decide o tratamento é o médico
+O médico assistente. Quando a doença tem cobertura no contrato, a jurisprudência entende que a operadora não pode substituir o médico na escolha do tratamento, da técnica ou dos materiais.
 
-Quando a doença tem cobertura no contrato, a jurisprudência entende que a operadora não pode substituir o médico assistente na escolha do tratamento. Se houver divergência técnica legítima sobre o procedimento ou os materiais, a ANS prevê a formação de **junta médica**, com prazos e regras próprias. A simples negativa, sem esse procedimento, pode ser questionada.
+Se houver uma divergência técnica legítima, a ANS prevê a formação de **junta médica**, com regras e prazos próprios, para resolver a questão. A simples negativa, sem esse procedimento, pode ser questionada.
 
-## Cirurgias que mais geram negativas
+## Quais cirurgias mais geram negativas?
 
-- **Cirurgias com materiais especiais**, como próteses ortopédicas e stents.
-- **Cirurgias reparadoras após bariátrica**: pelo **Tema 1.069** do STJ, as plásticas de caráter reparador ou funcional indicadas pelo médico têm cobertura obrigatória.
+- **Cirurgias com materiais especiais**, como próteses ortopédicas, stents e materiais de fixação.
+- **Cirurgias reparadoras depois da bariátrica.** Pelo **Tema 1.069** do STJ, as cirurgias plásticas de caráter reparador ou funcional indicadas pelo médico após a cirurgia bariátrica têm cobertura obrigatória. Procedimentos com finalidade apenas estética podem ser excluídos.
 - **Cirurgias oncológicas** e reconstruções após o tratamento do câncer.
-- **Procedimentos fora do rol**: desde a ADI 7.265 (STF), a cobertura depende de critérios técnicos cumulativos, comprovados com o relatório médico.
+- **Procedimentos fora do rol.** Desde a **ADI 7.265** (STF, setembro de 2025), a cobertura depende de critérios técnicos que devem estar presentes ao mesmo tempo, comprovados com o relatório médico.
 
 [[CTA]]
 
-## Quando cabe liminar
+## O plano pode negar por carência?
 
-Se a demora na cirurgia puder causar dano à saúde, é possível pedir ao juiz uma **liminar** para que o plano autorize o procedimento enquanto o processo continua. Para isso, o relatório médico precisa explicar a urgência e os riscos de esperar.
+Depende. Para cirurgias **eletivas**, a carência pode ser de até **180 dias**. Em situações de **urgência e emergência**, a carência máxima é de **24 horas** a partir da contratação, e o STJ considera abusiva qualquer cláusula que preveja prazo maior (**Súmula 597**).
+
+Doenças preexistentes declaradas na contratação podem ter cobertura parcial temporária por até 24 meses para alguns procedimentos de alta complexidade. Cabe à operadora provar que o beneficiário sabia da doença ao contratar.
+
+## Quando cabe liminar?
+
+Quando a demora na cirurgia puder causar dano à saúde. A liminar é uma ordem do juiz, dada no início do processo, para que o plano autorize o procedimento, com os materiais indicados, enquanto a ação continua.
+
+O relatório médico é decisivo. Ele deve explicar o diagnóstico, a cirurgia e os materiais indicados, por que as alternativas não servem, a urgência e os riscos de esperar.
+
+## O que pode ser pedido numa ação?
+
+- A **autorização da cirurgia**, com a técnica e os materiais indicados pelo médico.
+- O **reembolso** do que você pagou por conta própria, se precisou fazer a cirurgia particular.
+- Conforme o caso, **danos morais**.
+
+## O que a operadora costuma alegar, e o que se responde
+
+**“O material pode ser substituído por um mais barato.”** A indicação é do médico. Havendo divergência técnica, existe o caminho da junta médica, que não pode ser substituído por uma negativa.
+
+**“A técnica é experimental.”** É preciso verificar a evidência científica e o reconhecimento do procedimento. Técnicas consolidadas não são experimentais só por serem mais modernas.
+
+**“É cirurgia estética.”** A finalidade é definida pelo quadro clínico. Cirurgias reparadoras e funcionais, como as pós-bariátricas, não se confundem com as estéticas.
 
 ## O que fazer agora
 
-- Peça à operadora a **negativa por escrito**, com o motivo e o número do protocolo.
-- Solicite ao médico um **relatório detalhado**: diagnóstico, cirurgia indicada, materiais, urgência e riscos da demora.
+- Peça à operadora a **negativa por escrito**, com o motivo e o número do protocolo. Desde julho de 2025, ela é obrigada a fornecer (RN 623/2024 da ANS).
+- Solicite ao médico um **relatório detalhado**.
 - Guarde exames, pedidos médicos e orçamentos.
 - Se houver urgência, procure orientação imediatamente.
 
-## Como funciona o atendimento
+## Como é o atendimento
 
-Pelo WhatsApp, você informa a operadora, a cirurgia indicada, o motivo da negativa e se há urgência. Casos urgentes têm prioridade. Com a negativa e o relatório médico, você recebe a orientação sobre as possibilidades e os riscos.
+Pelo WhatsApp, você me informa a operadora, a cirurgia indicada, o motivo da negativa e se há urgência. Casos urgentes são analisados primeiro. Com a negativa e o relatório médico, explico se há fundamento para pedir a cobertura e se cabe liminar.

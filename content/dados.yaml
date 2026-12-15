@@ -9,11 +9,10 @@ nav_main:
   - {label: "Perguntas", url: "/perguntas-frequentes/"}
   - {label: "Quem somos", url: "/quem-somos/"}
 
-bio_curta: >-
-  Advogada especialista em Direito da Saúde, inscrita na OAB/PE sob o nº 59.801. Pós-graduada em Direito Médico e
-  da Saúde, com especialização em direitos das pessoas com Transtorno do Espectro Autista (TEA) e com deficiência e
-  especialização em reajuste de planos de saúde. O Direito da Saúde é todo o seu trabalho: atua exclusivamente na
-  defesa de beneficiários de planos de saúde, em processos de diversos estados, com atendimento próximo e direto.
+bio_curta: |
+  Sou advogada e dedico meu trabalho, por inteiro, ao Direito da Saúde. Sou pós-graduada em Direito Médico e da Saúde e tenho especializações em direitos das pessoas com Transtorno do Espectro Autista (TEA) e com deficiência e em reajuste de plano de saúde.
+
+  No dia a dia, leio contratos, refaço cálculos de mensalidade, examino negativas e relatórios médicos e acompanho pessoalmente cada cliente, de Pernambuco e de outros estados, nas ações contra operadoras de planos de saúde.
 
 alertas:
   - sit: "Plano empresarial (CNPJ) só com a sua família teve aumento alto"
@@ -67,11 +66,32 @@ alertas:
 
 decisoes:
   - fonte: "STF"
+    data: "01/10/2026"
+    titulo: "STF envia à conciliação o reajuste por idade em planos antigos"
+    resumo: "O Supremo suspendeu a discussão sobre o Estatuto da Pessoa Idosa nos contratos anteriores a 2004 (ADC 90 e Tema 381) e buscará uma solução conjunta."
+    url: "https://noticias.stf.jus.br/postsnoticias/discussao-no-stf-sobre-aplicacao-do-estatuto-da-pessoa-idosa-a-planos-de-saude-deve-ter-solucao-conjunta/"
+    img: "idoso"
+    interna: "/reajuste-faixa-etaria-plano-antigo/"
+  - fonte: "ANS"
+    data: "29/05/2026"
+    titulo: "Teto de 5,11% para o reajuste dos planos individuais em 2026/2027"
+    resumo: "O índice vale para planos individuais e familiares com aniversário entre maio de 2026 e abril de 2027. Planos coletivos não têm esse teto."
+    url: "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares"
+    img: "reajuste"
+    interna: "/plano-de-saude-falso-coletivo/"
+  - fonte: "STF"
     data: "18/09/2025"
     titulo: "STF fixa critérios para cobertura de tratamentos fora da lista da ANS"
     resumo: "No julgamento da ADI 7.265, o Supremo manteve a Lei 14.454/2022 e definiu requisitos cumulativos para que o plano cubra procedimento que não está no rol."
     url: "https://noticias.stf.jus.br/postsnoticias/stf-fixa-criterios-para-que-planos-de-saude-cubram-tratamentos-fora-da-lista-da-ans/"
     img: "medicamento"
+    interna: "/negativa-de-cobertura-plano-de-saude/"
+  - fonte: "ANS"
+    data: "RN 623/2024"
+    titulo: "Toda negativa de cobertura deve ser explicada por escrito"
+    resumo: "Desde 1º de julho de 2025, a operadora tem de informar por escrito o motivo de qualquer negativa, mesmo que o beneficiário não peça."
+    url: "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-tem-novas-regras-para-o-relacionamento-entre-operadoras-e-beneficiarios"
+    img: "negativa"
     interna: "/negativa-de-cobertura-plano-de-saude/"
   - fonte: "TJPE · Nugep"
     data: "Tema 1.082 do STJ"
@@ -87,13 +107,6 @@ decisoes:
     url: "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-03-01_08-12_Reajuste-de-plano-de-saude-por-idade-e-valido-desde-que-previsto-em-contrato-e-em-percentual-razoavel.aspx"
     img: "faixa-etaria"
     interna: "/reajuste-plano-de-saude-59-anos/"
-  - fonte: "STF"
-    data: "Tema 381 e ADC 90"
-    titulo: "Estatuto da Pessoa Idosa e reajuste por idade em contratos antigos"
-    resumo: "O STF discute se a proibição de reajuste por idade para pessoas com 60 anos ou mais alcança contratos anteriores a 2004. O tema segue para solução conjunta."
-    url: "https://noticias.stf.jus.br/postsnoticias/discussao-no-stf-sobre-aplicacao-do-estatuto-da-pessoa-idosa-a-planos-de-saude-deve-ter-solucao-conjunta/"
-    img: "idoso"
-    interna: "/reajuste-faixa-etaria-plano-antigo/"
   - fonte: "ANS"
     data: "RN 593/2023"
     titulo: "Regras de notificação antes do cancelamento por falta de pagamento"

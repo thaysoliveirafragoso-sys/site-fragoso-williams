@@ -1,0 +1,20 @@
+# Fotos reais de bancos gratuitos (Pexels), com crédito ao fotógrafo.
+# Os arquivos ficam em static/img/fotos/<chave>-640/-1200 (.webp e .jpg), gerados por tools/fotos.py.
+# Enquanto o arquivo não existir, o site usa a ilustração antiga de mesmo nome.
+acao-contra-plano: {id: 8112166, autor: "Pavel Danilyuk", fonte: Pexels, url: "https://www.pexels.com/photo/clients-and-lawyer-in-an-office-8112166/", alt: "Advogado conversa com clientes sobre documentos em um escritório"}
+cassi: {id: 7477698, autor: "", fonte: Pexels, url: "https://www.pexels.com/pt-br/foto/homem-casal-conjuges-mulher-7477698/", alt: "Casal de idosos confere documentos e contas em casa"}
+cirurgia: {id: 38230470, autor: "", fonte: Pexels, url: "https://www.pexels.com/pt-br/foto/equipe-cirurgica-realizando-operacao-em-teatro-bem-iluminado-38230470/", alt: "Equipe médica realizando cirurgia em centro cirúrgico"}
+exame: {id: 7089390, autor: "MART PRODUCTION", fonte: Pexels, url: "https://www.pexels.com/photo/person-technology-room-health-7089390/", alt: "Paciente fazendo exame de ressonância magnética"}
+faixa-etaria: {id: 7545298, autor: "", fonte: Pexels, url: "https://www.pexels.com/pt-br/foto/homem-pessoa-mesa-olhando-7545298/", alt: "Homem idoso lendo uma conta com expressão preocupada"}
+falso-coletivo: {id: 6963888, autor: "Mikhail Nilov", fonte: Pexels, url: "https://www.pexels.com/photo/a-couple-looking-at-a-paper-on-a-desk-with-a-calculator-6963888/", alt: "Casal confere boletos e faz contas com calculadora em casa"}
+familia: {id: 6134904, autor: "Karola G", fonte: Pexels, url: "https://www.pexels.com/photo/mother-comforting-sad-daughter-6134904/", alt: "Mãe consola a filha em casa"}
+home-care: {id: 29372710, autor: "Jsme MILA", fonte: Pexels, url: "https://www.pexels.com/photo/caregiver-adjusting-bed-in-a-prague-home-library-29372710/", alt: "Cuidadora atende paciente acamado em casa"}
+idoso: {id: 8770136, autor: "", fonte: Pexels, url: "https://www.pexels.com/pt-br/foto/relacao-relacionamento-preocupado-uniao-8770136/", alt: "Casal de idosos preocupado sentado no sofá"}
+inclusao: {id: 30604715, autor: "Saúl Sigüenza", fonte: Pexels, url: "https://www.pexels.com/photo/newborn-baby-with-parents-in-hospital-setting-30604715/", alt: "Pais com o bebê recém-nascido no hospital"}
+medicamento: {id: 593451, autor: "Julie Viken", fonte: Pexels, url: "https://www.pexels.com/photo/five-oblong-medication-pills-593451/", alt: "Cápsulas de medicamento e frasco sobre a mesa"}
+negativa: {id: 7699331, autor: "", fonte: Pexels, url: "https://www.pexels.com/photo/close-up-shot-of-a-woman-having-a-phone-call-7699331/", alt: "Mulher preocupada falando ao telefone"}
+notificacao: {id: 6964331, autor: "Mikhail Nilov", fonte: Pexels, url: "https://www.pexels.com/photo/woman-holding-documents-and-smartphone-6964331/", alt: "Mulher preocupada lendo um documento recebido"}
+reajuste: {id: 6964105, autor: "Mikhail Nilov", fonte: Pexels, url: "https://www.pexels.com/photo/couple-looking-at-their-bills-6964105/", alt: "Casal analisa contas e mensalidades na mesa da cozinha"}
+tea: {id: 8653978, autor: "Mikhail Nilov", fonte: Pexels, url: "https://www.pexels.com/photo/girl-playing-with-cards-while-sitting-on-a-rug-8653978/", alt: "Criança em sessão de terapia com profissional"}
+tratamento: {id: 6129491, autor: "RDNE Stock project", fonte: Pexels, url: "https://www.pexels.com/photo/patient-sleeping-on-a-hospital-bed-6129491/", alt: "Paciente internada recebe a visita de um familiar"}
+urgencia: {id: 6754173, autor: "Pavel Danilyuk", fonte: Pexels, url: "https://www.pexels.com/photo/patient-on-a-stretcher-6754173/", alt: "Socorristas levam paciente em maca para a ambulância"}
