@@ -357,3 +357,16 @@ aside .sticky{position:sticky;top:90px;display:grid;gap:16px}
 .conferir ul{list-style:none;padding:0;margin:0 0 16px}
 .conferir li{margin:4px 0}
 .conferir-n{font-size:.9rem;color:var(--muted);margin:14px 0 0}
+
+/* YouTube: link para o vídeo e convite de inscrição */
+a.video-link{display:block}
+a.video-link .play{position:absolute;inset:0;margin:auto;width:76px;height:54px;border-radius:14px;background:#FF0000;color:#fff;font-size:24px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+a.video-link:hover .play{background:#cc0000}
+.video-card h3 a{color:var(--navy);text-decoration:none}
+.yt-inscreva{display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px;background:#fff;border:1px solid var(--line);border-left:4px solid #FF0000;border-radius:16px;padding:24px 26px;margin:32px 0 8px}
+.yt-inscreva>div:nth-child(2){flex:1 1 420px}
+.yt-inscreva h2{font-size:1.3rem;margin:0 0 6px}
+.yt-inscreva p{margin:0;color:var(--muted)}
+.yt-inscreva .sino{font-size:2.2rem;line-height:1}
+.btn-yt{background:#FF0000;color:#fff;border-radius:10px;padding:12px 20px;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn-yt:hover{background:#cc0000;color:#fff}

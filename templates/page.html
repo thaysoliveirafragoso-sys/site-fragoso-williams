@@ -48,8 +48,8 @@
     <div class="grid grid-3 videos">
       {% for v in videos %}
       <article class="video-card">
-        <div class="video" data-yt="{{ v.id }}" style="background-image:url(https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg)" role="button" aria-label="Assistir: {{ v.titulo }}"><button type="button" aria-hidden="true">▶</button></div>
-        <h3>{{ v.titulo }}</h3>
+        <a class="video video-link" href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener" style="background-image:url(https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg)" aria-label="Assistir no YouTube: {{ v.titulo }}"><span class="play" aria-hidden="true">▶</span></a>
+        <h3><a href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener">{{ v.titulo }}</a></h3>
         {% if v.descricao %}<p>{{ v.descricao }}</p>{% endif %}
         {% if v.area_page %}<a class="more" href="{{ v.area_page.url }}">Ler o guia: {{ v.area_page.menu }} →</a>{% endif %}
       </article>
@@ -58,7 +58,14 @@
     {% else %}
     <div class="em-construcao"><strong>Vídeos em breve</strong>Os vídeos do canal do escritório no YouTube serão reunidos aqui, organizados por tema. Enquanto isso, os guias completos de cada assunto estão em <a href="/areas-de-atuacao/">Áreas de atuação</a>.</div>
     {% endif %}
-    {% if site.youtube %}<p style="margin-top:24px"><a class="btn btn-line" href="{{ site.youtube }}" target="_blank" rel="noopener">Ver o canal no YouTube ↗</a></p>{% endif %}
+    <div class="yt-inscreva">
+      <div class="sino" aria-hidden="true">🔔</div>
+      <div>
+        <h2>Inscreva-se no canal e ative as notificações</h2>
+        <p>Toque em <strong>Inscrever-se</strong> e depois no <strong>sino 🔔</strong>, escolhendo <strong>“Todas”</strong>. Assim você recebe um aviso sempre que sair um vídeo novo sobre reajustes, negativas de cobertura, dependentes e outros direitos de quem tem plano de saúde.</p>
+      </div>
+      {% if site.youtube %}<a class="btn btn-yt" href="{{ site.youtube }}{{ '&' if '?' in site.youtube else '?' }}sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se no canal</a>{% endif %}
+    </div>
   {% elif page.template_extra == "artigos" %}
     {% if artigos_cats %}
     <nav class="chips" aria-label="Temas">{% for c in artigos_cats %}<a href="#{{ c|lower|replace(' ','-') }}">{{ c }}</a>{% endfor %}</nav>
