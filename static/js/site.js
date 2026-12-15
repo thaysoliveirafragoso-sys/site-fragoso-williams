@@ -44,8 +44,8 @@
       }).filter(function(x){ return x.s > 0; }).sort(function(a,b){ return b.s - a.s; }).slice(0,6);
       res.forEach(function(x){
         var li = document.createElement('li'), a = document.createElement('a');
-        a.href = x.p.u; a.innerHTML = '<strong></strong><span></span>';
-        a.firstChild.textContent = x.p.t; a.lastChild.textContent = x.p.d;
+        a.href = x.p.u; a.innerHTML = '<em class="tipo"></em><strong></strong><span></span>';
+        a.children[0].textContent = x.p.c || ''; a.children[1].textContent = x.p.t; a.children[2].textContent = x.p.d;
         li.appendChild(a); out.appendChild(li);
       });
     });

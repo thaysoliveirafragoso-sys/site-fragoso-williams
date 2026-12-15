@@ -333,3 +333,20 @@ aside .sticky{position:sticky;top:90px;display:grid;gap:16px}
 .top .cta-top{white-space:nowrap}
 @media(min-width:1180px){.nav a,.nav .dd>button{font-size:.92rem;padding:8px 8px}.top .cta-top{padding:10px 14px;font-size:.78rem}}
 @media(max-width:1299px){.top .cta-top{display:none!important}}
+
+/* Paginação das notícias */
+.paginacao{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:34px 0 8px}
+.paginacao a,.paginacao span{min-width:42px;height:42px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;font-weight:600;color:var(--navy)}
+.paginacao span[aria-current]{background:var(--navy);border-color:var(--navy);color:#fff}
+.paginacao a:hover{border-color:var(--navy)}
+/* Vídeos */
+.video-card .video{margin-bottom:14px}
+.video-card h3{font-size:1.12rem;margin:0 0 6px}
+.video-card p{color:var(--muted);margin:0 0 8px}
+/* Tipo do resultado da busca */
+.search-results .tipo{display:block;font-style:normal;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d, #8a6d2b);font-weight:700;margin-bottom:2px}
+/* Cabeçalho com 8 itens: o logotipo nunca encolhe */
+.brand{flex-shrink:0}
+@media(max-width:1479px){.top .cta-top{display:none!important}}
+@media(min-width:900px) and (max-width:1399px){.brand img{height:54px}.top .wrap{gap:10px}}
+@media(min-width:900px) and (max-width:1179px){.nav>a[href*="acao-contra-plano-de-saude"]{display:none}.nav a,.nav .dd>button{font-size:.86rem;padding:8px 6px}}

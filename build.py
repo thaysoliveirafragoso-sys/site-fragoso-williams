@@ -132,7 +132,7 @@ def main():
                                 "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", f["a_html"])}}
                                for f in faqs]}
 
-    def write(url, tpl, page, schemas, extra=None, index=True, keywords=""):
+    def write(url, tpl, page, schemas, extra=None, index=True, keywords="", tipo=None):
         out = DIST / url.strip("/") / "index.html" if url != "/" else DIST / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         ctx = dict(common, page=page, schemas=schemas)
@@ -141,7 +141,7 @@ def main():
         out.write_text(env.get_template(tpl).render(**ctx), encoding="utf-8")
         if index and not page.get("noindex"):
             pages_out.append({"u": url, "t": page.get("h1") or page["title"], "d": page["description"],
-                              "k": keywords, "lastmod": page.get("lastmod", today.isoformat())})
+                              "k": keywords, "lastmod": page.get("lastmod", today.isoformat()), "tipo": tipo})
 
     def prep_faq(items):
         return [dict(f, a_html=md(f["a"])) for f in (items or [])]
@@ -176,7 +176,7 @@ def main():
         schemas = [org, person, crumb_schema(cr), art]
         if page["faq"]:
             schemas.append(faq_schema(page["faq"]))
-        write(a["url"], "area.html", page, schemas, keywords=" ".join(a.get("palavras_chave", [])))
+        write(a["url"], "area.html", page, schemas, keywords=" ".join(a.get("palavras_chave", [])), tipo=kind)
 
     # Artigos (somente aprovados; em --preview inclui os em revisão)
     artigos = []
@@ -230,6 +230,28 @@ def main():
             schemas.append(faq_schema([f for g in groups for f in g["itens"]]))
         if meta["slug"] == "quem-somos":
             schemas = [org, person, crumb_schema(cr)]
+        if meta.get("template_extra") == "videos":
+            extra["videos"] = data.get("videos") or []
+            for v in extra["videos"]:
+                v["area_page"] = by_slug.get(v.get("area"))
+        if meta.get("template_extra") == "decisoes":
+            # Notícias em páginas de 9, da mais recente para a mais antiga
+            por = 9
+            lista = data["decisoes"]
+            total = max(1, -(-len(lista) // por))
+            def purl(n):
+                return url if n == 1 else f"{url}pagina/{n}/"
+            for n in range(1, total + 1):
+                pg = dict(page, url=purl(n))
+                if n > 1:
+                    pg["title"] = meta["title"].replace(" |", f" – página {n} |", 1)
+                    pg["crumbs"] = crumbs((meta["menu"], url), (f"Página {n}", purl(n)))
+                ex = dict(extra, noticias_lista=lista[(n - 1) * por:n * por],
+                          pag={"atual": n, "total": total, "urls": [purl(i) for i in range(1, total + 1)],
+                               "ant": purl(n - 1) if n > 1 else None, "prox": purl(n + 1) if n < total else None})
+                write(purl(n), "page.html", pg, [org, crumb_schema(pg["crumbs"])], extra=ex,
+                      keywords=" ".join(meta.get("palavras_chave", [])) if n == 1 else "")
+            continue
         write(url, "page.html", page, schemas, extra=extra, keywords=" ".join(meta.get("palavras_chave", [])))
 
     # Lista de artigos, agrupada por tema
@@ -252,8 +274,12 @@ def main():
     (DIST / "404.html").write_text(env.get_template("page.html").render(**common, page=page, schemas=[]), encoding="utf-8")
 
     # Busca, sitemap, robots, manifest, CNAME
-    (DIST / "busca.json").write_text(json.dumps([{k: p[k] for k in ("u", "t", "d", "k")} for p in pages_out],
-                                                ensure_ascii=False), encoding="utf-8")
+    # A busca da página inicial mostra só as áreas de atuação e os artigos publicados
+    rotulo = {"area": "Área de atuação", "artigo": "Artigo"}
+    busca = [dict({k: p[k] for k in ("u", "t", "d", "k")}, c=rotulo[p["tipo"]])
+             for p in pages_out if p.get("tipo") in rotulo]
+    busca.sort(key=lambda x: x["c"] != "Área de atuação")
+    (DIST / "busca.json").write_text(json.dumps(busca, ensure_ascii=False), encoding="utf-8")
     urls = "".join(f"<url><loc>{site['url']}{p['u']}</loc><lastmod>{p['lastmod']}</lastmod></url>" for p in pages_out)
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>'
                                       f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',

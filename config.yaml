@@ -7,6 +7,7 @@ site:
   phone_display: "(81) 99398-2881"
   wa_default: "Olá! Vim pelo site da Fragoso Williams e gostaria de uma análise do meu plano de saúde."
   same_as: []                    # links do Instagram/YouTube do escritório
+  youtube: ""                    # link do canal do escritório no YouTube (aparece na página de vídeos)
   gsc_verification: ""           # código de verificação do Google Search Console
   meta_domain_verification: ""   # verificação de domínio do Meta Business
 

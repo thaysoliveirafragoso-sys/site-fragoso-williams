@@ -27,14 +27,37 @@
     {% endfor %}
   {% elif page.template_extra == "decisoes" %}
     <div class="grid grid-3">
-      {% for d in decisions %}
+      {% for d in noticias_lista %}
       <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
         {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
         <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
       </a>
       {% endfor %}
     </div>
+    {% if pag and pag.total > 1 %}
+    <nav class="paginacao" aria-label="Páginas de notícias">
+      {% if pag.ant %}<a class="seta" href="{{ pag.ant }}" rel="prev">← Anteriores</a>{% endif %}
+      {% for u in pag.urls %}{% if loop.index == pag.atual %}<span aria-current="page">{{ loop.index }}</span>{% else %}<a href="{{ u }}">{{ loop.index }}</a>{% endif %}{% endfor %}
+      {% if pag.prox %}<a class="seta" href="{{ pag.prox }}" rel="next">Mais notícias →</a>{% endif %}
+    </nav>
+    {% endif %}
     <p class="note">Os links levam às notícias publicadas nos sites oficiais do STJ e dos Tribunais de Justiça. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+  {% elif page.template_extra == "videos" %}
+    {% if videos %}
+    <div class="grid grid-3 videos">
+      {% for v in videos %}
+      <article class="video-card">
+        <div class="video" data-yt="{{ v.id }}" style="background-image:url(https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg)" role="button" aria-label="Assistir: {{ v.titulo }}"><button type="button" aria-hidden="true">▶</button></div>
+        <h3>{{ v.titulo }}</h3>
+        {% if v.descricao %}<p>{{ v.descricao }}</p>{% endif %}
+        {% if v.area_page %}<a class="more" href="{{ v.area_page.url }}">Ler o guia: {{ v.area_page.menu }} →</a>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="em-construcao"><strong>Vídeos em breve</strong>Os vídeos do canal do escritório no YouTube serão reunidos aqui, organizados por tema. Enquanto isso, os guias completos de cada assunto estão em <a href="/areas-de-atuacao/">Áreas de atuação</a>.</div>
+    {% endif %}
+    {% if site.youtube %}<p style="margin-top:24px"><a class="btn btn-line" href="{{ site.youtube }}" target="_blank" rel="noopener">Ver o canal no YouTube ↗</a></p>{% endif %}
   {% elif page.template_extra == "artigos" %}
     {% if artigos_cats %}
     <nav class="chips" aria-label="Temas">{% for c in artigos_cats %}<a href="#{{ c|lower|replace(' ','-') }}">{{ c }}</a>{% endfor %}</nav>

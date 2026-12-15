@@ -7,6 +7,7 @@ nav_main:
   - {label: "Ação contra plano de saúde", url: "/acao-contra-plano-de-saude/"}
   - {label: "Artigos", url: "/artigos/"}
   - {label: "Notícias do Judiciário", url: "/noticias-do-judiciario/"}
+  - {label: "YouTube", url: "/videos/"}
   - {label: "Quem somos", url: "/quem-somos/"}
   - {label: "Perguntas", url: "/perguntas-frequentes/"}
 
@@ -209,3 +210,12 @@ faq_grupos:
         a: "Não em todos os casos. O STJ considera válido o reajuste por faixa etária quando há previsão contratual, respeito às normas da ANS e percentuais razoáveis (Tema 952). Nos contratos firmados a partir de 2004, não há reajuste por idade depois dos 59 anos, porque o Estatuto da Pessoa Idosa proíbe a cobrança diferenciada em razão da idade. Para contratos mais antigos, a questão está em discussão no STF."
       - q: "Preciso guardar os boletos antigos?"
         a: "Sim. O histórico de valores é essencial para demonstrar os reajustes e calcular eventuais diferenças. Extratos do aplicativo da operadora e do banco também ajudam."
+
+# Vídeos do YouTube exibidos em /videos/ (mais recente primeiro).
+# id: o código depois de "v=" no link do vídeo; area: slug da página de área relacionada (opcional).
+# Exemplo:
+#  - id: "XXXXXXXXXXX"
+#    titulo: "Plano empresarial só com a família: o que é falso coletivo"
+#    descricao: "Como identificar e o que fazer quando o reajuste é de plano coletivo."
+#    area: plano-de-saude-falso-coletivo
+videos: []
