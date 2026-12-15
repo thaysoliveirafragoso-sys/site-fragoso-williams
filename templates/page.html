@@ -34,7 +34,7 @@
       </a>
       {% endfor %}
     </div>
-    <p class="note">Os links levam às páginas oficiais dos tribunais e da ANS. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+    <p class="note">Os links levam às notícias publicadas nos sites oficiais do STJ e dos Tribunais de Justiça. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
   {% elif page.template_extra == "artigos" %}
     {% if artigos_cats %}
     <nav class="chips" aria-label="Temas">{% for c in artigos_cats %}<a href="#{{ c|lower|replace(' ','-') }}">{{ c }}</a>{% endfor %}</nav>
