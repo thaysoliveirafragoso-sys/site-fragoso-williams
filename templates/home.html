@@ -104,7 +104,47 @@
   </div>
 </section>
 
-<section class="sec sec-alt">
+{% if artigos_home %}
+<section class="sec sec-alt" id="artigos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" style="color:var(--gold-ink)">Artigos e conteúdos</span>
+      <h2>Artigos do escritório</h2>
+      <p>Textos escritos pela advogada a partir de decisões e normas recentes, com explicação do que muda na prática para quem tem plano de saúde.</p>
+    </div>
+    <div class="grid grid-3">
+      {% for a in artigos_home %}
+      <a class="media-card" href="{{ a.url }}">
+        {{ m.foto(fotos, a.imagem, "", false, "(min-width:900px) 360px, 100vw") }}
+        <div class="bd"><span class="src">{{ a.categoria }} · {{ a.date_human }}{% if a.status == "revisao" %} · <em>em revisão</em>{% endif %}</span><h3>{{ a.h1 }}</h3><p>{{ a.description }}</p><span class="go">Ler o artigo →</span></div>
+      </a>
+      {% endfor %}
+    </div>
+    <p style="margin-top:22px"><a class="btn btn-line" href="/artigos/">Ver todos os artigos</a></p>
+  </div>
+</section>
+{% endif %}
+
+<section class="sec" id="noticias">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" style="color:var(--gold-ink)">Notícias do Judiciário</span>
+      <h2>O que o Judiciário e a ANS têm decidido</h2>
+      <p>Decisões e normas publicadas diretamente pelos tribunais e pela ANS, explicadas em linguagem simples.</p>
+    </div>
+    <div class="grid grid-3">
+      {% for d in decisions[:3] %}
+      <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
+        {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
+        <div class="bd"><span class="src">{{ d.fonte }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
+      </a>
+      {% endfor %}
+    </div>
+    <p style="margin-top:22px"><a class="btn btn-line" href="/noticias-do-judiciario/">Ver todas as notícias</a></p>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="sinais">
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Sinais de alerta</span>
@@ -124,23 +164,23 @@
   </div>
 </section>
 
-<section class="sec sec-navy">
+<section class="sec sec-navy" id="como-trabalhamos">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Como eu trabalho</span>
-      <h2>Primeiro eu entendo o seu caso. Depois, você decide o caminho.</h2>
-      <p>Não existe atendimento padrão, porque não existe contrato igual. Quem conduz cada etapa sou eu, do primeiro contato ao fim do processo.</p>
+      <span class="kicker">Como trabalhamos</span>
+      <h2>Primeiro, entender o seu caso. Depois, você decide o caminho.</h2>
+      <p>Não existe atendimento padrão, porque não existe contrato igual. Cada etapa é conduzida diretamente pela advogada responsável, do primeiro contato ao fim do processo.</p>
     </div>
     <ol class="steps">
-      <li><strong>Você me conta o que aconteceu</strong>Pelo WhatsApp, sem formulário. Pergunto o essencial: a operadora, quando o plano foi contratado, quantas pessoas estão nele e quanto você paga hoje.</li>
-      <li><strong>Eu leio os seus documentos</strong>Contrato, boletos, cartas de reajuste, negativa ou relatório médico. Nos casos de reajuste, refaço a conta do que foi cobrado ao longo dos anos.</li>
-      <li><strong>Você recebe uma resposta honesta</strong>Explico se há fundamento para questionar, qual seria o caminho, quanto tempo costuma levar e quais são os riscos. Se não valer a pena, eu também digo.</li>
-      <li><strong>Se decidir seguir, acompanho de perto</strong>As condições ficam por escrito antes de qualquer passo. Durante o processo, você fala diretamente comigo e entende cada decisão.</li>
+      <li><strong>Você conta o que aconteceu</strong>Pelo WhatsApp, sem formulário. A conversa começa pelo essencial: a operadora, quando o plano foi contratado, quantas pessoas estão nele e quanto você paga hoje.</li>
+      <li><strong>Os documentos são analisados</strong>Contrato, boletos, cartas de reajuste, negativa ou relatório médico. Nos casos de reajuste, a conta do que foi cobrado ao longo dos anos é refeita.</li>
+      <li><strong>Você recebe uma resposta honesta</strong>Se há fundamento para questionar, qual seria o caminho, quanto tempo costuma levar e quais são os riscos. Se não valer a pena, isso também é dito.</li>
+      <li><strong>Se decidir seguir, o acompanhamento é próximo</strong>As condições ficam por escrito antes de qualquer passo. Durante o processo, o contato é direto com a advogada e cada decisão é explicada.</li>
     </ol>
   </div>
 </section>
 
-<section class="sec">
+<section class="sec" id="advogada">
   <div class="wrap about">
     <picture>
       <source type="image/webp" srcset="/img/thays-retrato-480.webp 480w, /img/thays-retrato-900.webp 900w" sizes="(min-width:900px) 420px, 100vw">
@@ -153,34 +193,16 @@
       <div class="badges">
         <span class="badge">OAB/PE {{ site.oab }}</span>
         <span class="badge">Pós-graduada em Direito Médico e da Saúde</span>
-        <span class="badge">Especialização em direitos das pessoas com TEA e com deficiência</span>
-        <span class="badge">Especialização em reajuste de plano de saúde</span>
+        <span class="badge">Especialização em direitos das pessoas com TEA e PCD</span>
+        <span class="badge">Especialização em Reajuste de Plano de Saúde</span>
       </div>
       <a class="btn btn-line" href="/quem-somos/">Conhecer a advogada</a>
     </div>
   </div>
 </section>
 
-<section class="sec sec-alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker" style="color:var(--gold-ink)">Decisões dos Tribunais</span>
-      <h2>O que o Judiciário e a ANS têm decidido</h2>
-      <p>Decisões e normas publicadas diretamente pelos tribunais e pela ANS, explicadas em linguagem simples.</p>
-    </div>
-    <div class="grid grid-3">
-      {% for d in decisions[:3] %}
-      <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
-        {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ d.fonte }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
-      </a>
-      {% endfor %}
-    </div>
-    <p style="margin-top:22px"><a class="btn btn-line" href="/decisoes-dos-tribunais/">Ver todas as decisões</a></p>
-  </div>
-</section>
 
-<section class="sec">
+<section class="sec sec-alt" id="perguntas">
   <div class="wrap read faq">
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Perguntas frequentes</span>
@@ -193,7 +215,7 @@
   </div>
 </section>
 
-<section class="sec" style="padding-top:0">
+<section class="sec">
   <div class="wrap">
     <div class="cta-band">
       <div>

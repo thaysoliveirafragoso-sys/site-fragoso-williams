@@ -178,19 +178,28 @@ def main():
             schemas.append(faq_schema(page["faq"]))
         write(a["url"], "area.html", page, schemas, keywords=" ".join(a.get("palavras_chave", [])))
 
-    for a in areas:
-        build_article(a, "area", crumbs(("Áreas de atuação", "/areas-de-atuacao/"), (a["menu"], a["url"])))
-
     # Artigos (somente aprovados; em --preview inclui os em revisão)
     artigos = []
     for p in sorted((ROOT / "content" / "artigos").glob("*.md")):
         meta, body = read_md(p)
         status = meta.get("status", "rascunho")
         if status == "publicado" or (PREVIEW and status == "revisao"):
-            meta["url"] = f"/{meta['slug']}/"
+            meta["url"] = f"/artigos/{meta['slug']}/"
             meta["body"] = body
+            pub = meta.get("publicado", today)
+            if isinstance(pub, str):
+                pub = dt.date.fromisoformat(pub)
+            meta["date_human"] = data_br(pub)
+            meta.setdefault("atualizado", pub)
+            meta["area_page"] = by_slug.get(meta.get("area"))
             artigos.append(meta)
+    artigos.sort(key=lambda x: str(x.get("publicado")), reverse=True)
+
+    for a in areas:
+        a["artigos_rel"] = [x for x in artigos if x.get("area") == a["slug"]]
+        build_article(a, "area", crumbs(("Áreas de atuação", "/areas-de-atuacao/"), (a["menu"], a["url"])))
     for a in artigos:
+        a.setdefault("relacionados", [a["area"]] if a.get("area") else [])
         build_article(a, "artigo", crumbs(("Artigos", "/artigos/"), (a["h1"][:40] + "…", a["url"])))
 
     # Páginas institucionais
@@ -206,7 +215,7 @@ def main():
                         "url": site["url"] + "/", "inLanguage": "pt-BR"}, faq_schema(faq_home)]
             alert = [dict(r, url=by_slug[r["area"]]["url"]) for r in data["alertas"]]
             write("/", "home.html", page, schemas,
-                  extra=dict(faq_home=faq_home, alert_rows=alert, bio_short=data["bio_curta"], bio_short_html=md(data["bio_curta"])),
+                  extra=dict(faq_home=faq_home, alert_rows=alert, artigos_home=artigos[:3], bio_short=data["bio_curta"], bio_short_html=md(data["bio_curta"])),
                   keywords="advogado plano de saude advogada")
             continue
         cr = crumbs((meta["menu"], url))
@@ -223,16 +232,17 @@ def main():
             schemas = [org, person, crumb_schema(cr)]
         write(url, "page.html", page, schemas, extra=extra, keywords=" ".join(meta.get("palavras_chave", [])))
 
-    # Lista de artigos (só existe quando houver artigo publicado)
-    if artigos:
-        cr = crumbs(("Artigos", "/artigos/"))
-        lis = "".join(f'<article class="card"><span class="tag">{html.escape(a.get("categoria", "Artigo"))}</span>'
-                      f'<h3><a href="{a["url"]}">{html.escape(a["h1"])}</a></h3><p>{html.escape(a["description"])}</p></article>'
-                      for a in sorted(artigos, key=lambda x: str(x.get("publicado")), reverse=True))
-        page = {"title": "Artigos sobre planos de saúde | Fragoso Williams", "h1": "Artigos e notícias",
-                "description": "Artigos e notícias sobre reajustes, CASSI, falso coletivo, negativas e direitos dos beneficiários de planos de saúde.",
-                "crumbs": cr, "url": "/artigos/", "html": f'<div class="grid grid-3">{lis}</div>', "kind": "pagina"}
-        write("/artigos/", "page.html", page, [org, crumb_schema(cr)])
+    # Lista de artigos, agrupada por tema
+    cr = crumbs(("Artigos", "/artigos/"))
+    cats = {}
+    for x in artigos:
+        cats.setdefault(x.get("categoria", "Outros temas"), []).append(x)
+    page = {"title": "Artigos sobre planos de saúde | Fragoso Williams Advocacia da Saúde", "h1": "Artigos e conteúdos",
+            "lead": "Textos escritos pela advogada Thays Fragoso Williams a partir de decisões dos tribunais e normas da ANS, explicando o que muda na prática para quem tem plano de saúde.",
+            "description": "Artigos sobre reajustes, falso coletivo, CASSI, negativas de cobertura, dependentes e cancelamento de planos de saúde, com base em decisões e normas oficiais.",
+            "crumbs": cr, "url": "/artigos/", "kind": "pagina", "template_extra": "artigos", "menu": "Artigos"}
+    write("/artigos/", "page.html", page, [org, crumb_schema(cr)], extra={"artigos_cats": cats},
+          keywords="artigos plano de saude noticias reajuste")
 
     # 404
     page = {"title": "Página não encontrada | Fragoso Williams", "h1": "Página não encontrada",

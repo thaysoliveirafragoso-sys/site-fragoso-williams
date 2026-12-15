@@ -8,19 +8,25 @@
     </ol>
     <h1>{{ page.h1 }}</h1>
     {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
-    <p class="meta">Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · Atualizado em {{ page.date_human }}</p>
+    <p class="meta">{% if page.kind == "artigo" %}<span class="cat">{{ page.categoria }}</span> · {% endif %}Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · {% if page.kind == "artigo" %}Publicado{% else %}Atualizado{% endif %} em {{ page.date_human }}</p>
   </div>
 </section>
 <div class="wrap layout">
   <article class="prose">
+    {% if page.status == "revisao" %}<p class="draft">Rascunho em revisão: este artigo só será publicado após a aprovação da Dra. Thays.</p>{% endif %}
     {% if page.entenda %}<section class="entenda" aria-label="Entenda o caso"><p class="entenda-t">Entenda o caso</p>{{ page.entenda|safe }}</section>{% endif %}
-    {% if page.imagem and not page.youtube %}<figure class="page-fig">{{ m.foto(fotos, page.imagem, page.imagem_alt or "", true) }}<figcaption>Imagem ilustrativa. {{ m.credito(fotos, page.imagem) if fotos.get(page.imagem) and fotos[page.imagem].ok else "" }}</figcaption></figure>{% endif %}
+    {% if page.imagem and not page.youtube and page.kind != "artigo" %}<figure class="page-fig">{{ m.foto(fotos, page.imagem, page.imagem_alt or "", true) }}<figcaption>Imagem ilustrativa. {{ m.credito(fotos, page.imagem) if fotos.get(page.imagem) and fotos[page.imagem].ok else "" }}</figcaption></figure>{% endif %}
+    {% if page.kind == "artigo" and not page.youtube %}<div class="video-ph"><strong>Espaço do vídeo deste artigo</strong>O vídeo gravado sobre o tema entra aqui, logo no início da leitura.</div>{% endif %}
     {% if page.youtube %}<div class="video" data-yt="{{ page.youtube }}" style="background-image:url(https://i.ytimg.com/vi/{{ page.youtube }}/hqdefault.jpg)" role="button" aria-label="Assistir ao vídeo"><button type="button" aria-hidden="true">▶</button></div>{% endif %}
     {% if page.toc|length > 2 %}
     <nav class="toc" aria-label="Nesta página"><strong>Nesta página</strong>
       <ol>{% for t in page.toc %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ol>
     </nav>{% endif %}
     {{ page.html|safe }}
+    {% if page.artigos_rel %}
+    <h2 id="artigos-do-tema">Artigos sobre este tema</h2>
+    <ul class="art-list">{% for x in page.artigos_rel %}<li><a href="{{ x.url }}">{{ x.h1 }}</a><span>{{ x.date_human }}</span></li>{% endfor %}</ul>
+    {% endif %}
     {% if page.faq %}
     <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
     <div class="faq">
@@ -36,7 +42,7 @@
     </div>
     <div class="authorbox">
       <img src="/img/thays-avatar.webp" alt="" width="72" height="72" loading="lazy">
-      <p><strong>Escrito por {{ site.lawyer }}</strong>, advogada (OAB/PE {{ site.oab }}) com atuação exclusiva em Direito da Saúde. Pós-graduada em Direito Médico e da Saúde, com especializações em direitos das pessoas com TEA e com deficiência e em reajuste de plano de saúde. <a href="/quem-somos/">Conheça a advogada</a>.</p>
+      <p><strong>Escrito por {{ site.lawyer }}</strong>, advogada (OAB/PE {{ site.oab }}) com atuação exclusiva em Direito da Saúde. Pós-graduada em Direito Médico e da Saúde; Especialização em direitos das pessoas com TEA e PCD; Especialização em Reajuste de Plano de Saúde. <a href="/quem-somos/">Conheça a advogada</a>.</p>
     </div>
     {% if page.fontes %}
     <h2 id="fontes">Onde conferir as informações desta página</h2>

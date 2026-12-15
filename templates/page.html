@@ -35,6 +35,23 @@
       {% endfor %}
     </div>
     <p class="note">Os links levam às páginas oficiais dos tribunais e da ANS. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+  {% elif page.template_extra == "artigos" %}
+    {% if artigos_cats %}
+    <nav class="chips" aria-label="Temas">{% for c in artigos_cats %}<a href="#{{ c|lower|replace(' ','-') }}">{{ c }}</a>{% endfor %}</nav>
+    {% for c, itens in artigos_cats.items() %}
+    <h2 id="{{ c|lower|replace(' ','-') }}">{{ c }}</h2>
+    <div class="grid grid-3">
+      {% for a in itens %}
+      <a class="media-card" href="{{ a.url }}">
+        {{ m.foto(fotos, a.imagem, "", false, "(min-width:900px) 360px, 100vw") }}
+        <div class="bd"><span class="src">{{ a.date_human }}{% if a.status == "revisao" %} · <em>em revisão</em>{% endif %}</span><h3>{{ a.h1 }}</h3><p>{{ a.description }}</p><span class="go">Ler o artigo →</span></div>
+      </a>
+      {% endfor %}
+    </div>
+    {% endfor %}
+    {% else %}
+    <p class="lead-muted">Os primeiros artigos estão em preparação.</p>
+    {% endif %}
   {% elif page.template_extra == "faq" %}
     <div class="read faq">
       {% for g in faq_groups %}
