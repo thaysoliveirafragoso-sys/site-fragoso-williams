@@ -22,6 +22,7 @@ cta_mid_title: "O seu plano é anterior a 1999?"
 cta_mid_text: "Envie pelo WhatsApp a operadora, o ano de contratação, a sua idade e os valores antes e depois do aumento."
 palavras_chave: ["plano antigo", "plano anterior 1999", "plano nao regulamentado", "reajuste faixa etaria plano antigo", "aumento por idade plano antigo", "estatuto do idoso plano de saude", "tema 381 stf", "plano nao adaptado"]
 relacionados: [reajuste-plano-de-saude-59-anos, cassi-familia-1-reajuste, plano-de-saude-falso-coletivo]
+imagem: "idoso"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

@@ -13,6 +13,7 @@
 </section>
 <div class="wrap layout">
   <article class="prose">
+    {% if page.imagem and not page.youtube %}<figure class="page-fig"><img src="/img/ilu/{{ page.imagem }}.webp" alt="{{ page.imagem_alt or '' }}" width="1200" height="675"><figcaption>Imagem ilustrativa.</figcaption></figure>{% endif %}
     {% if page.youtube %}<div class="video" data-yt="{{ page.youtube }}" style="background-image:url(https://i.ytimg.com/vi/{{ page.youtube }}/hqdefault.jpg)" role="button" aria-label="Assistir ao vídeo"><button type="button" aria-hidden="true">▶</button></div>{% endif %}
     {% if page.resumo %}<div class="resumo"><p class="resumo-t">Resumo rápido</p>{{ page.resumo|safe }}</div>{% endif %}
     {% if page.toc|length > 2 %}
@@ -35,7 +36,7 @@
     </div>
     <div class="authorbox">
       <img src="/img/thays-avatar.webp" alt="" width="72" height="72" loading="lazy">
-      <p><strong>Escrito por {{ site.lawyer }}</strong>, advogada (OAB/PE {{ site.oab }}) com atuação em Direito da Saúde Suplementar. <a href="/quem-somos/">Conheça a advogada</a>.</p>
+      <p><strong>Escrito por {{ site.lawyer }}</strong>, advogada especialista em Direito da Saúde (OAB/PE {{ site.oab }}), pós-graduada em Direito Médico e da Saúde. <a href="/quem-somos/">Conheça a advogada</a>.</p>
     </div>
     {% if page.fontes %}
     <h2 id="fontes">Onde conferir as informações desta página</h2>

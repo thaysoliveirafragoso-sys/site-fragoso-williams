@@ -34,14 +34,14 @@
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="{{ site.name }} – página inicial"><img src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="64" height="44"></a>
+    <a class="brand" href="/" aria-label="{{ site.name }} – página inicial"><img src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="93" height="64"></a>
     <nav class="nav" aria-label="Menu principal">
       <div class="dd">
-        <button type="button" aria-haspopup="true">Áreas de atuação ▾</button>
-        <div class="dd-menu">
-          {% for g in nav_groups %}<div class="grp">{{ g.name }}</div>
-          {% for p in g.pages %}<a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.menu }}</a>{% endfor %}{% endfor %}
-          <a href="/areas-de-atuacao/"><strong>Ver todas as áreas →</strong></a>
+        <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="dd-menu">Áreas de atuação ▾</button>
+        <div class="dd-menu" id="dd-menu">
+          {% for g in nav_groups %}<div><div class="grp">{{ g.name }}</div>
+          {% for p in g.pages %}<a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.menu }}</a>{% endfor %}</div>{% endfor %}
+          <a class="all" href="/areas-de-atuacao/"><strong>Ver todas as áreas de atuação →</strong></a>
         </div>
       </div>
       {% for item in nav_main %}<a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
@@ -63,18 +63,15 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <img src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="81" height="56" loading="lazy">
-        <p>Advocacia dedicada a beneficiários de planos de saúde: reajustes, negativas de cobertura, dependentes e cancelamentos.</p>
+        <img src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="122" height="84" loading="lazy">
+        <p>Advocacia especializada em Direito da Saúde, dedicada exclusivamente aos beneficiários de planos de saúde.</p>
         <p>{{ site.lawyer }} · OAB/PE {{ site.oab }}</p>
       </div>
-      <div>
-        <h4>Reajuste e mensalidade</h4>
-        <ul>{% for p in nav_groups[0].pages %}<li><a href="{{ p.url }}">{{ p.menu }}</a></li>{% endfor %}</ul>
+      {% for g in nav_groups %}<div>
+        <h4>{{ g.name }}</h4>
+        <ul>{% for p in g.pages %}<li><a href="{{ p.url }}">{{ p.menu }}</a></li>{% endfor %}</ul>
       </div>
-      <div>
-        <h4>Outros direitos</h4>
-        <ul>{% for p in nav_groups[1].pages %}<li><a href="{{ p.url }}">{{ p.menu }}</a></li>{% endfor %}</ul>
-      </div>
+      {% endfor %}
       <div>
         <h4>Contato</h4>
         <ul>
@@ -90,7 +87,7 @@
     </div>
   </div>
 </footer>
-{{ m.wa(site, page.wa_msg or site.wa_default, "Falar no WhatsApp", page.wa_tema or "geral", "flutuante", "wa-float") }}
+{{ m.wa(site, page.wa_msg or site.wa_default, "WhatsApp", page.wa_tema or "geral", "flutuante", "wa-float") }}
 <div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies">
   Usamos cookies de medição (Google e Meta) apenas com a sua autorização, para entender como o site é usado. Veja a <a href="/politica-de-privacidade/">política de privacidade</a>.
   <div class="row"><button class="ok" type="button">Aceitar</button><button class="no" type="button">Recusar</button></div>

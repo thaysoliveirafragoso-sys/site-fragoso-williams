@@ -1,7 +1,7 @@
 ---
 slug: inclusao-de-dependente-plano-de-saude
-grupo: 1
-grupo_nome: "Cobertura, dependentes e cancelamento"
+grupo: 2
+grupo_nome: "Dependentes e cancelamento"
 ordem: 3
 menu: "Inclusão de dependente no plano"
 tag: "Recém-nascido, filhos, cônjuge"
@@ -22,6 +22,7 @@ cta_mid_title: "O plano recusou incluir um dependente?"
 cta_mid_text: "Envie pelo WhatsApp a operadora, o tipo de plano, quem você quer incluir e a resposta que recebeu."
 palavras_chave: ["inclusao de dependente plano de saude", "incluir recem nascido plano de saude", "recem nascido 30 dias plano", "plano negou incluir filho", "filho adotivo plano de saude", "incluir conjuge plano de saude", "carencia recem nascido"]
 relacionados: [manutencao-de-dependente-plano-de-saude, negativa-de-cobertura-plano-de-saude, plano-de-saude-falso-coletivo]
+imagem: "inclusao"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

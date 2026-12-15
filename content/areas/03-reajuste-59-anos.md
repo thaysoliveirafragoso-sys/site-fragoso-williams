@@ -22,6 +22,7 @@ cta_mid_title: "O seu plano aumentou aos 59 anos?"
 cta_mid_text: "Envie pelo WhatsApp a operadora, o tipo de plano, o ano de contratação e os valores antes e depois do aumento."
 palavras_chave: ["reajuste 59 anos", "plano de saude aumentou 59 anos", "ultima faixa etaria", "reajuste por idade plano de saude", "rn 563", "rn 63", "tema 952", "tema 1016", "idoso plano de saude aumento"]
 relacionados: [reajuste-faixa-etaria-plano-antigo, plano-de-saude-falso-coletivo, reajuste-plano-coletivo-por-adesao]
+imagem: "faixa-etaria"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

@@ -1,18 +1,19 @@
 grupos:
   - "Reajuste e mensalidade"
-  - "Cobertura, dependentes e cancelamento"
+  - "Negativas e coberturas"
+  - "Dependentes e cancelamento"
 
 nav_main:
-  - {label: "Perguntas frequentes", url: "/perguntas-frequentes/"}
+  - {label: "Ação contra plano de saúde", url: "/acao-contra-plano-de-saude/"}
   - {label: "Decisões dos Tribunais", url: "/decisoes-dos-tribunais/"}
+  - {label: "Perguntas", url: "/perguntas-frequentes/"}
   - {label: "Quem somos", url: "/quem-somos/"}
-  - {label: "Como funciona", url: "/como-funciona-o-atendimento/"}
 
 bio_curta: >-
-  Advogada inscrita na OAB/PE sob o nº 59.801 e formada pela Universidade Católica de Pernambuco.
-  Desde 2024 atua em ações de beneficiários contra operadoras de planos de saúde, com foco em reajustes de
-  mensalidade, plano empresarial familiar (“falso coletivo”), CASSI Família, reajuste por idade e negativas de
-  cobertura, em processos de diversos estados. O atendimento é próximo e direto com a advogada responsável.
+  Advogada especialista em Direito da Saúde, inscrita na OAB/PE sob o nº 59.801. Pós-graduada em Direito Médico e
+  da Saúde, com especialização em direitos das pessoas com Transtorno do Espectro Autista (TEA) e com deficiência e
+  especialização em reajuste de planos de saúde. O Direito da Saúde é todo o seu trabalho: atua exclusivamente na
+  defesa de beneficiários de planos de saúde, em processos de diversos estados, com atendimento próximo e direto.
 
 alertas:
   - sit: "Plano empresarial (CNPJ) só com a sua família teve aumento alto"
@@ -35,10 +36,22 @@ alertas:
     sinal: "Aumento justificado só por “sinistralidade” ou “custos médicos”, sem demonstração clara do cálculo."
     acao: "Peça à administradora a memória de cálculo do reajuste e guarde a resposta."
     area: reajuste-plano-coletivo-por-adesao
-  - sit: "Negativa de cirurgia, exame, medicamento ou tratamento"
+  - sit: "Plano negou cirurgia ou material cirúrgico"
     sinal: "Recusa com prescrição médica fundamentada, especialmente em situação de urgência."
     acao: "Peça a negativa por escrito e o relatório médico detalhado."
-    area: negativa-de-cobertura-plano-de-saude
+    area: plano-de-saude-negou-cirurgia
+  - sit: "Plano negou medicamento de alto custo ou oncológico"
+    sinal: "Recusa de medicamento prescrito, com a justificativa de que não está no rol ou é de uso domiciliar."
+    acao: "Peça a negativa por escrito e o relatório médico com a justificativa do tratamento."
+    area: plano-de-saude-negou-medicamento
+  - sit: "Terapias para autismo (TEA) negadas ou limitadas"
+    sinal: "Limite de sessões, recusa do método indicado pelo médico ou falta de clínica habilitada na rede."
+    acao: "Guarde a prescrição com o método e a carga horária indicados e a resposta da operadora."
+    area: tratamento-autismo-tea-plano-de-saude
+  - sit: "Atendimento de urgência negado por carência"
+    sinal: "Recusa de atendimento de urgência ou emergência depois de 24 horas da contratação."
+    acao: "Procure atendimento e peça a recusa por escrito; o caso é urgente."
+    area: carencia-urgencia-emergencia-plano-de-saude
   - sit: "Morte do titular, demissão ou aposentadoria"
     sinal: "Operadora anuncia o fim do plano dos dependentes ou do ex-empregado."
     acao: "Guarde o comunicado e não deixe de pagar as mensalidades."
@@ -58,37 +71,65 @@ decisoes:
     titulo: "STF fixa critérios para cobertura de tratamentos fora da lista da ANS"
     resumo: "No julgamento da ADI 7.265, o Supremo manteve a Lei 14.454/2022 e definiu requisitos cumulativos para que o plano cubra procedimento que não está no rol."
     url: "https://noticias.stf.jus.br/postsnoticias/stf-fixa-criterios-para-que-planos-de-saude-cubram-tratamentos-fora-da-lista-da-ans/"
+    img: "medicamento"
     interna: "/negativa-de-cobertura-plano-de-saude/"
   - fonte: "TJPE · Nugep"
     data: "Tema 1.082 do STJ"
     titulo: "Plano coletivo cancelado não pode interromper tratamento em curso"
     resumo: "Tese repetitiva do STJ: mesmo após a rescisão do plano coletivo, a operadora deve manter os cuidados ao beneficiário internado ou em tratamento até a alta."
     url: "https://portal.tjpe.jus.br/web/vice-presidencia/nugep/noticias/-/asset_publisher/ycFvOoAr1XZ2/content/tema-1082-stj-definir-a-possibilidade-ou-nao-de-cancelamento-unilateral-por-iniciativa-da-operadora-de-contrato-de-plano-de-saude-coletivo-enquanto-pe"
+    img: "tratamento"
     interna: "/plano-de-saude-cancelado/"
   - fonte: "STJ"
     data: "Tema 952"
     titulo: "Reajuste por idade só é válido se previsto em contrato e em percentual razoável"
     resumo: "O STJ fixou os requisitos para o reajuste por mudança de faixa etária: previsão contratual, respeito às normas da ANS e percentuais não desarrazoados."
     url: "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-03-01_08-12_Reajuste-de-plano-de-saude-por-idade-e-valido-desde-que-previsto-em-contrato-e-em-percentual-razoavel.aspx"
+    img: "faixa-etaria"
     interna: "/reajuste-plano-de-saude-59-anos/"
   - fonte: "STF"
     data: "Tema 381 e ADC 90"
     titulo: "Estatuto da Pessoa Idosa e reajuste por idade em contratos antigos"
     resumo: "O STF discute se a proibição de reajuste por idade para pessoas com 60 anos ou mais alcança contratos anteriores a 2004. O tema segue para solução conjunta."
     url: "https://noticias.stf.jus.br/postsnoticias/discussao-no-stf-sobre-aplicacao-do-estatuto-da-pessoa-idosa-a-planos-de-saude-deve-ter-solucao-conjunta/"
+    img: "idoso"
     interna: "/reajuste-faixa-etaria-plano-antigo/"
   - fonte: "ANS"
     data: "RN 593/2023"
     titulo: "Regras de notificação antes do cancelamento por falta de pagamento"
     resumo: "A ANS definiu como a operadora deve notificar o beneficiário inadimplente antes de suspender ou cancelar o contrato."
     url: "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/cancelamento-por-falta-de-pagamento-ans-define-novas-regras-para-comunicacao-a-beneficiarios"
+    img: "notificacao"
     interna: "/plano-de-saude-cancelado/"
   - fonte: "TJDFT"
     data: "Jurisprudência em temas"
     titulo: "Falecimento do titular e manutenção dos dependentes no plano"
     resumo: "Compilado do tribunal sobre a manutenção dos dependentes após a morte do titular, com base na Lei 9.656/1998 e na Súmula Normativa 13 da ANS."
     url: "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/saude-e-justica/plano-de-saude/plano-de-saude-falecimento-do-titular-manutencao-dos-dependentes"
+    img: "familia"
     interna: "/manutencao-de-dependente-plano-de-saude/"
+
+  - fonte: "STJ"
+    data: "Súmula 597"
+    titulo: "Carência para urgência e emergência não pode passar de 24 horas"
+    resumo: "Para o STJ, é abusiva a cláusula que impõe carência maior que 24 horas, contadas da contratação, para atendimentos de urgência ou emergência."
+    url: "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?livre=%22597%22.num."
+    img: "urgencia"
+    interna: "/carencia-urgencia-emergencia-plano-de-saude/"
+  - fonte: "STJ"
+    data: "Notícia"
+    titulo: "Cláusula que veda tratamento domiciliar recomendado por médico é abusiva"
+    resumo: "O STJ entende que o plano não pode excluir de forma absoluta a internação domiciliar (home care) quando ela substitui a internação hospitalar."
+    url: "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2015/2015-09-17_07-29_Clausula-que-veda-tratamento-domiciliar-recomendado-por-medico-e-abusiva.aspx"
+    img: "home-care"
+    interna: "/home-care-plano-de-saude/"
+  - fonte: "ANS"
+    data: "Parecer técnico 39/2022"
+    titulo: "Autismo: cobertura do método ou técnica indicado pelo médico"
+    resumo: "A ANS explica que, desde a RN 539/2022, o plano deve cobrir o método ou técnica indicado pelo médico assistente para transtornos globais do desenvolvimento, como o TEA."
+    url: "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/transparencia-institucional/pareceres-tecnicos-da-ans/2022/PARECER_TCNICO_N_39_2022_TERAPIAS_E_MTODOS__TRANSTORNO_DO_ESPECTRO_AUTISTA_RN_539.2022_RN_541.2022.pdf"
+    img: "tea"
+    interna: "/tratamento-autismo-tea-plano-de-saude/"
 
 faq_home:
   - q: "Preciso continuar pagando o plano enquanto discuto o reajuste?"

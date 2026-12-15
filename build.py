@@ -86,7 +86,7 @@ def main():
     }
     person = {
         "@context": "https://schema.org", "@type": "Person", "@id": site["url"] + "/quem-somos/#thays",
-        "name": site["lawyer"], "jobTitle": "Advogada", "url": site["url"] + "/quem-somos/",
+        "name": site["lawyer"], "jobTitle": "Advogada especialista em Direito da Saúde", "url": site["url"] + "/quem-somos/",
         "image": site["url"] + "/img/thays-sobre-900.jpg",
         "alumniOf": "Universidade Católica de Pernambuco",
         "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Inscrição profissional",

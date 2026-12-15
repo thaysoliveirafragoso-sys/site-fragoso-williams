@@ -1,7 +1,7 @@
 ---
 slug: manutencao-de-dependente-plano-de-saude
-grupo: 1
-grupo_nome: "Cobertura, dependentes e cancelamento"
+grupo: 2
+grupo_nome: "Dependentes e cancelamento"
 ordem: 2
 menu: "Manutenção de dependente no plano"
 tag: "Morte do titular, demissão, aposentadoria"
@@ -22,6 +22,7 @@ cta_mid_title: "A operadora quer encerrar o plano dos dependentes?"
 cta_mid_text: "Envie pelo WhatsApp a operadora, o tipo de plano e o que aconteceu (óbito, demissão ou aposentadoria)."
 palavras_chave: ["manutencao de dependente plano de saude", "morte do titular plano de saude", "remissao plano de saude", "sumula normativa 13 ans", "plano de saude demitido", "plano de saude aposentado", "artigo 30 lei 9656", "artigo 31 lei 9656", "rn 488"]
 relacionados: [inclusao-de-dependente-plano-de-saude, plano-de-saude-cancelado, negativa-de-cobertura-plano-de-saude]
+imagem: "familia"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

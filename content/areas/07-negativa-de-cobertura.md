@@ -1,12 +1,12 @@
 ---
 slug: negativa-de-cobertura-plano-de-saude
 grupo: 1
-grupo_nome: "Cobertura, dependentes e cancelamento"
+grupo_nome: "Negativas e coberturas"
 ordem: 1
 menu: "Negativa de cobertura e liminar"
 tag: "Cirurgia, exame, medicamento, tratamento"
-card_title: "Plano negou cirurgia, exame ou tratamento"
-card_text: "Recebeu negativa para cirurgia, exame, medicamento, internação, home care ou terapia prescrita pelo médico? Em casos urgentes, pode caber pedido de liminar."
+card_title: "Negativa de cobertura e liminar"
+card_text: "Visão geral: por que o plano nega, o rol da ANS depois da decisão do STF e quando cabe pedido de liminar para garantir o tratamento."
 title: "Plano de saúde negou cobertura? Negativa e liminar | Fragoso Williams"
 description: "Plano negou cirurgia, exame, medicamento ou tratamento? Entenda seus direitos, o rol da ANS após a ADI 7.265 do STF e quando cabe pedido de liminar."
 h1: "Plano de saúde negou cobertura: o que fazer e quando cabe liminar"
@@ -21,7 +21,8 @@ wa_tema: "negativa-cobertura"
 cta_mid_title: "Recebeu uma negativa do plano?"
 cta_mid_text: "Envie pelo WhatsApp a operadora, o que foi negado e se há urgência. Tenha em mãos a negativa e o relatório médico."
 palavras_chave: ["plano de saude negou cirurgia", "negativa de cobertura", "liminar contra plano de saude", "plano negou exame", "plano negou medicamento", "rol da ans", "adi 7265", "home care plano de saude", "tratamento tea plano de saude", "urgencia emergencia plano"]
-relacionados: [plano-de-saude-cancelado, manutencao-de-dependente-plano-de-saude, inclusao-de-dependente-plano-de-saude]
+relacionados: [plano-de-saude-negou-cirurgia, plano-de-saude-negou-medicamento, tratamento-autismo-tea-plano-de-saude, home-care-plano-de-saude, carencia-urgencia-emergencia-plano-de-saude]
+imagem: "negativa"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

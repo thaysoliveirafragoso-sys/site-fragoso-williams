@@ -22,6 +22,7 @@ cta_mid_title: "O seu plano é por adesão?"
 cta_mid_text: "Envie pelo WhatsApp a operadora, a administradora, o ano de contratação, quantas pessoas estão no plano e o valor atual."
 palavras_chave: ["plano coletivo por adesao", "reajuste plano adesao", "administradora de beneficios reajuste", "qualicorp reajuste", "plano por associacao aumento", "sinistralidade", "vcmh", "reajuste abusivo plano coletivo"]
 relacionados: [plano-de-saude-falso-coletivo, reajuste-plano-de-saude-59-anos, plano-de-saude-cancelado]
+imagem: "reajuste"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

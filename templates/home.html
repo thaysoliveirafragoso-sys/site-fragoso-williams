@@ -2,31 +2,30 @@
 {% import "macros.html" as m %}
 {% block main %}
 <section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="kicker">Advocacia em Direito da Saúde · Planos de saúde</span>
-      <h1>Seu plano de saúde aumentou demais, negou cobertura ou foi <em>cancelado</em>?</h1>
-      <p class="lead">Atuação dedicada a beneficiários de planos de saúde: reajustes de mensalidade, plano empresarial familiar (“falso coletivo”), CASSI Família, reajuste por idade, negativas de cobertura, dependentes e cancelamentos. Cada caso passa por análise individual do contrato e do histórico de cobranças.</p>
-      <div class="actions">
-        {{ m.wa(site, site.wa_default, "Falar no WhatsApp", "geral", "hero") }}
-        <a class="btn btn-ghost" href="#qual-e-o-seu-caso">Qual é o seu caso?</a>
-      </div>
+  <div class="hero-txt">
+    <span class="kicker">Fragoso Williams · Advocacia da Saúde</span>
+    <h1>Advogada especialista em <em>plano de saúde</em></h1>
+    <p class="sub">Atendimento jurídico em todo o Brasil.</p>
+    <p class="lead">Atuação ética e especializada em Direito da Saúde, com atendimento digital em âmbito nacional: reajustes abusivos, negativas de tratamento, cirurgia e medicamento, dependentes e cancelamentos.</p>
+    <div class="actions">
+      {{ m.wa(site, site.wa_default, "Solicitar análise do caso", "geral", "hero") }}
+      <a class="btn btn-ghost" href="#areas">Áreas de atuação</a>
     </div>
-    <figure class="hero-photo">
-      <picture>
-        <source type="image/webp" srcset="/img/thays-hero-480.webp 480w, /img/thays-hero-900.webp 900w" sizes="(min-width:900px) 360px, 80vw">
-        <img src="/img/thays-hero-480.jpg" alt="Thays Fragoso Williams, advogada de Direito da Saúde, OAB/PE 59.801" width="480" height="720" fetchpriority="high">
-      </picture>
-      <figcaption><strong>Thays Fragoso Williams</strong>Advogada · OAB/PE {{ site.oab }}</figcaption>
-    </figure>
+  </div>
+  <div class="hero-ph">
+    <picture>
+      <source type="image/webp" srcset="/img/thays-hero-480.webp 480w, /img/thays-hero-900.webp 900w" sizes="(min-width:900px) 45vw, 100vw">
+      <img src="/img/thays-hero-900.jpg" alt="Thays Fragoso Williams, advogada especialista em Direito da Saúde, OAB/PE 59.801" width="900" height="1350" fetchpriority="high">
+    </picture>
+    <div class="tag"><strong>Thays Fragoso Williams</strong>Especialista em Direito da Saúde · OAB/PE {{ site.oab }}</div>
   </div>
 </section>
 <div class="trust">
   <ul class="wrap">
-    <li>OAB/PE {{ site.oab }}</li>
-    <li>Foco em saúde suplementar</li>
+    <li>Atuação 100% em Direito da Saúde</li>
     <li>Atendimento on-line em todo o Brasil</li>
-    <li>Análise individual de cada contrato</li>
+    <li>Análise individual de cada caso</li>
+    <li>OAB/PE {{ site.oab }}</li>
   </ul>
 </div>
 
@@ -35,7 +34,7 @@
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Encontre a sua dúvida</span>
       <h2>O que está acontecendo com o seu plano?</h2>
-      <p>Digite com as suas palavras, por exemplo: “plano aumentou aos 59 anos”, “CASSI reajuste” ou “plano cancelado”.</p>
+      <p>Digite com as suas palavras, por exemplo: “plano negou cirurgia”, “aumento aos 59 anos” ou “CASSI reajuste”.</p>
     </div>
     <div class="search" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -46,30 +45,17 @@
   </div>
 </section>
 
-<section class="sec sec-alt" id="qual-e-o-seu-caso">
+<section class="sec sec-alt" id="areas">
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Áreas de atuação</span>
-      <h2>Qual é o seu caso?</h2>
-      <p>Escolha a situação mais parecida com a sua. O botão de WhatsApp de cada quadro já envia uma mensagem identificando o assunto, para o atendimento começar direto pelo que importa.</p>
+      <h2>Quando o plano falha, nós agimos.</h2>
+      <p>O escritório atua na defesa integral do beneficiário perante as operadoras, em demandas envolvendo revisão de mensalidades, negativas de cobertura, inclusão ou manutenção de dependentes, cancelamentos, entre outras situações. Cada caso é analisado de forma individualizada.</p>
     </div>
-    <h3>Reajuste e valor da mensalidade</h3>
+    {% for g in nav_groups %}
+    <h3 style="margin-top:{{ '0' if loop.first else '2.4rem' }}">{{ g.name }}</h3>
     <div class="grid grid-3">
-      {% for a in nav_groups[0].pages %}
-      <article class="card{% if loop.first %} featured{% endif %}">
-        <span class="tag">{{ a.tag }}</span>
-        <h3><a href="{{ a.url }}">{{ a.card_title }}</a></h3>
-        <p>{{ a.card_text }}</p>
-        <div class="links">
-          {{ m.wa(site, a.wa_msg, "WhatsApp", a.wa_tema, "card-home", "btn btn-wa btn-sm") }}
-          <a class="more" href="{{ a.url }}">Entender o caso →</a>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    <h3 style="margin-top:2.4rem">Cobertura, dependentes e cancelamento</h3>
-    <div class="grid grid-2">
-      {% for a in nav_groups[1].pages %}
+      {% for a in g.pages %}
       <article class="card">
         <span class="tag">{{ a.tag }}</span>
         <h3><a href="{{ a.url }}">{{ a.card_title }}</a></h3>
@@ -81,25 +67,59 @@
       </article>
       {% endfor %}
     </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="sec sec-navy">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Por que a Fragoso Williams</span>
+      <h2>Direito da Saúde não é uma especialização secundária. É todo o nosso trabalho.</h2>
+    </div>
+    <div class="why">
+      <div><strong>Especialização exclusiva</strong><p>Atuação 100% voltada à defesa de beneficiários de planos de saúde. Não dividimos a atenção com outras áreas.</p></div>
+      <div><strong>Análise individual</strong><p>Cada contrato é estudado em detalhe. Nenhum caso é tratado como modelo pronto, porque nenhuma realidade é igual à outra.</p></div>
+      <div><strong>Acompanhamento próximo</strong><p>Comunicação direta com a advogada responsável durante todo o processo, com atualizações claras a cada etapa.</p></div>
+      <div><strong>Atendimento humano</strong><p>Quem chega ao escritório é tratado como uma pessoa que precisa de respeito e de clareza, não como um número de processo.</p></div>
+    </div>
   </div>
 </section>
 
 <section class="sec">
+  <div class="wrap feature">
+    <img src="/img/ilu/acao-contra-plano.webp" alt="Ilustração de balança da Justiça e documento de plano de saúde" width="1200" height="675" loading="lazy">
+    <div>
+      <span class="kicker" style="color:var(--gold-ink)">Ação contra plano de saúde</span>
+      <h2>Quando vale a pena processar o plano de saúde?</h2>
+      <p>Antes de qualquer decisão, é importante entender como funciona uma ação contra a operadora:</p>
+      <ul class="ticks">
+        <li>em quais situações o plano pode ser processado;</li>
+        <li>reclamar na ANS ou ir direto à Justiça;</li>
+        <li>quanto tempo leva uma liminar e um processo;</li>
+        <li>quais são os custos e os documentos necessários.</li>
+      </ul>
+      <a class="btn btn-line" href="/acao-contra-plano-de-saude/">Entender a ação contra o plano</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt">
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Sinais de alerta</span>
       <h2>Quando vale buscar a análise de um advogado</h2>
-      <p>Situações que costumam merecer uma análise jurídica do contrato. A existência de irregularidade sempre depende dos documentos de cada caso.</p>
+      <p>Situações que costumam merecer uma análise jurídica. A existência de irregularidade sempre depende dos documentos de cada caso.</p>
     </div>
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>Situação</th><th>O que pode indicar irregularidade</th><th>O que fazer agora</th></tr></thead>
-        <tbody>
-          {% for r in alert_rows %}
-          <tr><td><a href="{{ r.url }}">{{ r.sit }}</a></td><td>{{ r.sinal }}</td><td>{{ r.acao }}</td></tr>
-          {% endfor %}
-        </tbody>
-      </table>
+    <div class="alerts">
+      {% for r in alert_rows %}
+      <a class="alert" href="{{ r.url }}">
+        <strong>{{ r.sit }}</strong>
+        <p>{{ r.sinal }}</p>
+        <span class="todo"><b>O que fazer agora:</b> {{ r.acao }}</span>
+        <span class="go">Entender o caso →</span>
+      </a>
+      {% endfor %}
     </div>
   </div>
 </section>
@@ -112,12 +132,11 @@
       <p>Transparência em cada etapa: você sabe o que será analisado, quais documentos são necessários e quais são os riscos antes de qualquer decisão.</p>
     </div>
     <ol class="steps">
-      <li><strong>Contato pelo WhatsApp</strong>Você conta o que aconteceu e informa operadora, tipo de plano e valor da mensalidade.</li>
-      <li><strong>Envio de documentos</strong>Contrato, boletos e comunicados de reajuste ou de negativa, conforme o caso.</li>
-      <li><strong>Análise individual</strong>O contrato e o histórico de cobranças são analisados à luz das normas da ANS e da jurisprudência.</li>
+      <li><strong>Contato pelo WhatsApp</strong>Você conta o que aconteceu e informa a operadora, o tipo de plano e o valor da mensalidade.</li>
+      <li><strong>Envio de documentos</strong>Contrato, boletos, comunicados de reajuste, negativa por escrito ou relatório médico, conforme o caso.</li>
+      <li><strong>Análise individual</strong>O contrato e os documentos são analisados à luz das normas da ANS e da jurisprudência.</li>
       <li><strong>Orientação e estratégia</strong>Você recebe a explicação do cenário, das possibilidades e dos riscos, e decide como seguir.</li>
     </ol>
-    <p style="margin-top:22px"><a class="btn btn-ghost" href="/como-funciona-o-atendimento/">Ver como funciona o atendimento</a></p>
   </div>
 </section>
 
@@ -131,7 +150,12 @@
       <span class="kicker" style="color:var(--gold-ink)">Quem conduz o seu caso</span>
       <h2>Thays Fragoso Williams</h2>
       <p>{{ bio_short }}</p>
-      <div class="badges"><span class="badge">OAB/PE {{ site.oab }}</span><span class="badge">Direito da Saúde Suplementar</span><span class="badge">Atendimento on-line</span></div>
+      <div class="badges">
+        <span class="badge">OAB/PE {{ site.oab }}</span>
+        <span class="badge">Pós-graduada em Direito Médico e da Saúde</span>
+        <span class="badge">Especialização em direitos das pessoas com TEA e com deficiência</span>
+        <span class="badge">Especialização em reajuste de plano de saúde</span>
+      </div>
       <a class="btn btn-line" href="/quem-somos/">Conhecer a advogada</a>
     </div>
   </div>
@@ -142,19 +166,17 @@
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Decisões dos Tribunais</span>
       <h2>O que o Judiciário e a ANS têm decidido</h2>
-      <p>Seleção de decisões e normas publicadas diretamente pelos tribunais e pela ANS. Os links levam às fontes oficiais.</p>
+      <p>Decisões e normas publicadas diretamente pelos tribunais e pela ANS, explicadas em linguagem simples.</p>
     </div>
     <div class="grid grid-3">
       {% for d in decisions[:3] %}
-      <article class="card dec">
-        <span class="src">{{ d.fonte }}</span>
-        <h3><a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.titulo }}</a></h3>
-        <p>{{ d.resumo }}</p>
-        <div class="links"><a class="more" href="{{ d.interna }}">Entenda o tema →</a></div>
-      </article>
+      <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
+        <img src="/img/ilu/{{ d.img }}.webp" alt="" width="1200" height="675" loading="lazy">
+        <div class="bd"><span class="src">{{ d.fonte }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span></div>
+      </a>
       {% endfor %}
     </div>
-    <p style="margin-top:20px"><a class="btn btn-line" href="/decisoes-dos-tribunais/">Ver todas as decisões</a></p>
+    <p style="margin-top:22px"><a class="btn btn-line" href="/decisoes-dos-tribunais/">Ver todas as decisões</a></p>
   </div>
 </section>
 
@@ -165,7 +187,7 @@
       <h2>Dúvidas comuns antes de procurar um advogado</h2>
     </div>
     {% for f in faq_home %}
-    <details><summary>{{ f.q }}</summary><div>{{ f.a|safe }}</div></details>
+    <details><summary>{{ f.q }}</summary><div>{{ f.a_html|safe }}</div></details>
     {% endfor %}
     <p style="margin-top:18px"><a class="btn btn-line" href="/perguntas-frequentes/">Ver todas as perguntas</a></p>
   </div>
@@ -176,9 +198,9 @@
     <div class="cta-band">
       <div>
         <h2>Converse sobre o seu caso</h2>
-        <p>Envie uma mensagem com a operadora, o tipo de plano e o valor atual da mensalidade. Cada caso é analisado individualmente.</p>
+        <p>Envie uma mensagem com a operadora, o tipo de plano e o que aconteceu. Cada caso é analisado individualmente.</p>
       </div>
-      {{ m.wa(site, site.wa_default, "Falar no WhatsApp", "geral", "rodape-home") }}
+      {{ m.wa(site, site.wa_default, "Solicitar análise do caso", "geral", "rodape-home") }}
     </div>
   </div>
 </section>

@@ -2,9 +2,23 @@
   var C = window.FW_CONFIG || {};
   // Menu mobile
   var mb = document.querySelector('.menu-btn'), mn = document.getElementById('mnav');
-  if (mb && mn) mb.addEventListener('click', function(){
-    var o = mn.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false');
-  });
+  function setM(o){ if (!mn) return; mn.classList.toggle('open', o); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+  var hover = window.matchMedia && matchMedia('(hover: hover)').matches;
+  if (mb && mn) {
+    mb.addEventListener('click', function(){ setM(!mn.classList.contains('open')); });
+    if (hover) {
+      mb.addEventListener('mouseenter', function(){ setM(true); });
+      document.querySelector('.top').addEventListener('mouseleave', function(){ setM(false); });
+    }
+  }
+  // Menu "Áreas de atuação": abre ao passar o mouse (CSS) e também com clique
+  var dd = document.querySelector('.nav .dd');
+  if (dd) {
+    var b = dd.querySelector('button');
+    b.addEventListener('click', function(e){ e.stopPropagation(); var o = dd.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+    document.addEventListener('click', function(e){ if (!dd.contains(e.target)) { dd.classList.remove('open'); b.setAttribute('aria-expanded','false'); } });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') { dd.classList.remove('open'); setM(false); } });
+  }
 
   // Vídeo leve do YouTube: só carrega o player ao clicar
   document.querySelectorAll('.video[data-yt]').forEach(function(v){

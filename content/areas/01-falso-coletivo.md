@@ -22,6 +22,7 @@ cta_mid_title: "O seu plano empresarial cobre só a sua família?"
 cta_mid_text: "Envie pelo WhatsApp a operadora, o ano de contratação, quantas pessoas estão no plano e o valor atual da mensalidade."
 palavras_chave: ["falso coletivo", "plano empresarial familiar", "plano cnpj aumentou", "plano mei reajuste", "plano pme reajuste", "plano coletivo poucas vidas", "reajuste abusivo plano empresarial", "sinistralidade", "vcmh"]
 relacionados: [reajuste-plano-coletivo-por-adesao, reajuste-plano-de-saude-59-anos, plano-de-saude-cancelado]
+imagem: "falso-coletivo"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

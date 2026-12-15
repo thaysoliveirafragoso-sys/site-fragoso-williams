@@ -28,15 +28,13 @@
   {% elif page.template_extra == "decisoes" %}
     <div class="grid grid-3">
       {% for d in decisions %}
-      <article class="card dec">
-        <span class="src">{{ d.fonte }} · {{ d.data }}</span>
-        <h3><a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.titulo }}</a></h3>
-        <p>{{ d.resumo }}</p>
-        <div class="links"><a class="more" href="{{ d.url }}" target="_blank" rel="noopener">Fonte oficial ↗</a><a class="more" href="{{ d.interna }}">Entenda o tema →</a></div>
-      </article>
+      <a class="media-card" href="{{ d.url }}" target="_blank" rel="noopener">
+        <img src="/img/ilu/{{ d.img }}.webp" alt="" width="1200" height="675" loading="lazy">
+        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Ver conteúdo ↗</span></div>
+      </a>
       {% endfor %}
     </div>
-    <p class="note">Os links levam às páginas oficiais dos tribunais e da ANS. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+    <p class="note">Os links levam às páginas oficiais dos tribunais e da ANS. As imagens são ilustrações. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
   {% elif page.template_extra == "faq" %}
     <div class="read faq">
       {% for g in faq_groups %}

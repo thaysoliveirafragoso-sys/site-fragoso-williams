@@ -22,6 +22,7 @@ cta_mid_title: "Você é beneficiário da CASSI Família II?"
 cta_mid_text: "Envie pelo WhatsApp a data de entrada no plano, a idade dos beneficiários e o valor atual da mensalidade."
 palavras_chave: ["cassi familia 2", "cassi familia ii", "cassi reajuste anual", "cassi fipe saude", "cassi aumento", "cassi revisao mensalidade", "cassi cobranca", "plano cassi familia"]
 relacionados: [cassi-familia-1-reajuste, reajuste-plano-de-saude-59-anos, reajuste-plano-coletivo-por-adesao]
+imagem: "cassi"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

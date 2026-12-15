@@ -22,6 +22,7 @@ cta_mid_title: "Você é beneficiário da CASSI Família I?"
 cta_mid_text: "Envie pelo WhatsApp a data de entrada no plano, a idade dos beneficiários e o valor atual da mensalidade."
 palavras_chave: ["cassi familia 1", "cassi familia i", "cassi reajuste", "cassi aumento mensalidade", "cassi faixa etaria", "cassi plano antigo", "fipe saude cassi", "banco do brasil plano de saude"]
 relacionados: [cassi-familia-2-reajuste, reajuste-faixa-etaria-plano-antigo, reajuste-plano-de-saude-59-anos]
+imagem: "cassi"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:
