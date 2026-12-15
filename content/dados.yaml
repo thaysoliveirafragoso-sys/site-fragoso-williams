@@ -125,4 +125,16 @@ faq_grupos:
 #    titulo: "Plano empresarial só com a família: o que é falso coletivo"
 #    descricao: "Como identificar e o que fazer quando o reajuste é de plano coletivo."
 #    area: plano-de-saude-falso-coletivo
-videos: []
+videos:
+  - id: "l4X-1d2vFVc"
+    url: "https://www.youtube.com/shorts/l4X-1d2vFVc"
+    vertical: true
+    titulo: "O que os planos de saúde não querem que você saiba – Parte 1"
+  - id: "xWrgNydZp8I"
+    url: "https://www.youtube.com/shorts/xWrgNydZp8I"
+    vertical: true
+    titulo: "O que os planos de saúde não querem que você saiba – Parte 2"
+  - id: "tZUPAeCF_nU"
+    url: "https://www.youtube.com/shorts/tZUPAeCF_nU"
+    vertical: true
+    titulo: "O que os planos de saúde não querem que você saiba – Parte 3"

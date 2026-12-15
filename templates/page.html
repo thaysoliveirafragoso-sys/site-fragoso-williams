@@ -48,8 +48,8 @@
     <div class="grid grid-3 videos">
       {% for v in videos %}
       <article class="video-card">
-        <a class="video video-link" href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener" style="background-image:url(https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg)" aria-label="Assistir no YouTube: {{ v.titulo }}"><span class="play" aria-hidden="true">▶</span></a>
-        <h3><a href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener">{{ v.titulo }}</a></h3>
+        <a class="video video-link{% if v.vertical %} vertical{% endif %}" href="{{ v.url or 'https://www.youtube.com/watch?v=' ~ v.id }}" target="_blank" rel="noopener" style="background-image:url(https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg)" aria-label="Assistir no YouTube: {{ v.titulo }}"><span class="play" aria-hidden="true">▶</span></a>
+        <h3><a href="{{ v.url or 'https://www.youtube.com/watch?v=' ~ v.id }}" target="_blank" rel="noopener">{{ v.titulo }}</a></h3>
         {% if v.descricao %}<p>{{ v.descricao }}</p>{% endif %}
         {% if v.area_page %}<a class="more" href="{{ v.area_page.url }}">Ler o guia: {{ v.area_page.menu }} →</a>{% endif %}
       </article>
