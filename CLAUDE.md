@@ -1,0 +1,14 @@
+# Site Fragoso Williams Advocacia da Saúde
+
+Site estático gerado por `build.py` (Python + Jinja2 + Markdown) e publicado no GitHub Pages pelo workflow `.github/workflows/deploy.yml`. Domínio: fragosowilliamsadvocacia.com.br.
+
+## Regras
+- Nada é publicado sem aprovação expressa da Dra. Thays. Artigos ficam em `content/artigos/` com `status: revisao` até ela aprovar; só `status: publicado` entra no site.
+- Linguagem informativa, conforme o Provimento 205/2021 da OAB: sem promessa de resultado, sem uso de casos próprios como propaganda.
+- Citar apenas normas e julgados vigentes e verificáveis, com link para fonte oficial.
+- Não tratar de descredenciamento de rede.
+- Cada página tem mensagem de WhatsApp própria (`wa_msg`, `wa_tema`) identificando o assunto.
+
+## Estrutura
+- `content/areas/` páginas principais (nichos); `content/paginas/` institucionais; `content/dados.yaml` menus, FAQ, decisões; `config.yaml` telefone e IDs de medição (GA4, Google Ads, Pixel do Meta).
+- `python3 build.py` gera `dist/`; `python3 preview.py` gera uma cópia com caminhos relativos para prévia.
