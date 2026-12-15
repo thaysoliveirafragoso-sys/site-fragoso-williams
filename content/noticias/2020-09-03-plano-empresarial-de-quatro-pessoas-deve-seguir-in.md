@@ -8,7 +8,7 @@ data: 03/09/2020
 data_iso: '2020-09-03'
 titulo: Plano empresarial de quatro pessoas deve seguir os índices da ANS
 resumo: A 42ª Vara Cível da Capital anulou a cláusula de reajuste e mandou devolver o que foi pago a mais nos últimos três anos.
-description: Justiça de São Paulo anula reajuste de plano empresarial com apenas quatro beneficiários, aplica os índices da ANS e manda devolver o excesso dos últimos três anos. Entenda o falso coletivo.
+description: Justiça de SP anula reajuste de plano empresarial com quatro beneficiários, aplica índices da ANS e manda devolver o excesso. Entenda o falso coletivo.
 img: reajuste
 area: plano-de-saude-falso-coletivo
 url_fonte: https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=62106
@@ -18,7 +18,7 @@ cta_mid_title: Seu plano é pelo CNPJ e cobre só a sua família?
 cta_mid_text: Envie pelo WhatsApp o contrato, a lista de beneficiários e os boletos dos últimos anos.
 entenda: Um plano de saúde empresarial cobria apenas quatro pessoas e recebeu um reajuste anual mais de 50% acima do índice da ANS, sem justificativa. **A Justiça de São Paulo anulou a cláusula de reajuste, mandou aplicar os índices da ANS e determinou a devolução do que foi pago a mais nos últimos três anos.**
 h1: Plano empresarial de quatro pessoas deve seguir os índices da ANS
-title: Plano empresarial de quatro pessoas deve seguir os índices da ANS | Notícias do Judiciário
+title: Plano empresarial de 4 pessoas deve seguir índice da ANS
 menu: Plano empresarial de quatro pessoas deve seguir os índices da ANS
 status: revisao
 ---
@@ -48,7 +48,7 @@ Essa situação é conhecida como **falso coletivo**: um plano contratado pelo C
 
 Cada tribunal tem nuances próprias, e o resultado depende das provas sobre a composição do grupo e sobre a justificativa dos reajustes.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - O plano é empresarial, mas cobre só você e a sua família.
 - Os reajustes anuais ficam muito acima do índice da ANS para planos individuais.

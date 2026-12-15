@@ -1,8 +1,8 @@
 ---
 slug: quem-somos
 menu: "Quem somos"
-title: "Thays Fragoso Williams, advogada especialista em Direito da Saúde | Fragoso Williams"
-description: "Thays Fragoso Williams, advogada (OAB/PE 59.801) com atuação exclusiva em Direito da Saúde, pós-graduada em Direito Médico e da Saúde. Conheça a advogada e a forma de trabalho."
+title: "Thays Fragoso Williams, advogada de Direito da Saúde"
+description: "Thays Fragoso Williams, advogada (OAB/PE 59.801) com atuação exclusiva em Direito da Saúde. Formação, áreas de atuação e forma de atendimento."
 h1: "Thays Fragoso Williams"
 lead: "Advogada especialista em Direito da Saúde · OAB/PE 59.801"
 foto: "thays-retrato"
@@ -35,7 +35,7 @@ Quem procura o escritório geralmente está no meio de um problema. Por isso, o 
 
 Em seguida, os documentos são analisados. Num caso de reajuste, isso significa refazer a conta do que foi cobrado ao longo dos anos e comparar com o que a regra permitia. Numa negativa, significa examinar o relatório médico, a recusa da operadora e o contrato.
 
-Com a análise concluída, o cliente recebe uma explicação clara: se existe fundamento para questionar, qual seria o caminho, quanto tempo costuma levar e quais são os riscos. Quando não vale a pena entrar com uma ação, isso também é dito com a mesma clareza. A decisão é sempre do cliente.
+Com a análise concluída, o cliente recebe uma explicação clara: se existe fundamento para questionar, qual seria o caminho, quanto tempo costuma levar e quais são os riscos. Quando a ação não se justifica, isso também é dito com a mesma clareza. A decisão é sempre do cliente.
 
 Se houver contratação, as condições ficam por escrito antes de qualquer passo. Durante o processo, o contato é direto com a advogada responsável, e cada decisão importante vem acompanhada de uma explicação do que ela significa na prática.
 

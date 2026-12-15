@@ -284,7 +284,7 @@ def main():
     cats = {}
     for x in artigos:
         cats.setdefault(x.get("categoria", "Outros temas"), []).append(x)
-    page = {"title": "Artigos sobre planos de saúde | Fragoso Williams Advocacia da Saúde", "h1": "Artigos e conteúdos",
+    page = {"title": "Artigos sobre planos de saúde | Fragoso Williams", "h1": "Artigos e conteúdos",
             "lead": "Textos escritos pela advogada Thays Fragoso Williams a partir de decisões dos tribunais e normas da ANS, explicando o que muda na prática para quem tem plano de saúde.",
             "description": "Artigos sobre reajustes, falso coletivo, CASSI, negativas de cobertura, dependentes e cancelamento de planos de saúde, com base em decisões e normas oficiais.",
             "crumbs": cr, "url": "/artigos/", "kind": "pagina", "template_extra": "artigos", "menu": "Artigos"}

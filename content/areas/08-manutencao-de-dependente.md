@@ -7,7 +7,7 @@ menu: "Manutenção de dependente no plano"
 tag: "Morte do titular, demissão, aposentadoria"
 card_title: "Manter o plano após morte do titular, demissão ou aposentadoria"
 card_text: "A operadora quer encerrar o plano dos dependentes após o falecimento do titular, ou do ex-empregado demitido ou aposentado? A lei pode garantir a permanência."
-title: "Manutenção de dependente no plano de saúde | Fragoso Williams"
+title: "Dependente no plano após morte ou demissão do titular"
 description: "Titular faleceu, foi demitido ou se aposentou e o plano quer excluir os dependentes? Entenda a Lei 9.656, a Súmula Normativa 13 da ANS e a RN 488/2022."
 h1: "Manutenção do plano de saúde para dependentes: morte do titular, demissão e aposentadoria"
 lead: "A morte do titular, a demissão ou a aposentadoria não significam, por si só, o fim do plano de saúde da família. Em muitos casos, a lei garante a permanência, assumindo o pagamento."
@@ -105,4 +105,4 @@ Sim, especialmente quando há alguém em tratamento, uma criança, um idoso ou o
 
 ## Como é o atendimento
 
-Pelo WhatsApp, você me informa a operadora, o tipo de plano e o que aconteceu. Se houver tratamento em curso ou risco de ficar sem cobertura, o caso é analisado com prioridade, e explico se cabe pedido de liminar.
+Pelo WhatsApp, você me informa a operadora, o tipo de plano e o que aconteceu. Se alguém da família estiver em tratamento ou prestes a ficar sem cobertura, o caso é analisado com prioridade, e explico se cabe pedido de liminar.

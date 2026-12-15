@@ -7,10 +7,10 @@ menu: "Reajuste aos 59 anos ou mais"
 tag: "Faixa etária dos 59 anos"
 card_title: "Aumento ao completar 59 anos"
 card_text: "A mensalidade disparou na última faixa etária? Há limites na regulação da ANS e critérios fixados pelo STJ para esse reajuste."
-title: "Reajuste do plano de saúde aos 59 anos: limites e direitos | Fragoso Williams"
+title: "Aumento do plano de saúde aos 59 anos: limites e revisão"
 description: "Seu plano de saúde aumentou muito aos 59 anos? Veja os limites da ANS para a última faixa etária, o que o STJ decidiu e quando o reajuste pode ser revisto."
 h1: "Reajuste do plano de saúde aos 59 anos: quando o aumento pode ser abusivo"
-lead: "Nos contratos firmados a partir de 2004, os 59 anos são a última faixa etária com reajuste por idade. Por isso, muitas operadoras concentram ali um aumento elevado. A regulação, porém, impõe limites."
+lead: "Para quem contratou o plano de 2004 em diante, o aniversário de 59 anos é a última ocasião em que a mensalidade pode subir por causa da idade. É ali que muitas operadoras concentram o maior aumento, mas as normas da ANS impõem limites."
 entenda: |
   Você completou 59 anos (ou alguém da sua família completou) e o boleto seguinte veio muito mais caro, às vezes com um aumento de 70%, 80% ou mais. A operadora explica que é a mudança de faixa etária e que o percentual está no contrato.
 
@@ -26,7 +26,7 @@ atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:
   - q: "O plano pode aumentar depois dos 60 anos por causa da idade?"
-    a: "Nos contratos firmados a partir de 2004, não. A última faixa etária começa aos 59 anos e o Estatuto da Pessoa Idosa proíbe a cobrança diferenciada por idade a partir dos 60. O reajuste anual, porém, continua existindo."
+    a: "Não, nos contratos assinados desde 1º de janeiro de 2004. Depois dos 59 anos não há nova mudança de faixa, e o Estatuto da Pessoa Idosa veda cobrar mais de quem tem 60 anos ou mais por causa da idade. O reajuste anual, porém, continua."
   - q: "Essas regras valem para planos coletivos?"
     a: "Sim. No Tema 1.016, o STJ estendeu aos planos coletivos os mesmos critérios de validade do reajuste por faixa etária fixados para os individuais."
   - q: "Como saber se o percentual dos 59 anos é abusivo?"
@@ -47,7 +47,7 @@ O reajuste dos 59 anos é um dos aumentos que mais chegam aos tribunais. Não po
 
 ## Por que o plano aumenta justamente aos 59 anos?
 
-Porque, nos contratos firmados a partir de 1º de janeiro de 2004, os 59 anos marcam o início da **última faixa etária**.
+Porque, nos contratos assinados desde 1º de janeiro de 2004, os 59 anos marcam o início da **última faixa etária**.
 
 O Estatuto da Pessoa Idosa proíbe cobrar valores diferentes em razão da idade de quem tem 60 anos ou mais. Para se adequar, a ANS passou a dividir os contratos em **dez faixas etárias**, a última começando aos 59 anos. A partir dos 60, não pode haver novo aumento por idade, apenas o reajuste anual, que vale para todos os beneficiários.
 

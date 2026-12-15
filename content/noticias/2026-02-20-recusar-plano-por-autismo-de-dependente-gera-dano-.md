@@ -8,7 +8,7 @@ data: 20/02/2026
 data_iso: '2026-02-20'
 titulo: Recusar a contratação por causa do autismo de um dependente gera dano moral
 resumo: A Terceira Turma condenou a operadora que cancelou a proposta de plano ao descobrir que uma das crianças da família tinha TEA.
-description: STJ decide que cancelar a proposta de plano de saúde porque um dos beneficiários tem autismo (TEA) é ato ilícito e gera dano moral. Entenda o caso.
+description: STJ decide que cancelar a proposta de plano de saúde por causa do autismo (TEA) de um dependente é ilícito e gera dano moral. Entenda o caso.
 img: acao-contra-plano
 area: tratamento-autismo-tea-plano-de-saude
 url_fonte: https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/20022026-cancelamento-de-plano-de-saude-motivado-por-tea-de-beneficiario-gera-dano-moral--decide-terceira-turma.aspx
@@ -18,7 +18,7 @@ cta_mid_title: A operadora dificultou o plano por causa do diagnóstico de TEA?
 cta_mid_text: Envie pelo WhatsApp a proposta, as mensagens trocadas com a operadora e a resposta recebida.
 entenda: Uma família contratou um plano empresarial para o pai, a mãe e o filho. Na véspera do início da cobertura, uma entrevista médica registrou que a criança tem transtorno do espectro autista (TEA), e a operadora cancelou a proposta. **O STJ entendeu que o cancelamento foi motivado pelo diagnóstico e condenou a operadora por dano moral.**
 h1: Recusar a contratação por causa do autismo de um dependente gera dano moral
-title: Recusar a contratação por causa do autismo de um dependente gera dano moral | Notícias do Judiciário
+title: 'STJ: recusar plano por autismo de dependente gera dano moral'
 menu: Recusar a contratação por causa do autismo de um dependente gera dano moral
 status: revisao
 ---
@@ -47,7 +47,7 @@ A operadora não pode recusar, atrasar ou cancelar a contratação por causa de 
 
 A decisão também mostra a importância de guardar todo o histórico da contratação: proposta, e-mails, protocolos e a reclamação na ANS foram decisivos para demonstrar o que aconteceu.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - A operadora recusou ou cancelou a contratação depois de saber do diagnóstico de TEA de alguém da família.
 - A inclusão de uma criança com TEA como dependente foi negada ou ficou parada sem resposta.

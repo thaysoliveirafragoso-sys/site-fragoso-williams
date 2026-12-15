@@ -7,9 +7,9 @@ menu: "Home care (internação domiciliar)"
 tag: "Internação domiciliar"
 card_title: "Home care negado ou reduzido"
 card_text: "O médico indicou internação domiciliar e o plano negou, reduziu horas de enfermagem ou cortou insumos? A jurisprudência protege o paciente."
-title: "Home care pelo plano de saúde: negativa e redução | Fragoso Williams"
+title: "Home care negado ou reduzido pelo plano de saúde"
 description: "Plano de saúde negou ou reduziu o home care? Entenda quando a internação domiciliar é obrigatória, o que diz o STJ sobre insumos e coparticipação e o que fazer."
-h1: "Home care pelo plano de saúde: quando a internação domiciliar deve ser coberta"
+h1: "Home care negado ou reduzido: quando a operadora deve cobrir a internação domiciliar"
 lead: "Quando o médico indica a internação domiciliar no lugar da internação hospitalar, o plano não pode simplesmente recusá-la. Também não pode reduzir o atendimento sem indicação médica."
 entenda: |
   O médico indicou que o paciente pode continuar o tratamento em casa, com enfermagem, equipamentos e medicamentos, em vez de permanecer internado. O plano negou o home care, ofereceu menos horas de enfermagem do que o prescrito ou, depois de um tempo, reduziu o atendimento sem nenhuma nova avaliação médica.

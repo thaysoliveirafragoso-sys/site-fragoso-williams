@@ -39,7 +39,7 @@
       <div class="dd">
         <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="dd-menu">Áreas de atuação ▾</button>
         <div class="dd-menu" id="dd-menu">
-          <a class="guia" href="/acao-contra-plano-de-saude/"><strong>Guia: ação contra plano de saúde</strong> · quando vale a pena, como funciona, quanto custa</a>
+          <a class="guia" href="/acao-contra-plano-de-saude/"><strong>Guia: ação contra plano de saúde</strong> · direitos, liminar, etapas e documentos</a>
           {% for g in nav_groups %}<div><div class="grp">{{ g.name }}</div>
           {% for p in g.pages %}<a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.menu }}</a>{% endfor %}</div>{% endfor %}
           <a class="all" href="/areas-de-atuacao/"><strong>Ver todas as áreas de atuação →</strong></a>
@@ -70,7 +70,7 @@
     <div class="cols">
       <div>
         <img src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="122" height="84" loading="lazy">
-        <p>Advocacia especializada em Direito da Saúde, dedicada exclusivamente aos beneficiários de planos de saúde.</p>
+        <p>Advocacia dedicada ao Direito da Saúde, na defesa de beneficiários de planos de saúde.</p>
         <p>{{ site.lawyer }} · OAB/PE {{ site.oab }}</p>
       </div>
       {% for g in nav_groups %}<div>

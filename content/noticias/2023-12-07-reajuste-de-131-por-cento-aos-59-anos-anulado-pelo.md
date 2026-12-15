@@ -8,7 +8,7 @@ data: 07/12/2023
 data_iso: '2023-12-07'
 titulo: Reajuste de 131% aos 59 anos é anulado e plano deve devolver a diferença
 resumo: A 7ª Câmara de Direito Privado manteve a nulidade do reajuste por idade e do reajuste anual de um casal em plano coletivo, com devolução do que foi pago a mais.
-description: TJSP anula reajuste de 131,73% aos 59 anos e reajuste anual de 22% em plano coletivo, substitui pelos índices da ANS e manda devolver o excesso. Entenda a decisão.
+description: TJSP anula reajuste de 131,73% aos 59 anos e reajuste anual de 22%, aplica índices da ANS e manda devolver o excesso. Entenda a decisão.
 img: faixa-etaria
 area: reajuste-plano-de-saude-59-anos
 url_fonte: https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=95750
@@ -18,7 +18,7 @@ cta_mid_title: Sua mensalidade subiu muito aos 59 anos?
 cta_mid_text: Envie pelo WhatsApp o boleto anterior e o boleto com o reajuste.
 entenda: Um casal com plano coletivo recebeu, no mesmo ano, um reajuste anual de 22% e um reajuste de 131,73% quando um dos dois completou 59 anos. **O TJSP manteve a anulação dos dois aumentos, aplicou os índices da ANS no lugar e mandou devolver o que foi pago a mais.**
 h1: Reajuste de 131% aos 59 anos é anulado e plano deve devolver a diferença
-title: Reajuste de 131% aos 59 anos é anulado e plano deve devolver a diferença | Notícias do Judiciário
+title: TJSP anula reajuste de 131% aos 59 anos em plano coletivo
 menu: Reajuste de 131% aos 59 anos é anulado e plano deve devolver a diferença
 status: revisao
 ---
@@ -45,7 +45,7 @@ O reajuste aos 59 anos não é proibido. Pelo entendimento do STJ (Temas 952 e 1
 
 Nesses casos, a Justiça pode substituir o percentual por outro, apurado em perícia ou com base em parâmetros da ANS, e determinar a devolução das diferenças, observado o prazo de três anos para a cobrança (Tema 610 do STJ).
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - A mensalidade teve um salto ao completar 59 anos, muito acima dos reajustes anteriores.
 - O reajuste por idade veio no mesmo ano de um reajuste anual alto.

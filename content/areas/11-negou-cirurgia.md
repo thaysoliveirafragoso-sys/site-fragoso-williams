@@ -7,7 +7,7 @@ menu: "Plano negou cirurgia"
 tag: "Cirurgias e materiais"
 card_title: "Plano negou cirurgia ou material cirúrgico"
 card_text: "Cirurgia indicada pelo médico foi negada, adiada sem justificativa ou autorizada sem os materiais prescritos? Entenda o que pode ser exigido."
-title: "Plano de saúde negou cirurgia: o que fazer | Fragoso Williams"
+title: "Plano de saúde negou cirurgia | Fragoso Williams"
 description: "O plano de saúde negou sua cirurgia ou os materiais indicados pelo médico? Veja seus direitos, o que diz o STJ, quando cabe liminar e quais documentos reunir."
 h1: "Plano de saúde negou cirurgia: o que fazer e quais são os seus direitos"
 lead: "A negativa de cirurgia costuma vir com justificativas como “procedimento fora do rol”, “carência”, “doença preexistente” ou “material não autorizado”. Nem sempre essas justificativas se sustentam."
@@ -95,7 +95,7 @@ O relatório médico é decisivo. Ele deve explicar o diagnóstico, a cirurgia e
 
 ## O que fazer agora
 
-- Peça à operadora a **negativa por escrito**, com o motivo e o número do protocolo. Desde julho de 2025, ela é obrigada a fornecer (RN 623/2024 da ANS).
+- Solicite que a operadora formalize a recusa e informe a justificativa. Desde julho de 2025, esse documento é obrigatório (RN 623/2024 da ANS). Anote também o protocolo de cada contato.
 - Solicite ao médico um **relatório detalhado**.
 - Guarde exames, pedidos médicos e orçamentos.
 - Se houver urgência, procure orientação imediatamente.

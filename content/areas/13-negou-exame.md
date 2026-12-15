@@ -7,7 +7,7 @@ menu: "Plano negou exame"
 tag: "Exames de imagem, genéticos e laboratoriais"
 card_title: "Plano negou exame"
 card_text: "PET-CT, ressonância, exame genético ou outro exame pedido pelo médico foi negado? Veja como funcionam o rol e as diretrizes da ANS."
-title: "Plano de saúde negou exame: PET-CT, genético e outros | Fragoso Williams"
+title: "Plano de saúde negou exame: PET-CT, genético e outros"
 description: "Plano de saúde negou exame pedido pelo médico? Entenda o rol da ANS, as diretrizes de utilização, exames fora do rol e o que fazer diante da negativa."
 h1: "Plano de saúde negou exame: o que fazer"
 lead: "Exames de maior custo, como PET-CT, exames genéticos e alguns exames de imagem, costumam ser negados com base nas diretrizes de utilização do rol da ANS."
@@ -88,7 +88,7 @@ Em muitos casos, sim, especialmente quando a cobertura era devida e foi negada. 
 
 ## O que fazer agora
 
-- Peça a **negativa por escrito**, com o motivo e o protocolo (RN 623/2024 da ANS).
+- Solicite a recusa formal, com a justificativa da operadora (RN 623/2024 da ANS), e anote o protocolo do atendimento.
 - Solicite ao médico um **relatório** que explique por que o exame é necessário e qual decisão de tratamento depende dele.
 - Se pagar o exame por conta própria, guarde **notas e comprovantes**.
 

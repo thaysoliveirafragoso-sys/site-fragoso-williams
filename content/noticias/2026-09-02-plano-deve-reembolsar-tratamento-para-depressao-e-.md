@@ -8,7 +8,7 @@ data: 02/09/2026
 data_iso: '2026-09-02'
 titulo: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade
 resumo: A 2ª Turma Recursal manteve a condenação da operadora que recusou o tratamento prescrito pelo médico e o pedido de reembolso.
-description: TJDFT mantém condenação de operadora que negou estimulação magnética transcraniana (EMT) prescrita para depressão e ansiedade, por não estar no rol da ANS. Entenda a decisão.
+description: TJDFT mantém reembolso de estimulação magnética transcraniana negada por estar fora do rol da ANS. Entenda a decisão e a Lei 14.454/2022.
 img: negativa
 area: negativa-de-cobertura-plano-de-saude
 url_fonte: https://www.tjdft.jus.br/institucional/imprensa/noticias/2026/setembro/seguradora-de-saude-deve-reembolsar-paciente-por-recusa-de-tratamento-para-ansiedade-e-depressao
@@ -18,7 +18,7 @@ cta_mid_title: O plano negou um tratamento dizendo que não está no rol da ANS?
 cta_mid_text: Envie pelo WhatsApp a negativa e a prescrição médica.
 entenda: Um paciente com depressão recorrente e ansiedade generalizada recebeu prescrição de estimulação magnética transcraniana (EMT). A operadora negou o custeio e o reembolso porque o procedimento não está no rol da ANS. **A Justiça manteve a condenação ao reembolso de R$ 9.670,00.**
 h1: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade
-title: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade | Notícias do Judiciário
+title: 'Tratamento de depressão fora do rol: plano deve reembolsar'
 menu: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade
 status: revisao
 ---
@@ -36,7 +36,7 @@ A 2ª Turma Recursal dos Juizados Especiais do Distrito Federal manteve a conden
 - O contrato de plano de saúde deve ser interpretado com base no **Código de Defesa do Consumidor** e na legislação do setor.
 - **A cobertura está ligada à doença, e não ao método de tratamento.** Quem define a terapia adequada é o médico, e a operadora não pode substituir essa avaliação técnica.
 - É abusiva a cláusula que cria obstáculos ao tratamento necessário a ponto de esvaziar a finalidade do contrato.
-- A **Lei 14.454/2022** permite a cobertura de tratamentos fora do rol da ANS quando há comprovação científica de eficácia e prescrição médica fundamentada. Segundo o acórdão, esses requisitos estavam presentes.
+- A **Lei 14.454/2022** admite que o plano custeie tratamentos que não constam do rol da ANS, desde que haja comprovação científica de eficácia e prescrição médica fundamentada. Segundo o acórdão, esses requisitos estavam presentes.
 
 A operadora foi condenada a reembolsar **R$ 9.670,00** gastos com as sessões.
 
@@ -48,7 +48,7 @@ Estar fora do rol da ANS não encerra a discussão. Desde a Lei 14.454/2022, o r
 
 Em 2025, o STF julgou a ADI 7.265 e definiu critérios para essa cobertura. Por isso, a análise depende muito da qualidade do relatório médico e das evidências do tratamento indicado.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - O plano negou um tratamento, exame ou terapia dizendo que não está no rol da ANS.
 - Você pagou o tratamento por conta própria e o reembolso foi recusado.

@@ -8,7 +8,7 @@ data: 14/04/2023
 data_iso: '2023-04-14'
 titulo: TJPE mantém a obrigação de cobrir o tratamento do autismo
 resumo: A Seção Cível rejeitou os recursos das operadoras e manteve as teses fixadas em incidente de assunção de competência sobre a cobertura do tratamento do TEA.
-description: TJPE rejeita recursos de operadoras e mantém as teses do IAC sobre cobertura do tratamento multidisciplinar do autismo (TEA) em Pernambuco. Entenda a decisão.
+description: TJPE rejeita recursos das operadoras e mantém as teses do IAC sobre cobertura das terapias para autismo (TEA) em Pernambuco. Entenda.
 img: tea
 area: tratamento-autismo-tea-plano-de-saude
 url_fonte: https://portal.tjpe.jus.br/comunicacao/-/asset_publisher/ubhL04hQXv5n/content/secao-civel-do-tjpe-rejeita-recurso-de-plano-de-saude-e-mantem-obrigatoriedade-de-cobertura-do-tratamento-do-transtorno-do-espectro-autista-tea-em-iac
@@ -18,7 +18,7 @@ cta_mid_title: O plano negou ou limitou as terapias de TEA?
 cta_mid_text: Envie pelo WhatsApp a negativa e o relatório médico com as terapias prescritas.
 entenda: O Tribunal de Justiça de Pernambuco fixou, em um incidente de assunção de competência (IAC), nove teses sobre a cobertura do tratamento multidisciplinar de pessoas com transtorno do espectro autista. **Em abril de 2023, a Seção Cível rejeitou os recursos das operadoras e manteve essas teses**, que orientam os julgamentos sobre o tema em Pernambuco.
 h1: TJPE mantém a obrigação de cobrir o tratamento do autismo
-title: TJPE mantém a obrigação de cobrir o tratamento do autismo | Notícias do Judiciário
+title: TJPE mantém cobertura do tratamento do autismo (IAC)
 menu: TJPE mantém a obrigação de cobrir o tratamento do autismo
 status: revisao
 ---
@@ -46,7 +46,7 @@ Para famílias de Pernambuco, as teses do IAC são uma referência importante: o
 
 Na prática, a operadora não pode limitar o número de sessões nem escolher o método no lugar do médico assistente.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - O plano negou uma das terapias prescritas, como ABA, fonoaudiologia, terapia ocupacional ou psicopedagogia.
 - A operadora limitou o número de sessões ou ofereceu profissionais sem a especialização indicada.

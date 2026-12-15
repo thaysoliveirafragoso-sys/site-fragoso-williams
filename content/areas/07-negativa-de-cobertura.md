@@ -7,7 +7,7 @@ menu: "Negativa de cobertura e liminar"
 tag: "Cirurgia, exame, medicamento, tratamento"
 card_title: "Negativa de cobertura e liminar"
 card_text: "Visão geral: por que o plano nega, o rol da ANS depois da decisão do STF e quando cabe pedido de liminar para garantir o tratamento."
-title: "Plano de saúde negou cobertura? Negativa e liminar | Fragoso Williams"
+title: "Plano de saúde negou cobertura: recusa e liminar"
 description: "Plano negou cirurgia, exame, medicamento ou tratamento? Entenda seus direitos, o rol da ANS após a ADI 7.265 do STF e quando cabe pedido de liminar."
 h1: "Plano de saúde negou cobertura: o que fazer e quando cabe liminar"
 lead: "Negativas de cirurgia, exame, medicamento, internação, home care ou terapias estão entre os problemas mais comuns com planos de saúde. Algumas são legítimas; muitas podem ser questionadas."
@@ -107,7 +107,7 @@ A Lei dos Planos de Saúde limita a **24 horas** a carência para atendimentos d
 
 ## O que fazer agora
 
-- Peça a **negativa por escrito**, com o motivo e o número do protocolo.
+- Solicite a recusa formal da operadora, com a justificativa, e anote o protocolo de cada atendimento.
 - Solicite ao médico um **relatório detalhado**.
 - Guarde pedidos médicos, exames, receitas e comprovantes de pagamento.
 - Se houver urgência, procure orientação imediatamente.

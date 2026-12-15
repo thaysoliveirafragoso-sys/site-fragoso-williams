@@ -8,7 +8,7 @@ data: 20/01/2026
 data_iso: '2026-01-20'
 titulo: Nem fraude da empresa dispensa avisar o beneficiário antes do cancelamento
 resumo: A Terceira Turma mandou reativar o plano de um beneficiário em dia, cancelado por e-mail sem notificação prévia.
-description: STJ decide que a operadora deve notificar previamente o beneficiário antes de cancelar plano coletivo empresarial, mesmo quando a empresa contratante cometeu fraude. Entenda.
+description: STJ decide que a operadora deve avisar o beneficiário antes de cancelar plano coletivo, mesmo quando a empresa contratante cometeu fraude.
 img: notificacao
 area: plano-de-saude-cancelado
 url_fonte: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/20012026-Rescisao-motivada-por-fraude-de-terceiro-nao-dispensa-plano-de-saude-da-notificacao-previa-ao-beneficiario.aspx
@@ -18,7 +18,7 @@ cta_mid_title: Seu plano foi cancelado sem aviso?
 cta_mid_text: Envie pelo WhatsApp a mensagem de cancelamento e os comprovantes das últimas mensalidades.
 entenda: Um beneficiário que pagava o plano em dia havia cerca de dois anos recebeu um e-mail informando o cancelamento imediato. O motivo era uma fraude cometida pela empresa que contratou o plano. **O STJ decidiu que, mesmo nesse caso, a operadora deve avisar o beneficiário antes, e mandou reativar o plano até o cancelamento regular.**
 h1: Nem fraude da empresa dispensa avisar o beneficiário antes do cancelamento
-title: Nem fraude da empresa dispensa avisar o beneficiário antes do cancelamento | Notícias do Judiciário
+title: STJ exige aviso prévio mesmo em cancelamento por fraude
 menu: Nem fraude da empresa dispensa avisar o beneficiário antes do cancelamento
 status: revisao
 ---
@@ -49,7 +49,7 @@ O cancelamento de um plano coletivo não pode ser feito de surpresa. Mesmo quand
 
 Planos vendidos por meio de empresas intermediárias ou de CNPJs criados apenas para a contratação merecem atenção redobrada, porque estão mais sujeitos a esse tipo de cancelamento.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - O plano foi cancelado por e-mail, mensagem ou ligação, sem aviso prévio.
 - A operadora alegou irregularidade da empresa contratante para encerrar o contrato.

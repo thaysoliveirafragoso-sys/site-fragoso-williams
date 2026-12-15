@@ -1,7 +1,7 @@
 ---
 slug: como-funciona-o-atendimento
 menu: "Como funciona"
-title: "Como funciona o atendimento | Fragoso Williams Advocacia da Saúde"
+title: "Como funciona o atendimento | Fragoso Williams"
 description: "Como funciona o atendimento on-line da Fragoso Williams: contato pelo WhatsApp, envio de documentos, análise do contrato, proposta por escrito e acompanhamento."
 h1: "Como funciona o atendimento"
 lead: "Atendimento on-line para todo o Brasil, conduzido diretamente pela advogada, do primeiro contato ao fim do processo."

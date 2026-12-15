@@ -8,7 +8,7 @@ data: 13/04/2022
 data_iso: '2022-04-13'
 titulo: Viúva continua no plano de saúde após a morte do marido titular
 resumo: A 1ª Câmara Cível considerou abusivo excluir a dependente ao fim do período de remissão e manteve a beneficiária no contrato.
-description: TJPE mantém viúva como beneficiária do plano de saúde após a morte do marido titular e o fim da remissão, com base na Súmula Normativa 13 da ANS. Entenda.
+description: TJPE considera abusivo excluir a viúva do plano ao fim da remissão e garante a permanência nas mesmas condições (Súmula Normativa 13 da ANS).
 img: familia
 area: manutencao-de-dependente-plano-de-saude
 url_fonte: https://portal.tjpe.jus.br/comunicacao/-/asset_publisher/ubhL04hQXv5n/content/plano-de-saude-e-condenado-a-manter-dependente-como-segurada-da-apolice-apos-morte-do-titular
@@ -18,7 +18,7 @@ cta_mid_title: A operadora quer encerrar o plano depois do falecimento do titula
 cta_mid_text: Envie pelo WhatsApp o comunicado da operadora e os dados do plano.
 entenda: Depois da morte do marido, que era o titular, a viúva passou pelo período de remissão do plano. Ao fim desse período, a operadora quis encerrar o contrato. **O TJPE considerou a exclusão abusiva e manteve a viúva no plano, nas mesmas condições, pagando as mensalidades.**
 h1: Viúva continua no plano de saúde após a morte do marido titular
-title: Viúva continua no plano de saúde após a morte do marido titular | Notícias do Judiciário
+title: TJPE mantém viúva no plano de saúde após morte do titular
 menu: Viúva continua no plano de saúde após a morte do marido titular
 status: revisao
 ---
@@ -46,7 +46,7 @@ O falecimento do titular não dá à operadora o direito de encerrar o plano e d
 
 Isso é especialmente importante para viúvos e viúvas com mais idade, para quem um plano novo costuma ser muito mais caro.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - A operadora comunicou o fim do plano depois do falecimento do titular ou ao término da remissão.
 - O plano ofereceu apenas a contratação de um novo produto, mais caro ou com carências.

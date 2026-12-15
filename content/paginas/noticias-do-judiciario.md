@@ -2,7 +2,7 @@
 slug: noticias-do-judiciario
 menu: "Notícias do Judiciário"
 title: "Notícias do Judiciário sobre planos de saúde | Fragoso Williams"
-description: "Notícias do STJ e dos Tribunais de Justiça sobre reajuste, falso coletivo, negativa de cobertura, dependentes e cancelamento de planos de saúde, com link para a fonte oficial."
+description: "Decisões do STJ e dos Tribunais de Justiça sobre reajuste, falso coletivo, negativas, dependentes e cancelamento de planos de saúde, explicadas."
 h1: "Notícias do Judiciário"
 lead: "Acompanhe as decisões mais recentes do Judiciário brasileiro sobre os direitos dos beneficiários de planos de saúde, com base nas publicações oficiais do Superior Tribunal de Justiça e dos Tribunais de Justiça dos estados."
 template_extra: decisoes

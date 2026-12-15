@@ -4,8 +4,8 @@
 <section class="hero">
   <div class="hero-txt">
     <span class="kicker">Fragoso Williams · Advocacia da Saúde</span>
-    <h1>Advogada especialista em <em>plano de saúde</em></h1>
-    <p class="sub">Atendimento jurídico em todo o Brasil.</p>
+    <h1>Advogada especialista em <em>ação contra plano de saúde</em></h1>
+    <p class="sub">Atendimento on-line para beneficiários de qualquer estado.</p>
     <p class="lead">Atuação especializada na revisão judicial de planos de saúde individuais e coletivos, com foco na redução de mensalidades abusivas e na restituição de valores cobrados acima do devido. Atuação também em negativas de cobertura, manutenção e inclusão de dependentes, cancelamentos indevidos e demais conflitos entre beneficiários e operadoras de saúde.</p>
     <div class="actions">
       {{ m.wa(site, site.wa_default, "Solicitar análise do caso", "geral", "hero") }}
@@ -23,7 +23,7 @@
 <div class="trust">
   <ul class="wrap">
     <li>Atuação 100% em Direito da Saúde</li>
-    <li>Atendimento on-line em todo o Brasil</li>
+    <li>Atendimento on-line, de qualquer estado</li>
     <li>Análise individual de cada caso</li>
     <li>OAB/PE {{ site.oab }}</li>
   </ul>
@@ -32,7 +32,7 @@
 <section class="sec">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker" style="color:var(--gold-ink)">Encontre a sua dúvida</span>
+      <span class="kicker" style="color:var(--gold-ink)">Busca no site</span>
       <h2>O que está acontecendo com o seu plano?</h2>
       <p>Digite com as suas palavras, por exemplo: “plano negou cirurgia”, “aumento aos 59 anos” ou “CASSI reajuste”.</p>
     </div>
@@ -91,15 +91,15 @@
     <figure class="feat-fig">{{ m.foto(fotos, "acao-contra-plano", "", false, "(min-width:900px) 560px, 100vw") }}<figcaption>Imagem ilustrativa. {{ m.credito(fotos, "acao-contra-plano") if fotos.get("acao-contra-plano") and fotos["acao-contra-plano"].ok else "" }}</figcaption></figure>
     <div>
       <span class="kicker" style="color:var(--gold-ink)">Ação contra plano de saúde</span>
-      <h2>Quando vale a pena processar o plano de saúde?</h2>
-      <p>Antes de qualquer decisão, é importante entender como funciona uma ação contra a operadora:</p>
+      <h2>Antes de acionar a operadora, conheça o caminho</h2>
+      <p>O guia reúne o que o beneficiário precisa saber para decidir com segurança:</p>
       <ul class="ticks">
-        <li>em quais situações o plano pode ser processado;</li>
-        <li>reclamar na ANS ou ir direto à Justiça;</li>
-        <li>quanto tempo leva uma liminar e um processo;</li>
-        <li>quais são os custos e os documentos necessários.</li>
+        <li>os conflitos com o plano que mais chegam ao Judiciário;</li>
+        <li>o que resolvem a ouvidoria, a ANS e a ação judicial;</li>
+        <li>como funciona a liminar e o que costuma levar mais tempo;</li>
+        <li>honorários, custas e a lista do que reunir.</li>
       </ul>
-      <a class="btn btn-line" href="/acao-contra-plano-de-saude/">Entender a ação contra o plano</a>
+      <a class="btn btn-line" href="/acao-contra-plano-de-saude/">Ler o guia completo</a>
     </div>
   </div>
 </section>
@@ -151,17 +151,16 @@
 <section class="sec sec-alt" id="sinais">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker" style="color:var(--gold-ink)">Sinais de alerta</span>
-      <h2>Quando vale buscar a análise de um advogado</h2>
-      <p>Situações que costumam merecer uma análise jurídica. A existência de irregularidade sempre depende dos documentos de cada caso.</p>
+      <span class="kicker" style="color:var(--gold-ink)">Situações frequentes</span>
+      <h2>O seu caso se parece com algum destes?</h2>
+      <p>Cada situação abaixo leva ao guia completo do tema. Se alguma descreve o que você está vivendo, vale olhar o contrato com atenção. A existência de irregularidade sempre depende dos documentos de cada caso.</p>
     </div>
     <div class="alerts">
       {% for r in alert_rows %}
       <a class="alert" href="{{ r.url }}">
         <strong>{{ r.sit }}</strong>
         <p>{{ r.sinal }}</p>
-        <span class="todo"><b>O que fazer agora:</b> {{ r.acao }}</span>
-        <span class="go">Entender o caso →</span>
+        <span class="go">Ler o guia do tema →</span>
       </a>
       {% endfor %}
     </div>
@@ -210,7 +209,7 @@
   <div class="wrap read faq">
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Perguntas frequentes</span>
-      <h2>Dúvidas comuns antes de procurar um advogado</h2>
+      <h2>O que os beneficiários mais perguntam</h2>
     </div>
     {% for f in faq_home %}
     <details><summary>{{ f.q }}</summary><div>{{ f.a_html|safe }}</div></details>

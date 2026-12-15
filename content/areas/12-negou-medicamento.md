@@ -7,7 +7,7 @@ menu: "Plano negou medicamento"
 tag: "Alto custo, oncológicos, imunobiológicos"
 card_title: "Plano negou medicamento de alto custo"
 card_text: "Medicamento oncológico, imunobiológico ou de alto custo prescrito pelo médico foi negado? Entenda quando a cobertura pode ser exigida."
-title: "Plano de saúde negou medicamento: alto custo e oncológico | Fragoso Williams"
+title: "Plano negou medicamento de alto custo ou oncológico"
 description: "O plano negou medicamento de alto custo, oncológico ou imunobiológico? Veja o que diz a Lei 9.656, o rol da ANS, a ADI 7.265 do STF e quando cabe liminar."
 h1: "Plano de saúde negou medicamento: quando a cobertura pode ser exigida"
 lead: "Medicamentos de alto custo estão entre as negativas mais frequentes. A resposta depende do tipo de medicamento, de onde ele é aplicado e do que diz o rol da ANS."
@@ -100,7 +100,7 @@ O relatório médico é a peça central. Ele deve trazer o diagnóstico, o medic
 
 ## O que fazer agora
 
-- Peça a **negativa por escrito**, com o motivo e o número do protocolo. A operadora é obrigada a fornecê-la (RN 623/2024 da ANS).
+- Exija a recusa formal, com a justificativa da operadora, que é obrigada a enviá-la (RN 623/2024 da ANS). Guarde os protocolos dos atendimentos.
 - Solicite ao médico um **relatório detalhado**.
 - Guarde a receita, os exames e os orçamentos do medicamento.
 - Se houver urgência, procure orientação imediatamente.

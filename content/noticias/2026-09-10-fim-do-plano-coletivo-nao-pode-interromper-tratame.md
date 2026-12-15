@@ -8,7 +8,7 @@ data: 10/09/2026
 data_iso: '2026-09-10'
 titulo: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança
 resumo: A Terceira Turma decidiu que, mesmo encerrando o contrato coletivo, a operadora deve manter o tratamento multidisciplinar de uma criança com TDAH até a alta, a estabilização do quadro ou a migração para outro plano.
-description: STJ decide que a operadora, ao encerrar um plano coletivo, não pode interromper de forma abrupta o tratamento multidisciplinar de uma criança com TDAH. Entenda o caso e o Tema 1.082.
+description: STJ decide que o fim do plano coletivo não pode interromper de forma abrupta o tratamento de uma criança com TDAH (Tema 1.082). Entenda.
 img: tratamento
 area: plano-de-saude-cancelado
 url_fonte: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10092026-Terceira-Turma-veda-interrupcao-repentina-de-cobertura-de-tratamento-a-paciente-com-TDAH-apos-resilicao-de.aspx
@@ -18,7 +18,7 @@ cta_mid_title: O plano foi cancelado no meio de um tratamento?
 cta_mid_text: Envie pelo WhatsApp o comunicado de cancelamento e o relatório médico do tratamento em curso.
 entenda: 'A operadora encerrou um plano de saúde coletivo enquanto uma criança fazia tratamento multidisciplinar para TDAH. O **STJ decidiu que o tratamento não podia ser interrompido de forma repentina**: a cobertura deve continuar até a alta, a estabilização do quadro ou a oferta de uma alternativa, como a migração para outro plano.'
 h1: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança
-title: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança | Notícias do Judiciário
+title: 'Fim do plano coletivo e tratamento de criança com TDAH: STJ'
 menu: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança
 status: revisao
 ---
@@ -47,7 +47,7 @@ O encerramento de um plano coletivo não autoriza a operadora a deixar o benefic
 
 Isso tem peso especial para famílias com crianças em terapias contínuas, como no TDAH e no autismo, e para pacientes em tratamento de doenças graves.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - O plano coletivo foi cancelado e há alguém da família em tratamento contínuo ou internado.
 - A operadora comunicou o encerramento sem oferecer migração ou portabilidade.

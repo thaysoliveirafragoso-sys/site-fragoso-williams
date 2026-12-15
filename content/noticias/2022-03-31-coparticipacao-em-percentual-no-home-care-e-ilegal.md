@@ -18,7 +18,7 @@ cta_mid_title: O plano negou o home care ou cobra percentual sobre ele?
 cta_mid_text: Envie pelo WhatsApp a prescrição médica e a resposta da operadora.
 entenda: Uma beneficiária teve negado o home care 24 horas prescrito pelo médico, e a operadora ainda pretendia cobrar coparticipação de até 50% sobre as despesas. **O STJ decidiu que é ilegal cobrar coparticipação em percentual na internação domiciliar que substitui a hospitalar**, fora dos casos de saúde mental.
 h1: Cobrar coparticipação em percentual no home care é ilegal
-title: Cobrar coparticipação em percentual no home care é ilegal | Notícias do Judiciário
+title: 'STJ: coparticipação em percentual no home care é ilegal'
 menu: Cobrar coparticipação em percentual no home care é ilegal
 status: revisao
 ---
@@ -47,7 +47,7 @@ Quando o home care é indicado pelo médico em substituição à internação ho
 
 A relatora ressaltou que a coparticipação em si é permitida, em percentual ou valor fixo, desde que não impeça o acesso ao tratamento.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - O médico indicou home care e o plano negou ou ofereceu só parte da equipe ou dos horários.
 - A operadora cobra percentual sobre as despesas do home care.

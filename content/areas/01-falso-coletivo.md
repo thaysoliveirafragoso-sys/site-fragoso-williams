@@ -7,7 +7,7 @@ menu: "Plano falso coletivo (empresarial familiar)"
 tag: "Plano empresarial familiar"
 card_title: "Plano empresarial só com a família"
 card_text: "Contratou pelo CNPJ (MEI, clínica, consultório ou pequena empresa) e o plano cobre basicamente a sua família? Os reajustes podem merecer análise."
-title: "Plano falso coletivo: reajuste em plano empresarial familiar | Fragoso Williams"
+title: "Plano falso coletivo: reajuste do plano familiar pelo CNPJ"
 description: "Plano empresarial pelo CNPJ que cobre só a sua família teve reajuste alto? Entenda o “falso coletivo”, o que o STJ decide e quando vale analisar o contrato."
 h1: "Plano de saúde “falso coletivo”: quando o plano empresarial da sua família pode ser revisto"
 lead: "Muitas famílias contratam o plano por meio de um CNPJ e passam a receber reajustes de plano coletivo, bem acima do índice da ANS para planos individuais. Entenda quando isso pode ser questionado."
@@ -74,7 +74,7 @@ Os tribunais costumam olhar para o conjunto do contrato:
 - quantas pessoas estão no plano e se são da mesma família;
 - se existe uma coletividade real de empregados ou apenas o titular e seus parentes;
 - como o plano foi oferecido e vendido;
-- se a empresa contratante tem atividade própria ou foi usada apenas para viabilizar a contratação.
+- se a empresa contratante tem atividade própria ou foi aberta só para permitir a venda do plano à família.
 
 Não existe um número exato de vidas fixado em lei. Há decisões que rejeitam a tese quando o contrato tem muitos beneficiários ou vínculo empresarial efetivo. Por isso, a análise individual vem antes de qualquer medida.
 

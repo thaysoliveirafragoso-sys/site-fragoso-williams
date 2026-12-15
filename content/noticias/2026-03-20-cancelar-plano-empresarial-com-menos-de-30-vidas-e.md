@@ -8,7 +8,7 @@ data: 20/03/2026
 data_iso: '2026-03-20'
 titulo: Cancelar plano empresarial com menos de 30 vidas exige motivo idôneo
 resumo: Em recurso repetitivo (Tema 1.047), a Segunda Seção definiu que a operadora só pode rescindir esses contratos se apresentar uma justificativa válida.
-description: STJ fixa no Tema 1.047 que a operadora só pode rescindir unilateralmente plano coletivo empresarial com menos de 30 beneficiários com motivação idônea. Entenda o que muda.
+description: STJ fixa no Tema 1.047 que cancelar plano empresarial com menos de 30 beneficiários exige motivação idônea. Veja o que muda para as famílias.
 img: falso-coletivo
 area: plano-de-saude-cancelado
 url_fonte: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/20032026-Rescisao-unilateral-de-plano-de-saude-empresarial-com-menos-de-30-pessoas-exige-motivacao-idonea.aspx
@@ -18,7 +18,7 @@ cta_mid_title: O plano da sua empresa familiar foi cancelado sem explicação?
 cta_mid_text: Envie pelo WhatsApp o comunicado de cancelamento e o contrato do plano.
 entenda: Muitas famílias têm plano de saúde contratado pelo CNPJ de uma pequena empresa, com poucas vidas. **O STJ definiu, em julgamento repetitivo, que a operadora só pode encerrar por conta própria esses contratos com menos de 30 beneficiários se apresentar um motivo idôneo.** A tese deve ser seguida pelos tribunais de todo o país.
 h1: Cancelar plano empresarial com menos de 30 vidas exige motivo idôneo
-title: Cancelar plano empresarial com menos de 30 vidas exige motivo idôneo | Notícias do Judiciário
+title: 'Tema 1.047 do STJ: cancelar plano com menos de 30 vidas'
 menu: Cancelar plano empresarial com menos de 30 vidas exige motivo idôneo
 status: revisao
 ---
@@ -47,7 +47,7 @@ O cancelamento de um plano empresarial pequeno não pode ser imotivado. A operad
 
 Para as famílias com plano pelo CNPJ, a decisão se soma ao entendimento de que esses contratos têm características próprias e não podem ser tratados como se fossem grandes contratos empresariais.
 
-## Quando vale buscar orientação
+## Situações em que a orientação jurídica ajuda
 
 - A operadora comunicou o cancelamento do plano da empresa sem explicar o motivo.
 - O motivo apresentado parece genérico ou não corresponde à realidade do contrato.

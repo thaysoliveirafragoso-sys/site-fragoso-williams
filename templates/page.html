@@ -45,7 +45,7 @@
     <p class="note">Cada notícia tem uma página com a explicação do caso e, ao final, o link para a publicação oficial do tribunal. As fotos são ilustrativas, de bancos de imagens gratuitos, com crédito aos autores. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
   {% elif page.template_extra == "videos" %}
     {% if videos %}
-    <div class="grid grid-3 videos">
+    <div class="video-grid">
       {% for v in videos %}
       <article class="video-card">
         <a class="video video-link{% if v.vertical %} vertical{% endif %}" href="{{ v.url or 'https://www.youtube.com/watch?v=' ~ v.id }}" target="_blank" rel="noopener" style="background-image:url(https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg)" aria-label="Assistir no YouTube: {{ v.titulo }}"><span class="play" aria-hidden="true">▶</span></a>

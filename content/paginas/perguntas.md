@@ -1,10 +1,10 @@
 ---
 slug: perguntas-frequentes
 menu: "Perguntas frequentes"
-title: "Perguntas frequentes sobre ação contra plano de saúde | Fragoso Williams"
-description: "Quanto custa, quanto tempo demora, quais documentos levar, se é preciso reclamar na ANS, liminar e reajuste: respostas diretas sobre ações contra planos de saúde."
-h1: "Perguntas frequentes"
-lead: "Respostas diretas às dúvidas mais comuns de quem está pensando em questionar o plano de saúde."
+title: "Processo contra plano de saúde: perguntas e respostas"
+description: "Honorários, liminar, papel da ANS, documentos e devolução de reajustes: respostas sobre ações contra operadoras de planos de saúde."
+h1: "Perguntas e respostas sobre ações contra planos de saúde"
+lead: "O que os beneficiários costumam perguntar antes de acionar a operadora e enquanto o processo está em andamento, em linguagem simples."
 template_extra: faq
-palavras_chave: ["quanto custa advogado plano de saude", "quanto tempo demora processo plano de saude", "liminar plano de saude", "reclamar na ans", "documentos processo plano de saude"]
+palavras_chave: ["honorarios advogado plano de saude", "processo contra plano de saude", "liminar plano de saude", "reclamacao ans", "documentos acao plano de saude", "devolucao reajuste plano de saude"]
 ---
