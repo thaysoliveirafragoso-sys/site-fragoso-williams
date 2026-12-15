@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block main %}
+<section class="page-hero">
+  <div class="wrap">
+    <ol class="crumbs">
+      {% for c in page.crumbs %}<li>{% if not loop.last %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</li>{% endfor %}
+    </ol>
+    <h1>{{ page.h1 }}</h1>
+    {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
+  </div>
+</section>
+<div class="wrap" style="padding:40px 20px 64px">
+  {% if page.template_extra == "areas" %}
+    {% for g in nav_groups %}
+    <h2>{{ g.name }}</h2>
+    <div class="grid grid-3">
+      {% for a in g.pages %}
+      <article class="card">
+        <span class="tag">{{ a.tag }}</span>
+        <h3><a href="{{ a.url }}">{{ a.card_title }}</a></h3>
+        <p>{{ a.card_text }}</p>
+        <div class="links">{{ m.wa(site, a.wa_msg, "WhatsApp", a.wa_tema, "card-areas", "btn btn-wa btn-sm") }}<a class="more" href="{{ a.url }}">Entender o caso →</a></div>
+      </article>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  {% elif page.template_extra == "decisoes" %}
+    <div class="grid grid-3">
+      {% for d in decisions %}
+      <article class="card dec">
+        <span class="src">{{ d.fonte }} · {{ d.data }}</span>
+        <h3><a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.titulo }}</a></h3>
+        <p>{{ d.resumo }}</p>
+        <div class="links"><a class="more" href="{{ d.url }}" target="_blank" rel="noopener">Fonte oficial ↗</a><a class="more" href="{{ d.interna }}">Entenda o tema →</a></div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="note">Os links levam às páginas oficiais dos tribunais e da ANS. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+  {% elif page.template_extra == "faq" %}
+    <div class="read faq">
+      {% for g in faq_groups %}
+      <h2 id="{{ g.id }}">{{ g.name }}</h2>
+      {% for f in g["itens"] %}<details><summary>{{ f.q }}</summary><div>{{ f.a_html|safe }}</div></details>{% endfor %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="prose">{{ page.html|safe }}</div>
+  {% endif %}
+  {% if not page.no_cta %}
+  <div class="cta-band read" style="max-width:var(--read)">
+    <div><h3>Converse sobre o seu caso</h3><p>Conte o que aconteceu com o seu plano. Cada caso é analisado individualmente.</p></div>
+    {{ m.wa(site, page.wa_msg or site.wa_default, "Falar no WhatsApp", page.wa_tema or "geral", "final") }}
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,260 @@
+#!/usr/bin/env python3
+"""Gera o site estático da Fragoso Williams em ./dist.
+
+Uso: python3 build.py            (publicação)
+     python3 build.py --preview  (inclui artigos em revisão, marcados como prévia)
+"""
+import datetime as dt
+import html
+import json
+import re
+import shutil
+import sys
+import unicodedata
+from pathlib import Path
+
+import markdown
+import yaml
+from jinja2 import Environment, FileSystemLoader
+
+ROOT = Path(__file__).parent
+DIST = ROOT / "dist"
+PREVIEW = "--preview" in sys.argv
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
+         "agosto", "setembro", "outubro", "novembro", "dezembro"]
+
+
+def slugify(s):
+    s = unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def data_br(d):
+    return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def read_md(path):
+    raw = path.read_text(encoding="utf-8")
+    _, fm, body = raw.split("---", 2)
+    meta = yaml.safe_load(fm) or {}
+    return meta, body.strip()
+
+
+def md(text):
+    return markdown.markdown(text, extensions=["tables", "attr_list", "sane_lists", "md_in_html"])
+
+
+def add_ids(h):
+    toc = []
+    used = set()
+
+    def rep(m):
+        text = re.sub(r"<[^>]+>", "", m.group(2))
+        base = slugify(text)[:60] or "secao"
+        i, sid = 2, base
+        while sid in used:
+            sid = f"{base}-{i}"; i += 1
+        used.add(sid)
+        toc.append({"id": sid, "text": html.unescape(text)})
+        return f'<h2 id="{sid}"{m.group(1)}>{m.group(2)}</h2>'
+
+    h = re.sub(r"<h2([^>]*)>(.*?)</h2>", rep, h)
+    return h, toc
+
+
+def main():
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+    data = yaml.safe_load((ROOT / "content" / "dados.yaml").read_text(encoding="utf-8"))
+    site = cfg["site"]
+    tracking = {k: v for k, v in cfg.get("tracking", {}).items() if v}
+    today = dt.date.today()
+    build_id = dt.datetime.now().strftime("%Y%m%d%H%M")
+
+    env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
+    env.filters["urlencode"] = lambda s: __import__("urllib.parse").parse.quote(s or "")
+
+    org = {
+        "@context": "https://schema.org", "@type": "LegalService", "@id": site["url"] + "/#escritorio",
+        "name": site["name"], "url": site["url"] + "/", "logo": site["url"] + "/img/logo-fw.png",
+        "image": site["url"] + "/img/og-fragoso-williams.jpg", "telephone": "+" + site["phone"],
+        "areaServed": {"@type": "Country", "name": "Brasil"},
+        "address": {"@type": "PostalAddress", "addressRegion": "PE", "addressCountry": "BR"},
+        "knowsAbout": ["Direito da Saúde", "Planos de saúde", "Reajuste de plano de saúde",
+                       "Plano de saúde falso coletivo", "CASSI", "Negativa de cobertura"],
+        "founder": {"@id": site["url"] + "/quem-somos/#thays"},
+        "sameAs": site.get("same_as", []),
+    }
+    person = {
+        "@context": "https://schema.org", "@type": "Person", "@id": site["url"] + "/quem-somos/#thays",
+        "name": site["lawyer"], "jobTitle": "Advogada", "url": site["url"] + "/quem-somos/",
+        "image": site["url"] + "/img/thays-sobre-900.jpg",
+        "alumniOf": "Universidade Católica de Pernambuco",
+        "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Inscrição profissional",
+                          "name": f"OAB/PE {site['oab']}"},
+        "worksFor": {"@id": site["url"] + "/#escritorio"},
+    }
+
+    # Áreas
+    areas = []
+    for p in sorted((ROOT / "content" / "areas").glob("*.md")):
+        meta, body = read_md(p)
+        meta["url"] = f"/{meta['slug']}/"
+        meta["body"] = body
+        areas.append(meta)
+    areas.sort(key=lambda a: (a["grupo"], a["ordem"]))
+    by_slug = {a["slug"]: a for a in areas}
+    nav_groups = []
+    for gname in data["grupos"]:
+        nav_groups.append({"name": gname, "pages": [a for a in areas if a["grupo_nome"] == gname]})
+
+    common = dict(site=site, tracking=tracking, nav_groups=nav_groups, nav_main=data["nav_main"],
+                  year=today.year, build_id=build_id, decisions=data["decisoes"])
+
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    shutil.copytree(ROOT / "static", DIST)
+    pages_out = []  # para sitemap e busca
+
+    def crumbs(*items):
+        return [{"name": "Início", "url": "/"}] + [{"name": n, "url": u} for n, u in items]
+
+    def crumb_schema(cr):
+        return {"@context": "https://schema.org", "@type": "BreadcrumbList",
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["name"],
+                                     "item": site["url"] + c["url"]} for i, c in enumerate(cr)]}
+
+    def faq_schema(faqs):
+        return {"@context": "https://schema.org", "@type": "FAQPage",
+                "mainEntity": [{"@type": "Question", "name": f["q"],
+                                "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", f["a_html"])}}
+                               for f in faqs]}
+
+    def write(url, tpl, page, schemas, extra=None, index=True, keywords=""):
+        out = DIST / url.strip("/") / "index.html" if url != "/" else DIST / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        ctx = dict(common, page=page, schemas=schemas)
+        if extra:
+            ctx.update(extra)
+        out.write_text(env.get_template(tpl).render(**ctx), encoding="utf-8")
+        if index and not page.get("noindex"):
+            pages_out.append({"u": url, "t": page.get("h1") or page["title"], "d": page["description"],
+                              "k": keywords, "lastmod": page.get("lastmod", today.isoformat())})
+
+    def prep_faq(items):
+        return [dict(f, a_html=md(f["a"])) for f in (items or [])]
+
+    def build_article(a, kind, cr):
+        h = md(a["body"])
+        cta = ('<div class="cta-band"><div><h3>{t}</h3><p>{p}</p></div>'
+               '<a class="btn btn-wa" href="https://wa.me/{ph}?text={msg}" target="_blank" rel="noopener" '
+               'data-wa="{tema}" data-pos="meio">{icon}<span>Falar no WhatsApp</span></a></div>')
+        icon = env.get_template("macros.html").module.wa_icon()
+        h = h.replace("<p>[[CTA]]</p>", cta.format(
+            t=html.escape(a.get("cta_mid_title", "Isso parece com o seu caso?")),
+            p=html.escape(a.get("cta_mid_text", "Mande uma mensagem pelo WhatsApp com os dados do seu plano.")),
+            ph=site["phone"], msg=__import__("urllib.parse").parse.quote(a["wa_msg"]), tema=a["wa_tema"], icon=icon))
+        h, toc = add_ids(h)
+        if a.get("faq"):
+            toc.append({"id": "perguntas-frequentes", "text": "Perguntas frequentes"})
+        d = a.get("atualizado", today)
+        if isinstance(d, str):
+            d = dt.date.fromisoformat(d)
+        page = dict(a, kind=kind, html=h, toc=toc, faq=prep_faq(a.get("faq")), crumbs=cr,
+                    date_human=data_br(d), lastmod=d.isoformat(),
+                    resumo=md(a["resumo"]) if a.get("resumo") else "",
+                    related_pages=[by_slug[s] for s in a.get("relacionados", []) if s in by_slug])
+        art = {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"],
+               "description": a["description"], "inLanguage": "pt-BR",
+               "datePublished": a.get("publicado", d).isoformat() if hasattr(a.get("publicado", d), "isoformat") else str(a.get("publicado")),
+               "dateModified": d.isoformat(), "author": {"@id": person["@id"]},
+               "publisher": {"@id": org["@id"]}, "mainEntityOfPage": site["url"] + a["url"],
+               "image": site["url"] + "/img/og-fragoso-williams.jpg"}
+        schemas = [org, person, crumb_schema(cr), art]
+        if page["faq"]:
+            schemas.append(faq_schema(page["faq"]))
+        write(a["url"], "area.html", page, schemas, keywords=" ".join(a.get("palavras_chave", [])))
+
+    for a in areas:
+        build_article(a, "area", crumbs(("Áreas de atuação", "/areas-de-atuacao/"), (a["menu"], a["url"])))
+
+    # Artigos (somente aprovados; em --preview inclui os em revisão)
+    artigos = []
+    for p in sorted((ROOT / "content" / "artigos").glob("*.md")):
+        meta, body = read_md(p)
+        status = meta.get("status", "rascunho")
+        if status == "publicado" or (PREVIEW and status == "revisao"):
+            meta["url"] = f"/{meta['slug']}/"
+            meta["body"] = body
+            artigos.append(meta)
+    for a in artigos:
+        build_article(a, "artigo", crumbs(("Artigos", "/artigos/"), (a["h1"][:40] + "…", a["url"])))
+
+    # Páginas institucionais
+    for p in sorted((ROOT / "content" / "paginas").glob("*.md")):
+        meta, body = read_md(p)
+        url = "/" if meta["slug"] == "inicio" else f"/{meta['slug']}/"
+        meta["url"] = url
+        if meta["slug"] == "inicio":
+            faq_home = prep_faq(data["faq_home"])
+            page = dict(meta, kind="home")
+            schemas = [dict(org, description=meta["description"]), person,
+                       {"@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
+                        "url": site["url"] + "/", "inLanguage": "pt-BR"}, faq_schema(faq_home)]
+            alert = [dict(r, url=by_slug[r["area"]]["url"]) for r in data["alertas"]]
+            write("/", "home.html", page, schemas,
+                  extra=dict(faq_home=faq_home, alert_rows=alert, bio_short=data["bio_curta"]),
+                  keywords="advogado plano de saude advogada")
+            continue
+        cr = crumbs((meta["menu"], url))
+        page = dict(meta, kind="pagina", html=md(body), crumbs=cr)
+        schemas = [org, crumb_schema(cr)]
+        extra = {}
+        if meta.get("template_extra") == "faq":
+            groups = []
+            for g in data["faq_grupos"]:
+                groups.append({"name": g["nome"], "id": slugify(g["nome"]), "itens": prep_faq(g["itens"])})
+            extra["faq_groups"] = groups
+            schemas.append(faq_schema([f for g in groups for f in g["itens"]]))
+        if meta["slug"] == "quem-somos":
+            schemas = [org, person, crumb_schema(cr)]
+        write(url, "page.html", page, schemas, extra=extra, keywords=" ".join(meta.get("palavras_chave", [])))
+
+    # Lista de artigos (só existe quando houver artigo publicado)
+    if artigos:
+        cr = crumbs(("Artigos", "/artigos/"))
+        lis = "".join(f'<article class="card"><span class="tag">{html.escape(a.get("categoria", "Artigo"))}</span>'
+                      f'<h3><a href="{a["url"]}">{html.escape(a["h1"])}</a></h3><p>{html.escape(a["description"])}</p></article>'
+                      for a in sorted(artigos, key=lambda x: str(x.get("publicado")), reverse=True))
+        page = {"title": "Artigos sobre planos de saúde | Fragoso Williams", "h1": "Artigos e notícias",
+                "description": "Artigos e notícias sobre reajustes, CASSI, falso coletivo, negativas e direitos dos beneficiários de planos de saúde.",
+                "crumbs": cr, "url": "/artigos/", "html": f'<div class="grid grid-3">{lis}</div>', "kind": "pagina"}
+        write("/artigos/", "page.html", page, [org, crumb_schema(cr)])
+
+    # 404
+    page = {"title": "Página não encontrada | Fragoso Williams", "h1": "Página não encontrada",
+            "description": "A página procurada não existe.", "url": "/404.html", "noindex": True,
+            "crumbs": crumbs(("Página não encontrada", "/404.html")), "kind": "pagina",
+            "html": '<p>O endereço pode ter mudado. Use o menu ou volte à <a href="/">página inicial</a>.</p>'}
+    (DIST / "404.html").write_text(env.get_template("page.html").render(**common, page=page, schemas=[]), encoding="utf-8")
+
+    # Busca, sitemap, robots, manifest, CNAME
+    (DIST / "busca.json").write_text(json.dumps([{k: p[k] for k in ("u", "t", "d", "k")} for p in pages_out],
+                                                ensure_ascii=False), encoding="utf-8")
+    urls = "".join(f"<url><loc>{site['url']}{p['u']}</loc><lastmod>{p['lastmod']}</lastmod></url>" for p in pages_out)
+    (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>'
+                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
+                                      encoding="utf-8")
+    robots = "User-agent: *\nAllow: /\n" if not PREVIEW else "User-agent: *\nDisallow: /\n"
+    (DIST / "robots.txt").write_text(robots + f"Sitemap: {site['url']}/sitemap.xml\n", encoding="utf-8")
+    (DIST / "site.webmanifest").write_text(json.dumps({
+        "name": site["name"], "short_name": "Fragoso Williams", "start_url": "/", "display": "standalone",
+        "background_color": "#03263B", "theme_color": "#03263B",
+        "icons": [{"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                  {"src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png"}]}), encoding="utf-8")
+    (DIST / "CNAME").write_text(site["url"].replace("https://", "") + "\n")
+    (DIST / ".nojekyll").write_text("")
+    print(f"OK: {len(pages_out)} páginas indexáveis, {len(artigos)} artigos" + (" (prévia)" if PREVIEW else ""))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block main %}
+<section class="page-hero">
+  <div class="wrap">
+    <ol class="crumbs">
+      {% for c in page.crumbs %}<li>{% if not loop.last %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</li>{% endfor %}
+    </ol>
+    <h1>{{ page.h1 }}</h1>
+    {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
+    <p class="meta">Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · Atualizado em {{ page.date_human }}</p>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose">
+    {% if page.youtube %}<div class="video" data-yt="{{ page.youtube }}" style="background-image:url(https://i.ytimg.com/vi/{{ page.youtube }}/hqdefault.jpg)" role="button" aria-label="Assistir ao vídeo"><button type="button" aria-hidden="true">▶</button></div>{% endif %}
+    {% if page.resumo %}<div class="resumo"><p class="resumo-t">Resumo rápido</p>{{ page.resumo|safe }}</div>{% endif %}
+    {% if page.toc|length > 2 %}
+    <nav class="toc" aria-label="Neste artigo"><strong>Neste artigo</strong>
+      <ol>{% for t in page.toc %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ol>
+    </nav>{% endif %}
+    {{ page.html|safe }}
+    {% if page.faq %}
+    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+    <div class="faq">
+      {% for f in page.faq %}<details><summary>{{ f.q }}</summary><div>{{ f.a_html|safe }}</div></details>{% endfor %}
+    </div>
+    {% endif %}
+    <div class="cta-band">
+      <div>
+        <h3>{{ page.cta_title or "Quer entender se o seu caso merece análise?" }}</h3>
+        <p>{{ page.cta_text or "Envie uma mensagem pelo WhatsApp. A conversa já começa identificando o seu assunto." }}</p>
+      </div>
+      {{ m.wa(site, page.wa_msg, "Falar no WhatsApp", page.wa_tema, "final") }}
+    </div>
+    <div class="authorbox">
+      <img src="/img/thays-avatar.webp" alt="" width="72" height="72" loading="lazy">
+      <p><strong>Escrito por {{ site.lawyer }}</strong>, advogada (OAB/PE {{ site.oab }}) com atuação em Direito da Saúde Suplementar. <a href="/quem-somos/">Conheça a advogada</a>.</p>
+    </div>
+    {% if page.fontes %}
+    <h2 id="fontes">Onde conferir as informações desta página</h2>
+    <ul class="sources">{% for f in page.fontes %}<li><a href="{{ f.u }}" target="_blank" rel="noopener">{{ f.t }}</a></li>{% endfor %}</ul>
+    {% endif %}
+    <p class="note">Conteúdo informativo, elaborado nos termos do Provimento 205/2021 do Conselho Federal da OAB. Não constitui promessa de resultado nem substitui a análise individual do contrato e dos documentos de cada caso.</p>
+  </article>
+  <aside>
+    <div class="sticky">
+      <div class="side-cta">
+        <h3>{{ page.side_title or "Fale sobre o seu caso" }}</h3>
+        <p>{{ page.side_text or "A mensagem já chega identificando o assunto desta página." }}</p>
+        {{ m.wa(site, page.wa_msg, "WhatsApp", page.wa_tema, "lateral", "btn btn-wa btn-sm") }}
+      </div>
+      {% if page.related_pages %}
+      <div class="side-list">
+        <h3>Assuntos relacionados</h3>
+        <ul>{% for r in page.related_pages %}<li><a href="{{ r.url }}">{{ r.menu }}</a></li>{% endfor %}</ul>
+      </div>{% endif %}
+    </div>
+  </aside>
+</div>
+{% endblock %}

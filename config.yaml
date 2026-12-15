@@ -1,0 +1,17 @@
+site:
+  name: "Fragoso Williams Advocacia da Saúde"
+  url: "https://fragosowilliamsadvocacia.com.br"
+  lawyer: "Thays Fragoso Williams"
+  oab: "59.801"
+  phone: "5581993982881"
+  phone_display: "(81) 99398-2881"
+  wa_default: "Olá! Vim pelo site da Fragoso Williams e gostaria de uma análise do meu plano de saúde."
+  same_as: []                    # links do Instagram/YouTube do escritório
+  gsc_verification: ""           # código de verificação do Google Search Console
+  meta_domain_verification: ""   # verificação de domínio do Meta Business
+
+tracking:
+  ga4: ""          # ex.: G-XXXXXXXXXX
+  gads: ""         # ex.: AW-XXXXXXXXX
+  gadsLabel: ""    # rótulo da conversão do Google Ads
+  metaPixel: ""    # ID do Pixel do Meta
