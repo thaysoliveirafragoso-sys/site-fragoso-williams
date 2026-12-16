@@ -20,7 +20,7 @@ cta_mid_title: "Quer uma avaliação do seu caso?"
 cta_mid_text: "Conte pelo WhatsApp qual é a operadora, o tipo de plano e o que aconteceu. A mensagem já chega identificando o assunto."
 palavras_chave: ["acao contra plano de saude", "processar plano de saude", "advogado plano de saude", "advogada especialista plano de saude", "liminar plano de saude", "quanto custa processar plano de saude", "quanto tempo demora processo plano de saude", "reclamar ans"]
 relacionados: [negativa-de-cobertura-plano-de-saude, plano-de-saude-falso-coletivo, plano-de-saude-cancelado]
-imagem: "acao-contra-plano"
+imagem: "guia-acao"
 atualizado: 2026-12-14
 publicado: 2026-12-14
 faq:

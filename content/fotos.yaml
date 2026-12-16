@@ -1,4 +1,4 @@
-# Fotos reais (Pexels), com crédito. Arquivos gerados por tools/fotos.py em static/img/fotos/.
+# Imagens do site (todas exibidas com a legenda "Imagem meramente ilustrativa."). Arquivos em static/img/fotos/.
 acao-contra-plano: {alt: Homem assinando documentos em uma mesa, autor: Kampus Production, fonte: Pexels, id: 8441784, url: 'https://www.pexels.com/photo/elegant-man-signing-documents-8441784/'}
 cassi: {alt: Casal de idosos confere documentos e contas em casa, autor: '', fonte: Pexels, id: 7477698, url: 'https://www.pexels.com/pt-br/foto/homem-casal-conjuges-mulher-7477698/'}
 cirurgia: {alt: Equipe médica realizando cirurgia em centro cirúrgico, autor: '', fonte: Pexels, id: 38230470, url: 'https://www.pexels.com/pt-br/foto/equipe-cirurgica-realizando-operacao-em-teatro-bem-iluminado-38230470/'}
@@ -16,3 +16,7 @@ reajuste: {alt: Pessoa sentada segurando e conferindo uma conta, autor: Karola G
 tea: {alt: Criança em sessão de terapia com profissional, autor: Mikhail Nilov, fonte: Pexels, id: 8653978, url: 'https://www.pexels.com/photo/girl-playing-with-cards-while-sitting-on-a-rug-8653978/'}
 tratamento: {alt: Paciente internada recebe a visita de um familiar, autor: RDNE Stock project, fonte: Pexels, id: 6129491, url: 'https://www.pexels.com/photo/patient-sleeping-on-a-hospital-bed-6129491/'}
 urgencia: {alt: Socorristas levam paciente em maca para a ambulância, autor: Pavel Danilyuk, fonte: Pexels, id: 6754173, url: 'https://www.pexels.com/photo/patient-on-a-stretcher-6754173/'}
+guia-acao: {alt: Advogada analisa documentos em uma mesa com uma balança da justiça, fonte: Canva}
+noticia-internacao: {alt: Guia de internação com o carimbo de negada em frente a um corredor de hospital, fonte: Canva}
+noticia-tdah: {alt: Criança monta um quebra-cabeça com uma terapeuta durante uma sessão, fonte: Canva}
+noticia-reembolso: {alt: Pedido de reembolso e recibo de sessão de terapia sobre uma mesa, fonte: Canva}

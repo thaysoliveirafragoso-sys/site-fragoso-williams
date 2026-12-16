@@ -7,7 +7,7 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parent.parent
 man_p = ROOT / "content" / "fotos.yaml"
 man = yaml.safe_load(man_p.read_text(encoding="utf-8"))
-by_id = {str(v["id"]): k for k, v in man.items()}
+by_id = {str(v["id"]): k for k, v in man.items() if v.get("id")}
 out = ROOT / "static" / "img" / "fotos"; out.mkdir(parents=True, exist_ok=True)
 FOCO = {"medicamento": 0.42, "idoso": 0.25, "falso-coletivo": 0.55, "faixa-etaria": 0.5, "reajuste": 0.5, "acao-contra-plano": 0.35}
 feitos = []
@@ -28,7 +28,7 @@ for f in sorted(Path(sys.argv[1]).iterdir()):
     if u and not man[k].get("autor"):
         man[k]["autor"] = " ".join(p.capitalize() for p in re.sub(r"-\d+$", "", u.group(1)).split("-"))
     feitos.append(k)
-lines = ["# Fotos reais (Pexels), com crédito. Arquivos gerados por tools/fotos.py em static/img/fotos/."]
+lines = ['# Imagens do site (todas exibidas com a legenda "Imagem meramente ilustrativa."). Arquivos em static/img/fotos/.']
 for k, v in man.items():
     lines.append(f"{k}: " + yaml.safe_dump(v, allow_unicode=True, default_flow_style=True, width=1000).strip())
 man_p.write_text("\n".join(lines) + "\n", encoding="utf-8")

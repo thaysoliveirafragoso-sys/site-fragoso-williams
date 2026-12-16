@@ -12,5 +12,5 @@
 
 {%- macro credito(fotos, key) -%}
 {%- set f = fotos.get(key) -%}
-{%- if f and f.ok -%}Foto: <a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.autor }}</a> / {{ f.fonte }}{%- else -%}Imagem ilustrativa{%- endif -%}
+Imagem meramente ilustrativa.
 {%- endmacro -%}

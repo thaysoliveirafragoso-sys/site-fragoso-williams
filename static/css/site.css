@@ -381,3 +381,16 @@ a.video-link:hover .play{background:#cc0000}
 .video-grid .video-card p{font-size:.9rem}
 .video-grid{grid-template-columns:repeat(2,minmax(0,170px))}
 @media(min-width:760px){.video-grid{grid-template-columns:repeat(4,minmax(0,190px));gap:26px 22px}}
+
+/* Como trabalhamos: linha do tempo */
+.timeline{list-style:none;margin:38px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);position:relative;max-width:1000px}
+.timeline::before{content:"";position:absolute;top:22px;left:12.5%;right:12.5%;height:2px;background:rgba(201,169,97,.55)}
+.timeline li{position:relative;text-align:center;padding:0 10px}
+.timeline .n{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:700;font-size:1.1rem;margin-bottom:12px;box-shadow:0 0 0 6px var(--navy)}
+.timeline strong{display:block;color:#fff;font-size:1rem;line-height:1.35}
+@media(max-width:760px){
+  .timeline{grid-template-columns:1fr;gap:22px;margin-top:28px}
+  .timeline::before{top:23px;bottom:23px;left:22px;right:auto;width:2px;height:auto}
+  .timeline li{display:flex;align-items:center;gap:16px;text-align:left;padding:0}
+  .timeline .n{margin:0;flex:0 0 46px}
+}

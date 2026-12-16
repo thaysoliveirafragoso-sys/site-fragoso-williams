@@ -9,7 +9,7 @@ data_iso: '2026-10-27'
 titulo: Operadora é condenada por negar internação de emergência alegando carência
 resumo: 'A 3ª Turma Cível manteve a obrigação de custear a internação e a indenização por danos morais: em emergência, a carência máxima é de 24 horas.'
 description: TJDFT condena operadora que negou internação de emergência alegando carência de 180 dias. Em emergência, a carência máxima é de 24 horas.
-img: urgencia
+img: noticia-internacao
 area: carencia-urgencia-emergencia-plano-de-saude
 url_fonte: https://www.tjdft.jus.br/institucional/imprensa/noticias/2026/outubro/tjdft-mantem-condenacao-de-plano-de-saude-por-negar-internacao-de-emergencia-sob-alegacao-de-carencia
 wa_msg: Olá! Li no site a decisão do TJDFT sobre internação de emergência negada por carência e gostaria de uma análise do meu caso.

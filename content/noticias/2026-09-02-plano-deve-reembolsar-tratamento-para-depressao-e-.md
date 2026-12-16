@@ -9,7 +9,7 @@ data_iso: '2026-09-02'
 titulo: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade
 resumo: A 2ª Turma Recursal manteve a condenação da operadora que recusou o tratamento prescrito pelo médico e o pedido de reembolso.
 description: TJDFT mantém reembolso de estimulação magnética transcraniana negada por estar fora do rol da ANS. Entenda a decisão e a Lei 14.454/2022.
-img: negativa
+img: noticia-reembolso
 area: negativa-de-cobertura-plano-de-saude
 url_fonte: https://www.tjdft.jus.br/institucional/imprensa/noticias/2026/setembro/seguradora-de-saude-deve-reembolsar-paciente-por-recusa-de-tratamento-para-ansiedade-e-depressao
 wa_msg: Olá! Li no site a decisão do TJDFT sobre tratamento negado por não estar no rol da ANS e gostaria de uma análise do meu caso.

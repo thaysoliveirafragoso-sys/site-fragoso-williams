@@ -9,7 +9,7 @@ data_iso: '2026-09-10'
 titulo: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança
 resumo: A Terceira Turma decidiu que, mesmo encerrando o contrato coletivo, a operadora deve manter o tratamento multidisciplinar de uma criança com TDAH até a alta, a estabilização do quadro ou a migração para outro plano.
 description: STJ decide que o fim do plano coletivo não pode interromper de forma abrupta o tratamento de uma criança com TDAH (Tema 1.082). Entenda.
-img: tratamento
+img: noticia-tdah
 area: plano-de-saude-cancelado
 url_fonte: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10092026-Terceira-Turma-veda-interrupcao-repentina-de-cobertura-de-tratamento-a-paciente-com-TDAH-apos-resilicao-de.aspx
 wa_msg: Olá! Li no site a decisão do STJ sobre tratamento mantido após o fim do plano coletivo e gostaria de uma análise do meu caso.

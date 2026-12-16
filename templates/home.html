@@ -88,7 +88,7 @@
 
 <section class="sec">
   <div class="wrap feature">
-    <figure class="feat-fig">{{ m.foto(fotos, "acao-contra-plano", "", false, "(min-width:900px) 560px, 100vw") }}<figcaption>Imagem ilustrativa. {{ m.credito(fotos, "acao-contra-plano") if fotos.get("acao-contra-plano") and fotos["acao-contra-plano"].ok else "" }}</figcaption></figure>
+    <figure class="feat-fig">{{ m.foto(fotos, "guia-acao", "", false, "(min-width:900px) 560px, 100vw") }}<figcaption>Imagem meramente ilustrativa.</figcaption></figure>
     <div>
       <span class="kicker" style="color:var(--gold-ink)">Ação contra plano de saúde</span>
       <h2>Antes de acionar a operadora, conheça o caminho</h2>
@@ -139,7 +139,7 @@
       {% for d in decisions[:3] %}
       <a class="media-card" href="{{ d.url }}">
         {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span>{% if fotos.get(d.img) and fotos[d.img].ok %}<span class="cr">Foto: {{ fotos[d.img].autor }} / {{ fotos[d.img].fonte }}</span>{% endif %}</div>
+        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span><span class="cr">Imagem meramente ilustrativa.</span></div>
       </a>
       {% endfor %}
     </div>
@@ -172,13 +172,13 @@
     <div class="sec-head">
       <span class="kicker">Como trabalhamos</span>
       <h2>Primeiro, entender o seu caso. Depois, você decide o caminho.</h2>
-      <p>Não existe atendimento padrão, porque não existe contrato igual. Cada etapa é conduzida diretamente pela advogada responsável, do primeiro contato ao fim do processo.</p>
+      <p>Tudo começa por uma conversa pelo WhatsApp, sem formulário: você conta o que aconteceu, qual é a operadora, quando o plano foi contratado e quanto paga hoje. Em seguida, a advogada analisa o contrato, os boletos, as cartas de reajuste ou a recusa da operadora e, nos casos de reajuste, refaz a conta do que foi cobrado. Você recebe uma resposta clara sobre o fundamento, o caminho possível, os prazos e os riscos, inclusive quando a ação não se justifica. Se decidir seguir, as condições ficam por escrito e o acompanhamento é feito diretamente pela advogada até o fim do processo.</p>
     </div>
-    <ol class="steps">
-      <li><strong>Você conta o que aconteceu</strong>Pelo WhatsApp, sem formulário. A conversa começa pelo essencial: a operadora, quando o plano foi contratado, quantas pessoas estão nele e quanto você paga hoje.</li>
-      <li><strong>Os documentos são analisados</strong>Contrato, boletos, cartas de reajuste, negativa ou relatório médico. Nos casos de reajuste, a conta do que foi cobrado ao longo dos anos é refeita.</li>
-      <li><strong>Você recebe uma resposta honesta</strong>Se há fundamento para questionar, qual seria o caminho, quanto tempo costuma levar e quais são os riscos. Se não valer a pena, isso também é dito.</li>
-      <li><strong>Se decidir seguir, o acompanhamento é próximo</strong>As condições ficam por escrito antes de qualquer passo. Durante o processo, o contato é direto com a advogada e cada decisão é explicada.</li>
+    <ol class="timeline">
+      <li><span class="n">1</span><strong>Conversa pelo WhatsApp</strong></li>
+      <li><span class="n">2</span><strong>Análise dos documentos</strong></li>
+      <li><span class="n">3</span><strong>Resposta sobre o caso</strong></li>
+      <li><span class="n">4</span><strong>Ação e acompanhamento</strong></li>
     </ol>
   </div>
 </section>
