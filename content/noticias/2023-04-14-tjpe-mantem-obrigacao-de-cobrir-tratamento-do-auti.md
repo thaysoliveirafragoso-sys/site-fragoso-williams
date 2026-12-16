@@ -6,8 +6,8 @@ orgao: 'Seção Cível (relator: desembargador Francisco Manoel Tenório dos San
 processo: Incidente de Assunção de Competência 0018952-81.2019.8.17.9000
 data: 14/04/2023
 data_iso: '2023-04-14'
-titulo: TJPE mantém a obrigação de cobrir o tratamento do autismo
-resumo: A Seção Cível rejeitou os recursos das operadoras e manteve as teses fixadas em incidente de assunção de competência sobre a cobertura do tratamento do TEA.
+titulo: TJPE mantém a obrigação dos planos de cobrir o tratamento do autismo
+resumo: O Tribunal de Justiça de Pernambuco confirmou as teses que orientam, no estado, a cobertura das terapias multidisciplinares para pessoas com TEA.
 description: TJPE rejeita recursos das operadoras e mantém as teses do IAC sobre cobertura das terapias para autismo (TEA) em Pernambuco. Entenda.
 img: tea
 area: tratamento-autismo-tea-plano-de-saude
@@ -17,9 +17,9 @@ wa_tema: noticia-tea-tjpe
 cta_mid_title: O plano negou ou limitou as terapias de TEA?
 cta_mid_text: Envie pelo WhatsApp a negativa e o relatório médico com as terapias prescritas.
 entenda: O Tribunal de Justiça de Pernambuco fixou, em um incidente de assunção de competência (IAC), nove teses sobre a cobertura do tratamento multidisciplinar de pessoas com transtorno do espectro autista. **Em abril de 2023, a Seção Cível rejeitou os recursos das operadoras e manteve essas teses**, que orientam os julgamentos sobre o tema em Pernambuco.
-h1: TJPE mantém a obrigação de cobrir o tratamento do autismo
+h1: TJPE mantém a obrigação dos planos de cobrir o tratamento do autismo
 title: TJPE mantém cobertura do tratamento do autismo (IAC)
-menu: TJPE mantém a obrigação de cobrir o tratamento do autismo
+menu: TJPE mantém a obrigação dos planos de cobrir o tratamento do autismo
 status: revisao
 ---
 

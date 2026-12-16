@@ -6,8 +6,8 @@ orgao: 'Terceira Turma (relatora: ministra Nancy Andrighi)'
 processo: REsp 2.029.978
 data: 28/07/2023
 data_iso: '2023-07-28'
-titulo: Dependente idoso pode assumir o plano coletivo por adesão após a morte do titular
-resumo: A Terceira Turma garantiu a titularidade à viúva com mais de dez anos de contribuição, enquanto durar o contrato e assumindo o pagamento integral.
+titulo: Dependente idoso pode assumir o plano coletivo após a morte do titular
+resumo: O STJ garantiu a uma viúva a permanência no plano coletivo por adesão, como nova titular e assumindo o pagamento integral da mensalidade.
 description: STJ garante à viúva idosa a titularidade do plano coletivo por adesão após a morte do marido, assumindo a mensalidade. Veja as condições.
 img: idoso
 area: manutencao-de-dependente-plano-de-saude
@@ -17,9 +17,9 @@ wa_tema: noticia-dependente-titularidade
 cta_mid_title: O plano quer excluir você depois do falecimento do titular?
 cta_mid_text: Envie pelo WhatsApp o comunicado da operadora e os dados do plano.
 entenda: Uma idosa era dependente do marido em um plano coletivo por adesão, contratado por meio de um sindicato. Após a morte dele, a operadora quis encerrar a cobertura. **O STJ garantiu que ela assumisse a titularidade, pagando a mensalidade integral, enquanto o contrato coletivo estiver em vigor.**
-h1: Dependente idoso pode assumir o plano coletivo por adesão após a morte do titular
+h1: Dependente idoso pode assumir o plano coletivo após a morte do titular
 title: 'STJ: dependente idoso pode assumir plano após morte do titular'
-menu: Dependente idoso pode assumir o plano coletivo por adesão após a morte do titular
+menu: Dependente idoso pode assumir o plano coletivo após a morte do titular
 status: revisao
 ---
 

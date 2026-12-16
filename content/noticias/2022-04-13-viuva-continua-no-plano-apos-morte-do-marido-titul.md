@@ -6,8 +6,8 @@ orgao: '1ª Câmara Cível (relator: desembargador Josué Antônio Fonseca de Se
 processo: Apelação 0001163-18.2010.8.17.0001
 data: 13/04/2022
 data_iso: '2022-04-13'
-titulo: Viúva continua no plano de saúde após a morte do marido titular
-resumo: A 1ª Câmara Cível considerou abusivo excluir a dependente ao fim do período de remissão e manteve a beneficiária no contrato.
+titulo: Viúva tem direito de continuar no plano de saúde após a morte do titular
+resumo: O TJPE considerou abusiva a exclusão da dependente ao fim do período de remissão e garantiu a permanência nas mesmas condições, com o pagamento das mensalidades.
 description: TJPE considera abusivo excluir a viúva do plano ao fim da remissão e garante a permanência nas mesmas condições (Súmula Normativa 13 da ANS).
 img: familia
 area: manutencao-de-dependente-plano-de-saude
@@ -17,9 +17,9 @@ wa_tema: noticia-viuva-plano
 cta_mid_title: A operadora quer encerrar o plano depois do falecimento do titular?
 cta_mid_text: Envie pelo WhatsApp o comunicado da operadora e os dados do plano.
 entenda: Depois da morte do marido, que era o titular, a viúva passou pelo período de remissão do plano. Ao fim desse período, a operadora quis encerrar o contrato. **O TJPE considerou a exclusão abusiva e manteve a viúva no plano, nas mesmas condições, pagando as mensalidades.**
-h1: Viúva continua no plano de saúde após a morte do marido titular
+h1: Viúva tem direito de continuar no plano de saúde após a morte do titular
 title: TJPE mantém viúva no plano de saúde após morte do titular
-menu: Viúva continua no plano de saúde após a morte do marido titular
+menu: Viúva tem direito de continuar no plano de saúde após a morte do titular
 status: revisao
 ---
 

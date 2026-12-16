@@ -6,8 +6,8 @@ orgao: 42ª Vara Cível da Capital (juiz André Augusto Salvador Bezerra)
 processo: 1048931-13.2020.8.26.0100
 data: 03/09/2020
 data_iso: '2020-09-03'
-titulo: Plano empresarial de quatro pessoas deve seguir os índices da ANS
-resumo: A 42ª Vara Cível da Capital anulou a cláusula de reajuste e mandou devolver o que foi pago a mais nos últimos três anos.
+titulo: Plano empresarial de quatro pessoas deve seguir os reajustes da ANS
+resumo: A Justiça de São Paulo anulou a cláusula de reajuste de um plano empresarial com apenas quatro beneficiários e mandou devolver o que foi pago a mais nos últimos três anos.
 description: Justiça de SP anula reajuste de plano empresarial com quatro beneficiários, aplica índices da ANS e manda devolver o excesso. Entenda o falso coletivo.
 img: reajuste
 area: plano-de-saude-falso-coletivo
@@ -17,9 +17,9 @@ wa_tema: noticia-falso-coletivo
 cta_mid_title: Seu plano é pelo CNPJ e cobre só a sua família?
 cta_mid_text: Envie pelo WhatsApp o contrato, a lista de beneficiários e os boletos dos últimos anos.
 entenda: Um plano de saúde empresarial cobria apenas quatro pessoas e recebeu um reajuste anual mais de 50% acima do índice da ANS, sem justificativa. **A Justiça de São Paulo anulou a cláusula de reajuste, mandou aplicar os índices da ANS e determinou a devolução do que foi pago a mais nos últimos três anos.**
-h1: Plano empresarial de quatro pessoas deve seguir os índices da ANS
+h1: Plano empresarial de quatro pessoas deve seguir os reajustes da ANS
 title: Plano empresarial de 4 pessoas deve seguir índice da ANS
-menu: Plano empresarial de quatro pessoas deve seguir os índices da ANS
+menu: Plano empresarial de quatro pessoas deve seguir os reajustes da ANS
 status: revisao
 ---
 

@@ -6,8 +6,8 @@ orgao: 2ª Turma Recursal dos Juizados Especiais do DF (decisão unânime)
 processo: 0812381-50.2024.8.07.0016
 data: 02/09/2026
 data_iso: '2026-09-02'
-titulo: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade
-resumo: A 2ª Turma Recursal manteve a condenação da operadora que recusou o tratamento prescrito pelo médico e o pedido de reembolso.
+titulo: Plano é condenado a reembolsar tratamento negado para depressão e ansiedade
+resumo: O TJDFT entendeu que a ausência do procedimento no rol da ANS, por si só, não autoriza recusar o tratamento prescrito pelo médico.
 description: TJDFT mantém reembolso de estimulação magnética transcraniana negada por estar fora do rol da ANS. Entenda a decisão e a Lei 14.454/2022.
 img: noticia-reembolso
 area: negativa-de-cobertura-plano-de-saude
@@ -17,9 +17,9 @@ wa_tema: noticia-negativa-fora-do-rol
 cta_mid_title: O plano negou um tratamento dizendo que não está no rol da ANS?
 cta_mid_text: Envie pelo WhatsApp a negativa e a prescrição médica.
 entenda: Um paciente com depressão recorrente e ansiedade generalizada recebeu prescrição de estimulação magnética transcraniana (EMT). A operadora negou o custeio e o reembolso porque o procedimento não está no rol da ANS. **A Justiça manteve a condenação ao reembolso de R$ 9.670,00.**
-h1: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade
+h1: Plano é condenado a reembolsar tratamento negado para depressão e ansiedade
 title: 'Tratamento de depressão fora do rol: plano deve reembolsar'
-menu: Plano deve reembolsar paciente por negar tratamento para depressão e ansiedade
+menu: Plano é condenado a reembolsar tratamento negado para depressão e ansiedade
 status: revisao
 ---
 

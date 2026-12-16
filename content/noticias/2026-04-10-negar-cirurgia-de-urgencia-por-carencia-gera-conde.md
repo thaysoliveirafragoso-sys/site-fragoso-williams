@@ -6,10 +6,10 @@ orgao: 4ª Turma Cível (decisão unânime)
 processo: 0718389-86.2025.8.07.0020
 data: 10/04/2026
 data_iso: '2026-04-10'
-titulo: Negar cirurgia de urgência por causa da carência gera condenação
-resumo: A 4ª Turma Cível confirmou que a operadora deve custear a cirurgia vascular de urgência e pagar indenização por danos morais.
+titulo: Plano deve custear cirurgia de urgência mesmo durante a carência
+resumo: O TJDFT manteve a condenação da operadora que recusou uma cirurgia vascular urgente. Em planos com cobertura hospitalar, a carência para urgência é de no máximo 24 horas.
 description: TJDFT confirma que a operadora deve custear angioplastia de urgência negada por carência e pagar indenização. Entenda a regra das 24 horas.
-img: cirurgia
+img: noticia-cirurgia
 area: plano-de-saude-negou-cirurgia
 url_fonte: https://www.tjdft.jus.br/institucional/imprensa/noticias/2026/abril/tjdft-mantem-condenacao-de-plano-de-saude-por-negar-cirurgia-de-urgencia-durante-carencia
 wa_msg: Olá! Li no site a decisão do TJDFT sobre cirurgia de urgência negada por carência e gostaria de uma análise do meu caso.
@@ -17,9 +17,9 @@ wa_tema: noticia-cirurgia-urgencia
 cta_mid_title: O plano negou uma cirurgia de urgência?
 cta_mid_text: Envie pelo WhatsApp a negativa e o pedido médico com a indicação de urgência.
 entenda: Um paciente com obstrução de uma artéria da perna, com risco de perder o membro, teve a angioplastia de urgência negada pelo plano por causa da carência. **O TJDFT confirmou que a operadora deve custear a cirurgia e pagar R$ 5 mil de indenização.**
-h1: Negar cirurgia de urgência por causa da carência gera condenação
+h1: Plano deve custear cirurgia de urgência mesmo durante a carência
 title: 'Cirurgia de urgência negada por carência: TJDFT condena'
-menu: Negar cirurgia de urgência por causa da carência gera condenação
+menu: Plano deve custear cirurgia de urgência mesmo durante a carência
 status: revisao
 ---
 

@@ -6,10 +6,10 @@ orgao: 'Segunda Seção, recursos repetitivos – Tema 1.047 (relator: ministro 
 processo: REsp 1.841.692 e REsp 1.856.311
 data: 20/03/2026
 data_iso: '2026-03-20'
-titulo: Cancelar plano empresarial com menos de 30 vidas exige motivo idôneo
-resumo: Em recurso repetitivo (Tema 1.047), a Segunda Seção definiu que a operadora só pode rescindir esses contratos se apresentar uma justificativa válida.
+titulo: Plano empresarial com menos de 30 pessoas só pode ser cancelado com justificativa
+resumo: Em julgamento que orienta os tribunais de todo o país (Tema 1.047), o STJ decidiu que a operadora precisa apresentar um motivo idôneo para encerrar esses contratos.
 description: STJ fixa no Tema 1.047 que cancelar plano empresarial com menos de 30 beneficiários exige motivação idônea. Veja o que muda para as famílias.
-img: falso-coletivo
+img: noticia-tema-1047
 area: plano-de-saude-cancelado
 url_fonte: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/20032026-Rescisao-unilateral-de-plano-de-saude-empresarial-com-menos-de-30-pessoas-exige-motivacao-idonea.aspx
 wa_msg: Olá! Li no site a decisão do STJ sobre cancelamento de plano empresarial com menos de 30 vidas (Tema 1.047) e gostaria de uma análise do meu caso.
@@ -17,9 +17,9 @@ wa_tema: noticia-tema-1047
 cta_mid_title: O plano da sua empresa familiar foi cancelado sem explicação?
 cta_mid_text: Envie pelo WhatsApp o comunicado de cancelamento e o contrato do plano.
 entenda: Muitas famílias têm plano de saúde contratado pelo CNPJ de uma pequena empresa, com poucas vidas. **O STJ definiu, em julgamento repetitivo, que a operadora só pode encerrar por conta própria esses contratos com menos de 30 beneficiários se apresentar um motivo idôneo.** A tese deve ser seguida pelos tribunais de todo o país.
-h1: Cancelar plano empresarial com menos de 30 vidas exige motivo idôneo
+h1: Plano empresarial com menos de 30 pessoas só pode ser cancelado com justificativa
 title: 'Tema 1.047 do STJ: cancelar plano com menos de 30 vidas'
-menu: Cancelar plano empresarial com menos de 30 vidas exige motivo idôneo
+menu: Plano empresarial com menos de 30 pessoas só pode ser cancelado com justificativa
 status: revisao
 ---
 

@@ -17,6 +17,11 @@ tea: {alt: Criança em sessão de terapia com profissional, autor: Mikhail Nilov
 tratamento: {alt: Paciente internada recebe a visita de um familiar, autor: RDNE Stock project, fonte: Pexels, id: 6129491, url: 'https://www.pexels.com/photo/patient-sleeping-on-a-hospital-bed-6129491/'}
 urgencia: {alt: Socorristas levam paciente em maca para a ambulância, autor: Pavel Danilyuk, fonte: Pexels, id: 6754173, url: 'https://www.pexels.com/photo/patient-on-a-stretcher-6754173/'}
 guia-acao: {alt: Advogada analisa documentos em uma mesa com uma balança da justiça, fonte: Canva}
-noticia-internacao: {alt: Guia de internação com o carimbo de negada em frente a um corredor de hospital, fonte: Canva}
-noticia-tdah: {alt: Criança monta um quebra-cabeça com uma terapeuta durante uma sessão, fonte: Canva}
-noticia-reembolso: {alt: Pedido de reembolso e recibo de sessão de terapia sobre uma mesa, fonte: Canva}
+noticia-internacao: {alt: Equipe médica conduz paciente em maca pelo corredor do hospital, fonte: Canva}
+noticia-tdah: {alt: Criança internada segura a mão de um adulto, fonte: Canva}
+noticia-reembolso: {alt: Médico segura a mão de um paciente durante a consulta, fonte: Canva}
+noticia-cirurgia: {alt: Equipe médica realiza cirurgia em centro cirúrgico, fonte: Canva}
+noticia-tema-1047: {alt: Silhuetas de uma família sobre máscara, ao lado de estetoscópio e coração, fonte: Canva}
+noticia-tea-proposta: {alt: Criança brinca com quebra-cabeça em formato de coração e blocos de letras, fonte: Canva}
+noticia-cancelamento-email: {alt: Notebook com caixa de e-mail aberta e uma nova mensagem, fonte: Canva}
+noticia-59-anos: {alt: Bolo de aniversário com velas do número 59 acesas, fonte: Canva}

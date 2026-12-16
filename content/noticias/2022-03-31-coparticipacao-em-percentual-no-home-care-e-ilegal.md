@@ -6,8 +6,8 @@ orgao: 'Terceira Turma (relatora: ministra Nancy Andrighi)'
 processo: REsp 1.947.036
 data: 31/03/2022
 data_iso: '2022-03-31'
-titulo: Cobrar coparticipação em percentual no home care é ilegal
-resumo: A Terceira Turma afastou a cláusula que cobrava percentual da beneficiária na internação domiciliar que substitui a hospitalar.
+titulo: Plano não pode cobrar percentual do paciente no home care
+resumo: O STJ decidiu que a coparticipação em percentual é ilegal quando a internação domiciliar substitui a internação hospitalar.
 description: STJ decide que é ilegal cobrar coparticipação em percentual no home care que substitui a internação hospitalar. Entenda a decisão e as exceções.
 img: home-care
 area: home-care-plano-de-saude
@@ -17,9 +17,9 @@ wa_tema: noticia-home-care
 cta_mid_title: O plano negou o home care ou cobra percentual sobre ele?
 cta_mid_text: Envie pelo WhatsApp a prescrição médica e a resposta da operadora.
 entenda: Uma beneficiária teve negado o home care 24 horas prescrito pelo médico, e a operadora ainda pretendia cobrar coparticipação de até 50% sobre as despesas. **O STJ decidiu que é ilegal cobrar coparticipação em percentual na internação domiciliar que substitui a hospitalar**, fora dos casos de saúde mental.
-h1: Cobrar coparticipação em percentual no home care é ilegal
+h1: Plano não pode cobrar percentual do paciente no home care
 title: 'STJ: coparticipação em percentual no home care é ilegal'
-menu: Cobrar coparticipação em percentual no home care é ilegal
+menu: Plano não pode cobrar percentual do paciente no home care
 status: revisao
 ---
 

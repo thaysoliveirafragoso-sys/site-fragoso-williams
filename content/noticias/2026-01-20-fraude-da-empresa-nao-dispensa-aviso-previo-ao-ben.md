@@ -6,10 +6,10 @@ orgao: 'Terceira Turma (relatora: ministra Nancy Andrighi)'
 processo: REsp 2.164.372
 data: 20/01/2026
 data_iso: '2026-01-20'
-titulo: Nem fraude da empresa dispensa avisar o beneficiário antes do cancelamento
-resumo: A Terceira Turma mandou reativar o plano de um beneficiário em dia, cancelado por e-mail sem notificação prévia.
+titulo: Beneficiário deve ser avisado antes do cancelamento, mesmo em caso de fraude da empresa
+resumo: O STJ mandou manter o plano de um beneficiário que pagava em dia e foi excluído por e-mail, sem aviso prévio, após uma fraude cometida pela empresa contratante.
 description: STJ decide que a operadora deve avisar o beneficiário antes de cancelar plano coletivo, mesmo quando a empresa contratante cometeu fraude.
-img: notificacao
+img: noticia-cancelamento-email
 area: plano-de-saude-cancelado
 url_fonte: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/20012026-Rescisao-motivada-por-fraude-de-terceiro-nao-dispensa-plano-de-saude-da-notificacao-previa-ao-beneficiario.aspx
 wa_msg: Olá! Li no site a decisão do STJ sobre plano cancelado sem aviso prévio e gostaria de uma análise do meu caso.
@@ -17,9 +17,9 @@ wa_tema: noticia-cancelamento-sem-aviso
 cta_mid_title: Seu plano foi cancelado sem aviso?
 cta_mid_text: Envie pelo WhatsApp a mensagem de cancelamento e os comprovantes das últimas mensalidades.
 entenda: Um beneficiário que pagava o plano em dia havia cerca de dois anos recebeu um e-mail informando o cancelamento imediato. O motivo era uma fraude cometida pela empresa que contratou o plano. **O STJ decidiu que, mesmo nesse caso, a operadora deve avisar o beneficiário antes, e mandou reativar o plano até o cancelamento regular.**
-h1: Nem fraude da empresa dispensa avisar o beneficiário antes do cancelamento
+h1: Beneficiário deve ser avisado antes do cancelamento, mesmo em caso de fraude da empresa
 title: STJ exige aviso prévio mesmo em cancelamento por fraude
-menu: Nem fraude da empresa dispensa avisar o beneficiário antes do cancelamento
+menu: Beneficiário deve ser avisado antes do cancelamento, mesmo em caso de fraude da empresa
 status: revisao
 ---
 

@@ -6,8 +6,8 @@ orgao: 'Terceira Turma (relatora: ministra Nancy Andrighi)'
 processo: Número não divulgado (segredo de justiça)
 data: 10/09/2026
 data_iso: '2026-09-10'
-titulo: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança
-resumo: A Terceira Turma decidiu que, mesmo encerrando o contrato coletivo, a operadora deve manter o tratamento multidisciplinar de uma criança com TDAH até a alta, a estabilização do quadro ou a migração para outro plano.
+titulo: Cancelamento do plano coletivo não pode interromper o tratamento de uma criança
+resumo: O STJ decidiu que a operadora deve manter o tratamento de uma criança com TDAH até a alta médica, a estabilização do quadro ou a migração da família para outro plano.
 description: STJ decide que o fim do plano coletivo não pode interromper de forma abrupta o tratamento de uma criança com TDAH (Tema 1.082). Entenda.
 img: noticia-tdah
 area: plano-de-saude-cancelado
@@ -17,9 +17,9 @@ wa_tema: noticia-tratamento-plano-cancelado
 cta_mid_title: O plano foi cancelado no meio de um tratamento?
 cta_mid_text: Envie pelo WhatsApp o comunicado de cancelamento e o relatório médico do tratamento em curso.
 entenda: 'A operadora encerrou um plano de saúde coletivo enquanto uma criança fazia tratamento multidisciplinar para TDAH. O **STJ decidiu que o tratamento não podia ser interrompido de forma repentina**: a cobertura deve continuar até a alta, a estabilização do quadro ou a oferta de uma alternativa, como a migração para outro plano.'
-h1: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança
+h1: Cancelamento do plano coletivo não pode interromper o tratamento de uma criança
 title: 'Fim do plano coletivo e tratamento de criança com TDAH: STJ'
-menu: Fim do plano coletivo não pode cortar de repente o tratamento de uma criança
+menu: Cancelamento do plano coletivo não pode interromper o tratamento de uma criança
 status: revisao
 ---
 
