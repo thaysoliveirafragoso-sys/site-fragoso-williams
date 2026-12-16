@@ -9,7 +9,7 @@ data_iso: '2020-09-03'
 titulo: Plano empresarial de quatro pessoas deve seguir os reajustes da ANS
 resumo: A Justiça de São Paulo anulou a cláusula de reajuste de um plano empresarial com apenas quatro beneficiários e mandou devolver o que foi pago a mais nos últimos três anos.
 description: Justiça de SP anula reajuste de plano empresarial com quatro beneficiários, aplica índices da ANS e manda devolver o excesso. Entenda o falso coletivo.
-img: reajuste
+img: noticia-reajuste-ans
 area: plano-de-saude-falso-coletivo
 url_fonte: https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=62106
 wa_msg: Olá! Li no site a decisão do TJSP sobre plano empresarial de poucas pessoas (falso coletivo) e gostaria de uma análise do meu plano.

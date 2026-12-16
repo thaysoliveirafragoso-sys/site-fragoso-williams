@@ -9,7 +9,7 @@ data_iso: '2023-04-14'
 titulo: TJPE mantém a obrigação dos planos de cobrir o tratamento do autismo
 resumo: O Tribunal de Justiça de Pernambuco confirmou as teses que orientam, no estado, a cobertura das terapias multidisciplinares para pessoas com TEA.
 description: TJPE rejeita recursos das operadoras e mantém as teses do IAC sobre cobertura das terapias para autismo (TEA) em Pernambuco. Entenda.
-img: tea
+img: noticia-tea-tjpe
 area: tratamento-autismo-tea-plano-de-saude
 url_fonte: https://portal.tjpe.jus.br/comunicacao/-/asset_publisher/ubhL04hQXv5n/content/secao-civel-do-tjpe-rejeita-recurso-de-plano-de-saude-e-mantem-obrigatoriedade-de-cobertura-do-tratamento-do-transtorno-do-espectro-autista-tea-em-iac
 wa_msg: Olá! Li no site a decisão do TJPE sobre cobertura do tratamento do autismo e gostaria de uma análise do meu caso.

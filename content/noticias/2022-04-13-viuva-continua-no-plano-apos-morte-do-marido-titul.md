@@ -9,7 +9,7 @@ data_iso: '2022-04-13'
 titulo: Viúva tem direito de continuar no plano de saúde após a morte do titular
 resumo: O TJPE considerou abusiva a exclusão da dependente ao fim do período de remissão e garantiu a permanência nas mesmas condições, com o pagamento das mensalidades.
 description: TJPE considera abusivo excluir a viúva do plano ao fim da remissão e garante a permanência nas mesmas condições (Súmula Normativa 13 da ANS).
-img: familia
+img: noticia-viuva
 area: manutencao-de-dependente-plano-de-saude
 url_fonte: https://portal.tjpe.jus.br/comunicacao/-/asset_publisher/ubhL04hQXv5n/content/plano-de-saude-e-condenado-a-manter-dependente-como-segurada-da-apolice-apos-morte-do-titular
 wa_msg: Olá! Li no site a decisão do TJPE sobre a viúva mantida no plano e gostaria de uma análise do meu caso.
