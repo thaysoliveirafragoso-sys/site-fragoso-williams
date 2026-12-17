@@ -41,7 +41,9 @@ def read_md(path):
 
 
 def md(text):
-    return markdown.markdown(text, extensions=["tables", "attr_list", "sane_lists", "md_in_html"])
+    h = markdown.markdown(text, extensions=["tables", "attr_list", "sane_lists", "md_in_html"])
+    # Tabelas largas rolam dentro da própria caixa, sem alargar a página no celular
+    return h.replace("<table>", '<div class="table-scroll"><table>').replace("</table>", "</table></div>")
 
 
 def add_ids(h):

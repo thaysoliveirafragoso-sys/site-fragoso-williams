@@ -145,6 +145,8 @@ strong{color:var(--navy)}
 /* Table */
 .tbl-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--line);background:#fff}
 table{border-collapse:collapse;width:100%;min-width:640px;font-size:.96rem}
+.layout>*{min-width:0}
+.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2rem 0}.table-scroll table{margin:0}
 th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line)}
 thead th{background:var(--navy);color:#fff;font-weight:700}
 tbody tr:nth-child(even) td{background:#FCFAF5}

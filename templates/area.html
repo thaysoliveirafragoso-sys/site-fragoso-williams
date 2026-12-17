@@ -16,8 +16,8 @@
   <article class="prose">
     {% if page.status == "revisao" %}<p class="draft">Rascunho em revisão: esta página só será publicada após a aprovação da Dra. Thays.</p>{% endif %}
     {% if page.entenda %}<section class="entenda" aria-label="Entenda o caso"><p class="entenda-t">Entenda o caso</p>{{ page.entenda|safe }}</section>{% endif %}
-    {% if page.imagem and not page.youtube and page.kind != "artigo" %}<figure class="page-fig">{{ m.foto(fotos, page.imagem, page.imagem_alt or "", true) }}<figcaption>Imagem meramente ilustrativa.</figcaption></figure>{% endif %}
-    {% if page.kind == "artigo" and not page.youtube %}<div class="video-ph"><strong>Espaço do vídeo deste artigo</strong>O vídeo gravado sobre o tema entra aqui, logo no início da leitura.</div>{% endif %}
+    {% if page.imagem and not page.youtube %}<figure class="page-fig">{{ m.foto(fotos, page.imagem, page.imagem_alt or "", true) }}<figcaption>Imagem meramente ilustrativa.</figcaption></figure>{% endif %}
+    {% if page.kind == "artigo" and not page.youtube and not page.imagem and page.status == "revisao" %}<div class="video-ph"><strong>Espaço do vídeo deste artigo</strong>O vídeo gravado sobre o tema entra aqui, logo no início da leitura.</div>{% endif %}
     {% if page.youtube %}<div class="video" data-yt="{{ page.youtube }}" style="background-image:url(https://i.ytimg.com/vi/{{ page.youtube }}/hqdefault.jpg)" role="button" aria-label="Assistir ao vídeo"><button type="button" aria-hidden="true">▶</button></div>{% endif %}
     {% if page.toc|length > 2 %}
     <nav class="toc" aria-label="Nesta página"><strong>Nesta página</strong>
