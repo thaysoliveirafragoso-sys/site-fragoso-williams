@@ -31,7 +31,7 @@ faq:
   - q: "Não tenho mais o contrato. O que faço?"
     a: "Peça à operadora, por escrito e com número de protocolo, a cópia integral do contrato e de seus anexos. A resposta, ou a falta dela, também ajuda na análise do caso."
   - q: "Posso recuperar o que paguei a mais?"
-    a: "Se o reajuste por idade for afastado, é possível pedir a devolução das diferenças pagas, em regra nos três anos anteriores ao início da ação."
+    a: "Se o reajuste por idade for afastado, as diferenças cobradas podem ser restituídas, normalmente limitadas aos últimos três anos antes do ajuizamento."
 fontes:
   - t: "STJ – Reajuste por idade é válido desde que previsto em contrato e em percentual razoável (Tema 952)"
     u: "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-03-01_08-12_Reajuste-de-plano-de-saude-por-idade-e-valido-desde-que-previsto-em-contrato-e-em-percentual-razoavel.aspx"
@@ -44,11 +44,11 @@ fontes:
 ---
 Nos planos de saúde antigos, o aumento por idade costuma ser justificado com uma frase curta: "está no contrato". Mas estar no contrato não é o mesmo que estar **claramente previsto** no contrato. Quando a cláusula não diz quanto a mensalidade vai subir em cada faixa de idade, o reajuste perde a sua base.
 
-## O que é um plano de saúde antigo
+## Quando um plano é considerado antigo
 
-É o plano contratado **antes de 2 de janeiro de 1999**, quando a Lei dos Planos de Saúde passou a valer, e que nunca foi adaptado às regras novas. Esses contratos seguem, em grande parte, o que foi escrito neles na época. Justamente por isso, o conteúdo da cláusula de reajuste é decisivo.
+Quando foi contratado **antes de 2 de janeiro de 1999**, quando a Lei dos Planos de Saúde passou a valer, e que nunca foi adaptado às regras novas. Esses contratos seguem, em grande parte, o que foi escrito neles na época. Justamente por isso, o conteúdo da cláusula de reajuste é decisivo.
 
-Para saber se o seu plano é antigo, confira a data de contratação no contrato, na proposta ou na carteirinha, e verifique se você já assinou algum termo de adaptação ou de migração.
+A data de início aparece no contrato, na proposta ou na carteirinha. Se, depois disso, nenhum documento de adaptação ou de migração foi assinado, o contrato continua sendo antigo.
 
 ## O que o STJ exige para o aumento por idade
 
@@ -98,10 +98,10 @@ Quando o contrato não traz os percentuais de faixa etária, a ação pode pedir
 
 - o **afastamento dos reajustes por idade** aplicados sem previsão válida;
 - o **recálculo da mensalidade** atual, mantendo apenas os reajustes anuais;
-- a **devolução** do que foi pago a mais, em regra nos três anos anteriores ao início da ação;
-- quando a mensalidade compromete a permanência no plano, um **pedido de liminar** para que o valor recalculado passe a valer desde o início do processo.
+- a **restituição das diferenças** cobradas, normalmente limitada aos últimos três anos antes do ajuizamento;
+- se o valor atual torna difícil continuar no plano, uma **liminar** para aplicar a mensalidade revista já no começo do processo.
 
-Quem tem 60 anos ou mais tem **prioridade na tramitação** do processo, mediante prova da idade.
+Beneficiários a partir de 60 anos podem pedir que o processo tramite com **prioridade**.
 
 ## Cuidado com a adaptação ou a migração
 
@@ -116,4 +116,4 @@ Algumas operadoras propõem trocar o contrato antigo por um plano adaptado às r
 
 ## Quando procurar orientação especializada
 
-Se você não encontrou os percentuais de faixa etária no seu contrato, ou se o aumento cobrado é diferente do previsto, uma análise jurídica pode confirmar se o reajuste deve ser afastado e quanto pode ser recuperado. Explicamos o que pode ser pedido numa ação na página [Reajuste por idade em plano antigo](/reajuste-faixa-etaria-plano-antigo/).
+Se você não encontrou os percentuais de faixa etária no seu contrato, ou se o aumento cobrado é diferente do previsto, uma análise jurídica pode confirmar se o reajuste deve ser afastado e quanto pode ser recuperado. Mais detalhes sobre a ação estão na página [Reajuste por idade em plano antigo](/reajuste-faixa-etaria-plano-antigo/).
