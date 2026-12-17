@@ -20,7 +20,7 @@ entenda: Depois da morte do marido, que era o titular, a viúva passou pelo per�
 h1: Viúva tem direito de continuar no plano de saúde após a morte do titular
 title: TJPE mantém viúva no plano de saúde após morte do titular
 menu: Viúva tem direito de continuar no plano de saúde após a morte do titular
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

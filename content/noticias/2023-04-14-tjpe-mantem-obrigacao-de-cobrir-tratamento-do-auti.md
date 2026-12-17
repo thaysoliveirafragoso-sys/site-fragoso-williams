@@ -20,7 +20,7 @@ entenda: O Tribunal de Justiça de Pernambuco fixou, em um incidente de assunç�
 h1: TJPE mantém a obrigação dos planos de cobrir o tratamento do autismo
 title: TJPE mantém cobertura do tratamento do autismo (IAC)
 menu: TJPE mantém a obrigação dos planos de cobrir o tratamento do autismo
-status: revisao
+status: publicado
 ---
 
 ## O que estava em discussão

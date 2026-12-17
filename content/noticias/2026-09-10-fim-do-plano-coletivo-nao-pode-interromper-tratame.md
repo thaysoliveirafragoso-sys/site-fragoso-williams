@@ -20,7 +20,7 @@ entenda: 'A operadora encerrou um plano de saúde coletivo enquanto uma criança
 h1: Cancelamento do plano coletivo não pode interromper o tratamento de uma criança
 title: 'Fim do plano coletivo e tratamento de criança com TDAH: STJ'
 menu: Cancelamento do plano coletivo não pode interromper o tratamento de uma criança
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

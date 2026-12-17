@@ -20,7 +20,7 @@ entenda: Um beneficiário que pagava o plano em dia havia cerca de dois anos rec
 h1: Beneficiário deve ser avisado antes do cancelamento, mesmo em caso de fraude da empresa
 title: STJ exige aviso prévio mesmo em cancelamento por fraude
 menu: Beneficiário deve ser avisado antes do cancelamento, mesmo em caso de fraude da empresa
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

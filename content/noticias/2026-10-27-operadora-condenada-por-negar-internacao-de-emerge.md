@@ -20,7 +20,7 @@ entenda: 'Um paciente chegou ao hospital com uma arritmia grave e recebeu indica
 h1: Plano não pode negar internação de emergência alegando carência
 title: 'Internação de emergência negada por carência: TJDFT condena'
 menu: Plano não pode negar internação de emergência alegando carência
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

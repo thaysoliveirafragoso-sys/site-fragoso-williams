@@ -20,7 +20,7 @@ entenda: Uma beneficiária teve negado o home care 24 horas prescrito pelo médi
 h1: Plano não pode cobrar percentual do paciente no home care
 title: 'STJ: coparticipação em percentual no home care é ilegal'
 menu: Plano não pode cobrar percentual do paciente no home care
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

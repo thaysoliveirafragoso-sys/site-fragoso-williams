@@ -20,7 +20,7 @@ entenda: Uma família contratou um plano empresarial para o pai, a mãe e o filh
 h1: Operadora que recusou plano por causa do autismo de uma criança deve indenizar a família
 title: 'STJ: recusar plano por autismo de dependente gera dano moral'
 menu: Operadora que recusou plano por causa do autismo de uma criança deve indenizar a família
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

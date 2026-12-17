@@ -20,7 +20,7 @@ entenda: Um plano de saúde empresarial cobria apenas quatro pessoas e recebeu u
 h1: Plano empresarial de quatro pessoas deve seguir os reajustes da ANS
 title: Plano empresarial de 4 pessoas deve seguir índice da ANS
 menu: Plano empresarial de quatro pessoas deve seguir os reajustes da ANS
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

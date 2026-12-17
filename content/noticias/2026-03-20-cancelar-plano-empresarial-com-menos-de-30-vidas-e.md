@@ -20,7 +20,7 @@ entenda: Muitas famílias têm plano de saúde contratado pelo CNPJ de uma peque
 h1: Plano empresarial com menos de 30 pessoas só pode ser cancelado com justificativa
 title: 'Tema 1.047 do STJ: cancelar plano com menos de 30 vidas'
 menu: Plano empresarial com menos de 30 pessoas só pode ser cancelado com justificativa
-status: revisao
+status: publicado
 ---
 
 ## O que estava em discussão

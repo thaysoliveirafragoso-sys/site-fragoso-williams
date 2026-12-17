@@ -20,7 +20,7 @@ entenda: Um paciente com depressão recorrente e ansiedade generalizada recebeu 
 h1: Plano é condenado a reembolsar tratamento negado para depressão e ansiedade
 title: 'Tratamento de depressão fora do rol: plano deve reembolsar'
 menu: Plano é condenado a reembolsar tratamento negado para depressão e ansiedade
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

@@ -20,7 +20,7 @@ entenda: Um paciente com obstrução de uma artéria da perna, com risco de perd
 h1: Plano deve custear cirurgia de urgência mesmo durante a carência
 title: 'Cirurgia de urgência negada por carência: TJDFT condena'
 menu: Plano deve custear cirurgia de urgência mesmo durante a carência
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

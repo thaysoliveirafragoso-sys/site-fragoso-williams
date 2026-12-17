@@ -20,7 +20,7 @@ entenda: Uma idosa era dependente do marido em um plano coletivo por adesão, co
 h1: Dependente idoso pode assumir o plano coletivo após a morte do titular
 title: 'STJ: dependente idoso pode assumir plano após morte do titular'
 menu: Dependente idoso pode assumir o plano coletivo após a morte do titular
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

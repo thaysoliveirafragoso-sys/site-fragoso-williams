@@ -20,7 +20,7 @@ entenda: Um casal com plano coletivo recebeu, no mesmo ano, um reajuste anual de
 h1: Justiça anula reajuste de 131% aplicado aos 59 anos e manda devolver o excesso
 title: TJSP anula reajuste de 131% aos 59 anos em plano coletivo
 menu: Justiça anula reajuste de 131% aplicado aos 59 anos e manda devolver o excesso
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu
