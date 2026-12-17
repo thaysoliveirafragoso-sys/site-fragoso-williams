@@ -9,7 +9,7 @@
 
 :root{
   --navy:#03263B;--navy-2:#0E3D5E;--navy-3:#1B4E70;
-  --gold:#D8C87A;--gold-2:#D8C87A;--gold-ink:#D8C87A;
+  --gold:#D8C87A;--gold-2:#C9B66A;--gold-ink:#7A6830;
   --cream:#F5F1E6;--paper:#FBF9F4;--line:#E6DFCC;
   --ink:#17222C;--muted:#55616C;
   --wa:#29B63F;--wa-h:#23A137;--wa-ink:#FFFFFF;
@@ -591,3 +591,6 @@ body.leitura{background:#fff;--line:#E3E7EB}
 .area-grp.first{margin-top:1.6rem}
 .area-grp h3{color:var(--navy);font-size:1.45rem;margin:0 0 6px}
 .area-grp p{color:var(--muted);font-size:1rem}
+
+/* Home: rótulo da primeira seção menor */
+.hero .kicker{font-size:.68rem;letter-spacing:.14em}
