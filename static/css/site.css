@@ -9,7 +9,7 @@
 
 :root{
   --navy:#03263B;--navy-2:#0E3D5E;--navy-3:#1B4E70;
-  --gold:#D8C87A;--gold-2:#C9B66A;--gold-ink:#7A6830;
+  --gold:#D8C87A;--gold-2:#D8C87A;--gold-ink:#D8C87A;
   --cream:#F5F1E6;--paper:#FBF9F4;--line:#E6DFCC;
   --ink:#17222C;--muted:#55616C;
   --wa:#29B63F;--wa-h:#23A137;--wa-ink:#FFFFFF;
@@ -585,3 +585,9 @@ body.leitura{background:#fff;--line:#E3E7EB}
 .share .share-b:nth-of-type(4){background:#0A66C2}
 .share .share-b:nth-of-type(5){background:#6B7280}
 .share .share-b:hover,.page-hero .share-b:hover,.leitura .page-hero .share-b:hover,.share-fim .share-b:hover{filter:brightness(.9);color:#fff}
+
+/* Áreas na home: subtítulo de grupo sem tarja azul — linha dourada e título destacado */
+.area-grp{background:none;color:inherit;border:0;border-top:2px solid var(--gold);border-radius:0;padding:22px 0 0;margin:3.2rem 0 1.4rem}
+.area-grp.first{margin-top:1.6rem}
+.area-grp h3{color:var(--navy);font-size:1.45rem;margin:0 0 6px}
+.area-grp p{color:var(--muted);font-size:1rem}
