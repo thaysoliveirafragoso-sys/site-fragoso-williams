@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp a proposta ou o contrato do plano e conte que
 palavras_chave: ["plano de saude para mei", "plano de saude mei", "plano mei", "plano empresarial mei", "plano de saude cnpj mei", "plano de saude microempreendedor individual", "mei pode ter plano de saude", "plano mei familia", "reajuste plano mei", "cancelamento plano mei"]
 area: plano-de-saude-falso-coletivo
 relacionados: [plano-de-saude-falso-coletivo, plano-de-saude-cancelado, carencia-urgencia-emergencia-plano-de-saude]
-imagem: "falso-coletivo"
+imagem: "artigo-mei"
 publicado: 2026-12-17
 atualizado: 2026-12-17
 status: publicado

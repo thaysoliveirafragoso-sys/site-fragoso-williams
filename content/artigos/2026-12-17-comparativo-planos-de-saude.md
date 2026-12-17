@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp o contrato, a data de início e o que acontec
 palavras_chave: ["comparativo de planos de saude", "plano de saude bom e barato", "plano de saude barato", "melhor plano de saude", "tabela de precos plano de saude", "quanto custa um plano de saude", "como escolher plano de saude", "direitos de quem contratou plano de saude", "carencia plano de saude", "guia ans de planos"]
 area: acao-contra-plano-de-saude
 relacionados: [carencia-urgencia-emergencia-plano-de-saude, negativa-de-cobertura-plano-de-saude, reajuste-plano-coletivo-por-adesao]
-imagem: "reajuste"
+imagem: "artigo-comparativo"
 publicado: 2026-12-17
 atualizado: 2026-12-17
 status: publicado
