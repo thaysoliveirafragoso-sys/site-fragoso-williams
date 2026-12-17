@@ -1,6 +1,6 @@
 # Site Fragoso Williams Advocacia da Saúde
 
-Site estático gerado por `build.py` (Python + Jinja2 + Markdown) e publicado no GitHub Pages pelo workflow `.github/workflows/deploy.yml`. Domínio: fragosowilliamsadvocacia.com.br.
+Site estático gerado por `build.py` (Python + Jinja2 + Markdown) e publicado no GitHub Pages a partir do branch `gh-pages` (gerado por `tools/publicar.sh`, que só roda após aprovação da Dra. Thays). Domínio: fragosowilliamsadvocacia.com.br.
 
 ## Regras
 - Nada é publicado sem aprovação expressa da Dra. Thays. Artigos ficam em `content/artigos/` com `status: revisao` até ela aprovar; só `status: publicado` entra no site.
