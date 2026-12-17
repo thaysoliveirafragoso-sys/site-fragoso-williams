@@ -69,13 +69,13 @@ Nenhum sinal, sozinho, define a situação. Mas, quanto mais deles aparecem no s
 
 A diferença aparece no reajuste anual. Segundo dados da ANS divulgados em maio de 2026, os contratos coletivos com até 29 pessoas tiveram reajuste médio de **13,48%** nos dois primeiros meses do ano, enquanto o teto fixado pela ANS para os planos individuais, no ciclo de maio de 2026 a abril de 2027, é de **5,11%**.
 
-Para ter uma ideia do efeito, veja um **exemplo hipotético**, com uma mensalidade de R$ 1.000,00:
+Para ter uma ideia do efeito, veja um **exemplo hipotético**, com uma mensalidade familiar de R$ 4.500,00:
 
 | | Reajuste de 13,48% | Reajuste de 5,11% |
 |---|---|---|
-| **Nova mensalidade** | R$ 1.134,80 | R$ 1.051,10 |
-| **Diferença por mês** | R$ 83,70 | – |
-| **Diferença em 12 meses** | R$ 1.004,40 | – |
+| **Nova mensalidade** | R$ 5.106,60 | R$ 4.729,95 |
+| **Diferença por mês** | R$ 376,65 | – |
+| **Diferença em 12 meses** | R$ 4.519,80 | – |
 
 E isso considera um único ano. Como cada reajuste incide sobre o valor já reajustado, a distância cresce a cada aniversário do contrato.
 
