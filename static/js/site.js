@@ -3,13 +3,9 @@
   // Menu mobile
   var mb = document.querySelector('.menu-btn'), mn = document.getElementById('mnav');
   function setM(o){ if (!mn) return; mn.classList.toggle('open', o); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); }
-  var hover = window.matchMedia && matchMedia('(hover: hover)').matches;
   if (mb && mn) {
-    mb.addEventListener('click', function(){ setM(!mn.classList.contains('open')); });
-    if (hover) {
-      mb.addEventListener('mouseenter', function(){ setM(true); });
-      document.querySelector('.top').addEventListener('mouseleave', function(){ setM(false); });
-    }
+    mb.addEventListener('click', function(e){ e.stopPropagation(); setM(!mn.classList.contains('open')); });
+    document.addEventListener('click', function(e){ if (mn.classList.contains('open') && !mn.contains(e.target)) setM(false); });
   }
   // Menu "Áreas de atuação": abre ao passar o mouse (CSS) e também com clique
   var dd = document.querySelector('.nav .dd');

@@ -464,3 +464,32 @@ body.leitura{background:#fff;--line:#E3E7EB}
 .leitura .authorbox,.leitura .side-cta,.leitura .side-list{border-color:#E3E7EB}
 .leitura .page-hero .meta{font-size:.9rem}
 .leitura .side-cta{border-top-color:var(--wa)}
+
+/* Ajustes de 17/12: chamada do meio em azul, fonte oficial em cinza, texto justificado */
+.cta-mid{background:var(--navy);border:0;border-top:4px solid var(--wa);color:#DDE5EB}
+.cta-mid h3{color:#fff}
+.cta-mid p{color:#C9D3DB}
+.conferir,.leitura .conferir{background:#F3F5F7;border:1px solid #E1E6EB;border-left:4px solid var(--navy-3)}
+.prose{line-height:1.62}
+.prose p,.prose li{text-align:justify;-webkit-hyphens:auto;hyphens:auto;max-width:none}
+.prose p{margin-bottom:1rem}
+.prose .cta-mid p,.prose .cta-band p,.prose .note,.prose .conferir-n,.prose figcaption,.prose .authorbox p,.prose .draft,.prose .share-l{text-align:left;-webkit-hyphens:manual;hyphens:manual}
+@media(max-width:600px){.prose p,.prose li{text-align:left;-webkit-hyphens:manual;hyphens:manual}}
+/* Home */
+.hero .kicker{font-weight:400}
+.hero .sub{color:#fff;font-style:italic;font-weight:400}
+/* Menu do celular: botão único e lista vertical */
+.subnav{display:none!important}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.menu-btn svg{width:20px;height:20px}
+.mnav details{border-bottom:1px solid rgba(255,255,255,.08)}
+.mnav summary{list-style:none;cursor:pointer;color:#fff;padding:12px 0;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary:after{content:"+";color:var(--gold);font-size:1.3rem;line-height:1}
+.mnav details[open] summary:after{content:"–"}
+.mnav details a{padding-left:12px;font-size:.95rem}
+.mnav > a{font-weight:600;padding:12px 0}
+@media(min-width:900px){.menu-btn{display:none}}
+.prose p,.prose li{-webkit-hyphens:manual;hyphens:manual}
+.mnav summary,.mnav details[open] summary{background:none!important;color:#fff!important;border:0;border-radius:0;padding:12px 0;font-size:1rem;-webkit-tap-highlight-color:transparent}
+.layout .prose h2+p{font-size:inherit;color:inherit;font-weight:400}

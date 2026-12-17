@@ -48,18 +48,16 @@
       {% for item in nav_main %}<a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
     </nav>
     {{ m.wa(site, page.wa_msg or site.wa_default, "Falar com a advogada", page.wa_tema or "geral", "topo", "btn btn-wa btn-sm cta-top") }}
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav">Áreas ▾</button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Abrir o menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
   </div>
-  <nav class="subnav" aria-label="Seções do site">
-    <a href="/areas-de-atuacao/"{% if page.url == "/areas-de-atuacao/" %} aria-current="page"{% endif %}>Áreas de atuação</a>
-    {% for item in nav_main %}<a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
-  </nav>
   <div class="mnav" id="mnav">
-    <a href="/acao-contra-plano-de-saude/"><strong>Guia: ação contra plano de saúde</strong></a>
-    {% for g in nav_groups %}<div class="grp">{{ g.name }}</div>
-    {% for p in g.pages %}<a href="{{ p.url }}">{{ p.menu }}</a>{% endfor %}{% endfor %}
-    <div class="grp">O escritório</div>
-    {% for item in nav_main %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}
+    <details>
+      <summary>Áreas de atuação</summary>
+      {% for g in nav_groups if g.name != "Pilar" %}<div class="grp">{{ g.name }}</div>
+      {% for p in g.pages %}<a href="{{ p.url }}">{{ p.menu }}</a>{% endfor %}{% endfor %}
+      <a href="/areas-de-atuacao/"><strong>Ver todas as áreas de atuação</strong></a>
+    </details>
+    {% for item in nav_main %}<a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
   </div>
 </header>
 <main id="conteudo">
