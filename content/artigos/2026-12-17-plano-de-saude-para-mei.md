@@ -20,7 +20,7 @@ relacionados: [plano-de-saude-falso-coletivo, plano-de-saude-cancelado, carencia
 imagem: "falso-coletivo"
 publicado: 2026-12-17
 atualizado: 2026-12-17
-status: revisao
+status: publicado
 faq:
   - q: "MEI pode contratar plano de saúde só para a família, sem funcionários?"
     a: "Sim. As regras da ANS permitem que o empresário individual inclua no plano o seu grupo familiar: cônjuge ou companheiro, parentes até o terceiro grau (como filhos, netos, pais, avós, irmãos, tios e sobrinhos) e parentes por afinidade até o segundo grau (como sogros, enteados e cunhados). Não é preciso ter empregado."

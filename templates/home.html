@@ -6,7 +6,7 @@
     <span class="kicker">Fragoso Williams · Advocacia da Saúde</span>
     <h1>Advogada especialista em <em>ações contra plano de saúde</em></h1>
     <p class="sub">Atendimento on-line para beneficiários de qualquer estado.</p>
-    <p class="lead">Atuação especializada na defesa de beneficiários em conflitos com operadoras de planos de saúde, desde a revisão de mensalidades e restituição de valores pagos indevidamente até casos de negativa de cobertura, cancelamento indevido e restrições à inclusão ou permanência de dependentes.</p>
+    <p class="lead">Atuação especializada na <strong>defesa de beneficiários em conflito com operadoras de planos de saúde</strong>, desde a revisão de mensalidades e restituição de valores pagos indevidamente até casos de negativa de cobertura, cancelamento indevido e restrições à inclusão ou permanência de dependentes.</p>
     <div class="actions">
       {{ m.wa(site, site.wa_default, "Solicitar análise do caso", "geral", "hero") }}
       <a class="btn btn-ghost" href="#areas">Áreas de atuação</a>
@@ -49,10 +49,13 @@
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Áreas de atuação</span>
       <h2>Quando o plano falha, nós agimos.</h2>
-      <p>O escritório atua na defesa integral do beneficiário perante as operadoras, em demandas envolvendo revisão de mensalidades, negativas de cobertura, inclusão ou manutenção de dependentes, cancelamentos, entre outras situações. Cada caso é analisado de forma individualizada.</p>
+      <p>O escritório acompanha o beneficiário em todas as etapas do conflito com a operadora, da análise do contrato à ação judicial, quando ela for necessária. As áreas estão organizadas em três frentes. Escolha a situação mais próxima da sua para entender os direitos envolvidos e o que pode ser feito.</p>
     </div>
-    {% for g in nav_groups %}
-    <h3 style="margin-top:{{ '0' if loop.first else '2.4rem' }}">{{ g.name }}</h3>
+    {% for g in nav_groups if g.name != "Pilar" %}
+    <div class="area-grp{{ ' first' if loop.first else '' }}">
+      <h3>{{ g.name }}</h3>
+      <p>{{ {"Reajuste e mensalidade": "Revisão de aumentos anuais e por faixa etária e restituição do que foi pago a mais, em planos individuais, coletivos por adesão, empresariais e da CASSI.", "Negativas e coberturas": "Recusa de cirurgia, exame, medicamento, terapia, home care ou atendimento de urgência indicado pelo médico.", "Dependentes e cancelamento": "Inclusão e permanência de dependentes, inclusive após a morte do titular, e cancelamento ou suspensão indevidos do plano."}.get(g.name, "") }}</p>
+    </div>
     <div class="grid grid-3">
       {% for a in g.pages %}
       <article class="card">
@@ -78,9 +81,8 @@
     </div>
     <div class="why">
       <div><strong>Especialização exclusiva</strong><p>Atuação 100% voltada à defesa de beneficiários de planos de saúde. Não dividimos a atenção com outras áreas.</p></div>
-      <div><strong>Análise individual</strong><p>Cada contrato é estudado em detalhe. Nenhum caso é tratado como modelo pronto, porque nenhuma realidade é igual à outra.</p></div>
-      <div><strong>Acompanhamento próximo</strong><p>Comunicação direta com a advogada responsável durante todo o processo, com atualizações claras a cada etapa.</p></div>
-      <div><strong>Atendimento humano</strong><p>Quem chega ao escritório é tratado como uma pessoa que precisa de respeito e de clareza, não como um número de processo.</p></div>
+      <div><strong>Análise jurídica individualizada</strong><p>A estratégia jurídica é definida a partir do exame de cada contrato. Nenhum caso é tratado como modelo pronto, porque nenhuma realidade é igual à outra.</p></div>
+      <div><strong>Acompanhamento processual</strong><p>Comunicação direta e acessível, com fornecimento de informações sobre o andamento do processo do início ao fim.</p></div>
     </div>
   </div>
 </section>
@@ -147,37 +149,17 @@
 </section>
 {% endif %}
 
-<section class="sec sec-alt" id="sinais">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker" style="color:var(--gold-ink)">Situações frequentes</span>
-      <h2>O seu caso se parece com algum destes?</h2>
-      <p>Cada situação abaixo leva ao guia completo do tema. Se alguma descreve o que você está vivendo, vale olhar o contrato com atenção. A existência de irregularidade sempre depende dos documentos de cada caso.</p>
-    </div>
-    <div class="alerts">
-      {% for r in alert_rows %}
-      <a class="alert" href="{{ r.url }}">
-        <strong>{{ r.sit }}</strong>
-        <p>{{ r.sinal }}</p>
-        <span class="go">Ler o guia do tema →</span>
-      </a>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
 <section class="sec sec-navy" id="como-trabalhamos">
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker">Como trabalhamos</span>
-      <h2>Primeiro, entender o seu caso. Depois, você decide o caminho.</h2>
-      <p>Tudo começa por uma conversa pelo WhatsApp, sem formulário: você conta o que aconteceu, qual é a operadora, quando o plano foi contratado e quanto paga hoje. Em seguida, a advogada analisa o contrato, os boletos, as cartas de reajuste ou a recusa da operadora e, nos casos de reajuste, refaz a conta do que foi cobrado. Você recebe uma resposta clara sobre o fundamento, o caminho possível, os prazos e os riscos, inclusive quando a ação não se justifica. Se decidir seguir, as condições ficam por escrito e o acompanhamento é feito diretamente pela advogada até o fim do processo.</p>
+      <h2>Do primeiro contato ao fim do processo</h2>
     </div>
     <ol class="timeline">
-      <li><span class="n">1</span><strong>Conversa pelo WhatsApp</strong></li>
-      <li><span class="n">2</span><strong>Análise dos documentos</strong></li>
-      <li><span class="n">3</span><strong>Resposta sobre o caso</strong></li>
-      <li><span class="n">4</span><strong>Ação e acompanhamento</strong></li>
+      <li><span class="n">1</span><div><strong>Contato pelo WhatsApp</strong><p>Você conta o que aconteceu e envia os documentos que tiver.</p></div></li>
+      <li><span class="n">2</span><div><strong>Análise do caso</strong><p>Estudo dos documentos e da sua situação.</p></div></li>
+      <li><span class="n">3</span><div><strong>Retorno sobre a estratégia</strong><p>O caminho jurídico possível, os prazos e os riscos.</p></div></li>
+      <li><span class="n">4</span><div><strong>Ação e acompanhamento</strong><p>Condução do processo e informações até o fim.</p></div></li>
     </ol>
   </div>
 </section>

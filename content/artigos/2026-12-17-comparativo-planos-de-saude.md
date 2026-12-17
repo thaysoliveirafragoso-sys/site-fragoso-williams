@@ -20,7 +20,7 @@ relacionados: [carencia-urgencia-emergencia-plano-de-saude, negativa-de-cobertur
 imagem: "reajuste"
 publicado: 2026-12-17
 atualizado: 2026-12-17
-status: revisao
+status: publicado
 faq:
   - q: "Qual é o melhor plano de saúde?"
     a: "Não existe um plano melhor para todos. O mais adequado é o que tem rede na sua região, cobertura compatível com as necessidades da família, boa avaliação na ANS (IDSS e índice de reclamações) e um preço que caiba no orçamento ao longo dos anos, considerando os reajustes."
