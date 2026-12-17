@@ -122,7 +122,7 @@
       </a>
       {% endfor %}
       </div>
-      <div class="slider-nav"><button type="button" class="sl-prev" aria-label="Artigo anterior">‹</button><span class="sl-hint">Deslize para ver mais artigos</span><button type="button" class="sl-next" aria-label="Próximo artigo">›</button></div>
+      {% if artigos_home|length > 1 %}<p class="sl-hint">Deslize para o lado para ver mais artigos →</p>{% endif %}
     </div>
     <p style="margin-top:22px"><a class="btn btn-line" href="/artigos/">Ver todos os artigos</a></p>
     {% else %}

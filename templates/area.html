@@ -18,7 +18,6 @@
     {{ m.share(site, page) }}
     {% else %}
     {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
-    <p class="meta">Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · Atualizado em {{ page.date_human }}</p>
     {% endif %}
   </div>
 </section>
@@ -70,12 +69,14 @@
       {{ m.wa(site, page.wa_msg, "Falar no WhatsApp", page.wa_tema, "final") }}
     </div>
     <div class="authorbox">
-      <img src="/img/thays-avatar.webp" alt="" width="72" height="72" loading="lazy">
-      <p><strong>Escrito por {{ site.lawyer }}</strong>, advogada (OAB/PE {{ site.oab }}) com atuação exclusiva em Direito da Saúde. Pós-graduada em Direito Médico e da Saúde; Especialista em direitos das pessoas com TEA e PCD; Especialista em Reajuste de Plano de Saúde. <a href="/quem-somos/">Conheça a advogada</a>.</p>
+      <img src="/img/thays-retrato-480.jpg" alt="" width="84" height="104" loading="lazy">
+      <p><strong>Por {{ site.lawyer }}</strong>, advogada (OAB/PE {{ site.oab }}) com atuação exclusiva em Direito da Saúde. Pós-graduada em Direito Médico e da Saúde; Especialista em direitos das pessoas com TEA e PCD; Especialista em Reajuste de Plano de Saúde. <a href="/quem-somos/">Conheça a advogada</a>.</p>
     </div>
     {% if page.fontes %}
-    <h2 id="fontes">Onde conferir as informações desta página</h2>
-    <ul class="sources">{% for f in page.fontes %}<li><a href="{{ f.u }}" target="_blank" rel="noopener">{{ f.t }}</a></li>{% endfor %}</ul>
+    <section class="fontes-box" aria-labelledby="fontes">
+      <p class="fontes-t" id="fontes">Onde conferir as informações desta página</p>
+      <ul class="sources">{% for f in page.fontes %}<li><a href="{{ f.u }}" target="_blank" rel="noopener">{{ f.t }}</a></li>{% endfor %}</ul>
+    </section>
     {% endif %}
     <p class="note">Conteúdo informativo, elaborado nos termos do Provimento 205/2021 do Conselho Federal da OAB. Não constitui promessa de resultado nem substitui a análise individual do contrato e dos documentos de cada caso.</p>
   </article>

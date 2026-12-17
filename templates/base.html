@@ -14,10 +14,19 @@
 <meta property="og:title" content="{{ page.og_title or page.title }}">
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-<meta property="og:image" content="{{ site.url }}/img/og-fragoso-williams.jpg">
+{% set og_key = page.imagem or page.img %}{% if og_key and og_key in fotos %}<meta property="og:image" content="{{ site.url }}/img/fotos/{{ og_key }}-1200.jpg">
+<meta property="og:image:secure_url" content="{{ site.url }}/img/fotos/{{ og_key }}-1200.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:image" content="{{ site.url }}/img/fotos/{{ og_key }}-1200.jpg">{% else %}<meta property="og:image" content="{{ site.url }}/img/og-fragoso-williams.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">{% endif %}
+<meta property="og:image:alt" content="{{ page.h1 or page.title }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#03263B">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -89,6 +98,7 @@
         <div class="redes">
           <a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ m.ico("instagram") }}</a>
           <a href="{{ site.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{{ m.ico("facebook") }}</a>
+          <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">{{ m.ico("linkedin") }}</a>
           <a href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ m.ico("youtube") }}</a>
           <a href="https://wa.me/{{ site.phone }}?text={{ site.wa_default|urlencode }}" data-wa="geral" data-pos="rodape" target="_blank" rel="noopener" aria-label="WhatsApp">{{ m.ico("whatsapp") }}</a>
         </div>

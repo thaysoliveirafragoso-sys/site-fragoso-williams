@@ -51,15 +51,6 @@
   }
   });
 
-  // Carrossel de artigos na página inicial
-  document.querySelectorAll('[data-slider]').forEach(function(sl){
-    var tr = sl.querySelector('.slider-track');
-    function step(d){ var c = tr.querySelector('.media-card'); var w = c ? c.getBoundingClientRect().width + 18 : 300; tr.scrollBy({left: d * w, behavior: 'smooth'}); }
-    var p = sl.querySelector('.sl-prev'), n = sl.querySelector('.sl-next');
-    if (p) p.addEventListener('click', function(){ step(-1); });
-    if (n) n.addEventListener('click', function(){ step(1); });
-  });
-
   // Consentimento de cookies e medição (só carrega após aceite)
   var KEY = 'fw_consent', ck = document.getElementById('cookie');
   function get(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }

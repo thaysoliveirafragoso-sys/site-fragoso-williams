@@ -255,7 +255,7 @@ def main():
                         "url": site["url"] + "/", "inLanguage": "pt-BR"}, faq_schema(faq_home)]
             alert = [dict(r, url=by_slug[r["area"]]["url"]) for r in data["alertas"]]
             write("/", "home.html", page, schemas,
-                  extra=dict(faq_home=faq_home, alert_rows=alert, artigos_home=artigos[:9], bio_short=data["bio_curta"], bio_short_html=md(data["bio_curta"])),
+                  extra=dict(faq_home=faq_home, alert_rows=alert, artigos_home=artigos[:4], bio_short=data["bio_curta"], bio_short_html=md(data["bio_curta"])),
                   keywords="advogado plano de saude advogada")
             continue
         cr = crumbs((meta["menu"], url))
