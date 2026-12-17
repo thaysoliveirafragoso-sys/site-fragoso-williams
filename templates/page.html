@@ -31,7 +31,7 @@
       {% for d in noticias_lista %}
       <a class="media-card" href="{{ d.url }}">
         {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span><span class="cr">Imagem meramente ilustrativa.</span></div>
+        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span></div>
       </a>
       {% endfor %}
     </div>
@@ -42,7 +42,7 @@
       {% if pag.prox %}<a class="seta" href="{{ pag.prox }}" rel="next">Mais notícias →</a>{% endif %}
     </nav>
     {% endif %}
-    <p class="note">Cada notícia tem uma página com a explicação do caso e, ao final, o link para a publicação oficial do tribunal. As imagens são meramente ilustrativas. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
+    <p class="note">Cada notícia tem uma página com a explicação do caso e, ao final, o link para a publicação oficial do tribunal. Decisões citadas têm caráter informativo e não garantem o mesmo resultado em outros casos.</p>
   {% elif page.template_extra == "videos" %}
     {% if videos %}
     <div class="video-grid">
@@ -59,27 +59,35 @@
     <div class="em-construcao"><strong>Vídeos em breve</strong>Os vídeos do canal do escritório no YouTube serão reunidos aqui, organizados por tema. Enquanto isso, os guias completos de cada assunto estão em <a href="/areas-de-atuacao/">Áreas de atuação</a>.</div>
     {% endif %}
     <div class="yt-inscreva">
-      <div class="sino" aria-hidden="true">🔔</div>
-      <div>
-        <h2>Inscreva-se no canal e ative as notificações</h2>
-        <p>Toque em <strong>Inscrever-se</strong> e depois no <strong>sino 🔔</strong>, escolhendo <strong>“Todas”</strong>. Assim você recebe um aviso sempre que sair um vídeo novo sobre reajustes, negativas de cobertura, dependentes e outros direitos de quem tem plano de saúde.</p>
-      </div>
-      {% if site.youtube %}<a class="btn btn-yt" href="{{ site.youtube }}{{ '&' if '?' in site.youtube else '?' }}sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se no canal</a>{% endif %}
+      <div class="yt-ic" aria-hidden="true">🔔</div>
+      <div class="yt-tx"><strong>Inscreva-se no canal e ative as notificações</strong><span>Toque em Inscrever-se e no sino para receber cada vídeo novo.</span></div>
+      {% if site.youtube %}<a class="btn btn-yt btn-sm" href="{{ site.youtube }}{{ '&' if '?' in site.youtube else '?' }}sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se</a>{% endif %}
     </div>
   {% elif page.template_extra == "artigos" %}
-    {% if artigos_cats %}
-    <nav class="chips" aria-label="Temas">{% for c in artigos_cats %}<a href="#{{ c|lower|replace(' ','-') }}">{{ c }}</a>{% endfor %}</nav>
-    {% for c, itens in artigos_cats.items() %}
-    <h2 id="{{ c|lower|replace(' ','-') }}">{{ c }}</h2>
+    {% if artigos_lista %}
+    <div class="busca-art" role="search">
+      <label for="busca-art"><strong>O que você quer saber?</strong></label>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="busca-art" type="search" placeholder="Ex.: reajuste, carência, plano MEI, dependente…" autocomplete="off" data-only="Artigo">
+        <ul class="search-results" id="busca-art-res"></ul>
+      </div>
+    </div>
     <div class="grid grid-3">
-      {% for a in itens %}
+      {% for a in artigos_lista %}
       <a class="media-card" href="{{ a.url }}">
         {{ m.foto(fotos, a.imagem, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ a.date_human }}{% if a.status == "revisao" %} · <em>em revisão</em>{% endif %}</span><h3>{{ a.h1 }}</h3><p>{{ a.description }}</p><span class="go">Ler o artigo →</span></div>
+        <div class="bd"><span class="src">{{ a.categoria }} · {{ a.date_human }}{% if a.status == "revisao" %} · <em>em revisão</em>{% endif %}</span><h3>{{ a.h1 }}</h3><p>{{ a.description }}</p><span class="go">Ler o artigo →</span></div>
       </a>
       {% endfor %}
     </div>
-    {% endfor %}
+    {% if pag and pag.total > 1 %}
+    <nav class="paginacao" aria-label="Páginas de artigos">
+      {% if pag.ant %}<a class="seta" href="{{ pag.ant }}" rel="prev">← Anteriores</a>{% endif %}
+      {% for u in pag.urls %}{% if loop.index == pag.atual %}<span aria-current="page">{{ loop.index }}</span>{% else %}<a href="{{ u }}">{{ loop.index }}</a>{% endif %}{% endfor %}
+      {% if pag.prox %}<a class="seta" href="{{ pag.prox }}" rel="next">Mais artigos →</a>{% endif %}
+    </nav>
+    {% endif %}
     {% else %}
     <div class="em-construcao"><strong>Página em construção</strong>Os primeiros artigos do escritório estão sendo preparados e serão publicados em breve. Enquanto isso, os guias completos de cada tema estão em <a href="/areas-de-atuacao/">Áreas de atuação</a>.</div>
     {% endif %}

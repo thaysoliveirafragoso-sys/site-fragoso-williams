@@ -25,15 +25,18 @@
   });
 
   // Busca no site
-  var inp = document.getElementById('busca'), out = document.getElementById('busca-res'), idx = null;
+  var idx = null;
   function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
+  [['busca','busca-res'],['busca-art','busca-art-res']].forEach(function(pair){
+  var inp = document.getElementById(pair[0]), out = document.getElementById(pair[1]);
+  var only = inp && inp.getAttribute('data-only');
   if (inp && out) {
     inp.addEventListener('focus', function(){ if (!idx) fetch('/busca.json').then(function(r){return r.json()}).then(function(j){ idx = j; }); });
     inp.addEventListener('input', function(){
       var q = norm(inp.value).trim(); out.innerHTML = '';
       if (!idx || q.length < 3) return;
       var terms = q.split(/\s+/);
-      var res = idx.map(function(p){
+      var res = idx.filter(function(p){ return !only || p.c === only; }).map(function(p){
         var hay = norm(p.t + ' ' + p.d + ' ' + p.k), sc = 0;
         terms.forEach(function(t){ if (hay.indexOf(t) > -1) sc += (norm(p.t).indexOf(t) > -1 ? 3 : 1); });
         return {p:p, s:sc};
@@ -46,6 +49,16 @@
       });
     });
   }
+  });
+
+  // Carrossel de artigos na página inicial
+  document.querySelectorAll('[data-slider]').forEach(function(sl){
+    var tr = sl.querySelector('.slider-track');
+    function step(d){ var c = tr.querySelector('.media-card'); var w = c ? c.getBoundingClientRect().width + 18 : 300; tr.scrollBy({left: d * w, behavior: 'smooth'}); }
+    var p = sl.querySelector('.sl-prev'), n = sl.querySelector('.sl-next');
+    if (p) p.addEventListener('click', function(){ step(-1); });
+    if (n) n.addEventListener('click', function(){ step(1); });
+  });
 
   // Consentimento de cookies e medição (só carrega após aceite)
   var KEY = 'fw_consent', ck = document.getElementById('cookie');

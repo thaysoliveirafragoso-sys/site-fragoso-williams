@@ -4,7 +4,7 @@
 <section class="hero">
   <div class="hero-txt">
     <span class="kicker">Fragoso Williams · Advocacia da Saúde</span>
-    <h1>Advogada especialista em <em>ações contra plano de saúde</em></h1>
+    <h1>Advogada especialista em ações contra plano de saúde</h1>
     <p class="sub">Atendimento on-line para beneficiários de qualquer estado.</p>
     <p class="lead">Atuação especializada na <strong>defesa de beneficiários em conflito com operadoras de planos de saúde</strong>, desde a revisão de mensalidades e restituição de valores pagos indevidamente até casos de negativa de cobertura, cancelamento indevido e restrições à inclusão ou permanência de dependentes.</p>
     <div class="actions">
@@ -33,7 +33,7 @@
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Busca no site</span>
       <h2>O que está acontecendo com o seu plano?</h2>
-      <p>Digite com as suas palavras, por exemplo: “plano negou cirurgia”, “aumento aos 59 anos” ou “CASSI reajuste”.</p>
+      <p>Digite com as suas palavras, por exemplo: “plano só com a família”, “aumento aos 59 anos”, “negativa de cirurgia” ou “recusa de dependente”.</p>
     </div>
     <div class="search" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -49,12 +49,12 @@
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Áreas de atuação</span>
       <h2>Quando o plano falha, nós agimos.</h2>
-      <p>O escritório acompanha o beneficiário em todas as etapas do conflito com a operadora, da análise do contrato à ação judicial, quando ela for necessária. As áreas estão organizadas em três frentes. Escolha a situação mais próxima da sua para entender os direitos envolvidos e o que pode ser feito.</p>
+      <p>O escritório acompanha o beneficiário em todas as etapas do conflito com a operadora. Escolha a seguir a situação mais próxima da sua para entender os direitos envolvidos e o que pode ser feito.</p>
     </div>
     {% for g in nav_groups if g.name != "Pilar" %}
     <div class="area-grp{{ ' first' if loop.first else '' }}">
       <h3>{{ g.name }}</h3>
-      <p>{{ {"Reajuste e mensalidade": "Revisão de aumentos anuais e por faixa etária e restituição do que foi pago a mais, em planos individuais, coletivos por adesão, empresariais e da CASSI.", "Negativas e coberturas": "Recusa de cirurgia, exame, medicamento, terapia, home care ou atendimento de urgência indicado pelo médico.", "Dependentes e cancelamento": "Inclusão e permanência de dependentes, inclusive após a morte do titular, e cancelamento ou suspensão indevidos do plano."}.get(g.name, "") }}</p>
+      <p>{{ {"Reajuste e mensalidade": "Revisão de aumentos anuais e por faixa etária, com restituição do que foi pago a mais.", "Negativas e coberturas": "Recusa de cirurgia, exame, medicamento, terapia, home care ou atendimento de urgência indicado pelo médico.", "Dependentes e cancelamento": "Inclusão e permanência de dependentes, inclusive após a morte do titular, e cancelamento ou suspensão indevidos do plano."}.get(g.name, "") }}</p>
     </div>
     <div class="grid grid-3">
       {% for a in g.pages %}
@@ -63,8 +63,8 @@
         <h3><a href="{{ a.url }}">{{ a.card_title }}</a></h3>
         <p>{{ a.card_text }}</p>
         <div class="links">
-          {{ m.wa(site, a.wa_msg, "WhatsApp", a.wa_tema, "card-home", "btn btn-wa btn-sm") }}
-          <a class="more" href="{{ a.url }}">Entender o caso →</a>
+          {{ m.wa(site, a.wa_msg, "É o meu caso", a.wa_tema, "card-home", "btn btn-wa btn-sm") }}
+          <a class="more" href="{{ a.url }}">Entender melhor →</a>
         </div>
       </article>
       {% endfor %}
@@ -80,16 +80,16 @@
       <h2>Direito da Saúde não é uma especialização secundária. É todo o nosso trabalho.</h2>
     </div>
     <div class="why">
-      <div><strong>Especialização exclusiva</strong><p>Atuação 100% voltada à defesa de beneficiários de planos de saúde. Não dividimos a atenção com outras áreas.</p></div>
+      <div><strong>Atuação exclusiva</strong><p>Atuação 100% voltada à defesa de beneficiários de planos de saúde. Não dividimos a atenção com outras áreas.</p></div>
       <div><strong>Análise jurídica individualizada</strong><p>A estratégia jurídica é definida a partir do exame de cada contrato. Nenhum caso é tratado como modelo pronto, porque nenhuma realidade é igual à outra.</p></div>
-      <div><strong>Acompanhamento processual</strong><p>Comunicação direta e acessível, com fornecimento de informações sobre o andamento do processo do início ao fim.</p></div>
+      <div><strong>Acompanhamento processual</strong><p>Comunicação direta e acessível, com fornecimento de informações do início ao fim do processo.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap feature">
-    <figure class="feat-fig">{{ m.foto(fotos, "guia-acao", "", false, "(min-width:900px) 560px, 100vw") }}<figcaption>Imagem meramente ilustrativa.</figcaption></figure>
+    <figure class="feat-fig">{{ m.foto(fotos, "guia-acao", "", false, "(min-width:900px) 560px, 100vw") }}</figure>
     <div>
       <span class="kicker" style="color:var(--gold-ink)">Ação contra plano de saúde</span>
       <h2>Antes de acionar a operadora, conheça o caminho</h2>
@@ -110,16 +110,19 @@
     <div class="sec-head">
       <span class="kicker" style="color:var(--gold-ink)">Artigos e conteúdos</span>
       <h2>Artigos do escritório</h2>
-      <p>Textos escritos pela advogada a partir de decisões e normas recentes, com explicação do que muda na prática para quem tem plano de saúde.</p>
+      <p>Entenda os seus direitos como beneficiário de plano de saúde.</p>
     </div>
     {% if artigos_home %}
-    <div class="grid grid-3">
+    <div class="slider" data-slider>
+      <div class="slider-track">
       {% for a in artigos_home %}
       <a class="media-card" href="{{ a.url }}">
-        {{ m.foto(fotos, a.imagem, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ a.categoria }} · {{ a.date_human }}{% if a.status == "revisao" %} · <em>em revisão</em>{% endif %}</span><h3>{{ a.h1 }}</h3><p>{{ a.description }}</p><span class="go">Ler o artigo →</span></div>
+        {{ m.foto(fotos, a.imagem, "", false, "(min-width:900px) 360px, 85vw") }}
+        <div class="bd"><span class="src">{{ a.categoria }} · {{ a.date_human }}</span><h3>{{ a.h1 }}</h3><p>{{ a.description }}</p><span class="go">Ler o artigo →</span></div>
       </a>
       {% endfor %}
+      </div>
+      <div class="slider-nav"><button type="button" class="sl-prev" aria-label="Artigo anterior">‹</button><span class="sl-hint">Deslize para ver mais artigos</span><button type="button" class="sl-next" aria-label="Próximo artigo">›</button></div>
     </div>
     <p style="margin-top:22px"><a class="btn btn-line" href="/artigos/">Ver todos os artigos</a></p>
     {% else %}
@@ -140,7 +143,7 @@
       {% for d in decisions[:3] %}
       <a class="media-card" href="{{ d.url }}">
         {{ m.foto(fotos, d.img, "", false, "(min-width:900px) 360px, 100vw") }}
-        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span><span class="cr">Imagem meramente ilustrativa.</span></div>
+        <div class="bd"><span class="src">{{ d.fonte }} · {{ d.data }}</span><h3>{{ d.titulo }}</h3><p>{{ d.resumo }}</p><span class="go">Entender a decisão →</span></div>
       </a>
       {% endfor %}
     </div>
@@ -177,8 +180,8 @@
       <div class="badges">
         <span class="badge">OAB/PE {{ site.oab }}</span>
         <span class="badge">Pós-graduada em Direito Médico e da Saúde</span>
-        <span class="badge">Especialização em direitos das pessoas com TEA e PCD</span>
-        <span class="badge">Especialização em Reajuste de Plano de Saúde</span>
+        <span class="badge">Especialista em direitos das pessoas com TEA e PCD</span>
+        <span class="badge">Especialista em Reajuste de Plano de Saúde</span>
       </div>
       <a class="btn btn-line" href="/quem-somos/">Conhecer a advogada</a>
     </div>

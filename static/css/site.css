@@ -515,3 +515,39 @@ body.leitura{background:#fff;--line:#E3E7EB}
 @media(max-width:759px){.timeline p{margin:4px 0 0;max-width:none}}
 /* Rodapé: logo maior */
 .foot .marca img{height:104px}
+
+/* ===== Ajustes de 17/12 (tarde) ===== */
+/* Home: título branco, subtítulo dourado, negrito branco */
+.hero h1,.hero h1 em{color:#fff}
+.hero .sub{color:var(--gold)}
+.hero .lead strong{color:#fff;font-weight:700}
+/* Respiro lateral em todo o site */
+.wrap{padding-left:24px;padding-right:24px}
+.hero-txt{padding-left:24px;padding-right:24px}
+@media(min-width:900px){.hero-txt{padding-left:24px;padding-right:56px}}
+@media(max-width:600px){.wrap{padding-left:22px;padding-right:22px}.prose{overflow-wrap:break-word}}
+/* Tabela larga no celular */
+.table-hint{display:none;font-size:.8rem!important;color:var(--muted);text-align:center!important;margin:-1.2rem 0 1.6rem!important}
+@media(max-width:700px){.table-hint{display:block}}
+/* Carrossel de artigos */
+.slider-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,85%);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+@media(min-width:700px){.slider-track{grid-auto-columns:calc((100% - 36px)/2)}}
+@media(min-width:1000px){.slider-track{grid-auto-columns:calc((100% - 36px)/3)}}
+.slider-track .media-card{scroll-snap-align:start}
+.slider-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:6px}
+.slider-nav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:1.5rem;line-height:1;cursor:pointer}
+.slider-nav button:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sl-hint{font-size:.85rem;color:var(--muted)}
+/* YouTube: faixa compacta e destacada */
+.yt-inscreva{background:var(--navy);border:0;border-left:4px solid #FF0000;border-radius:14px;padding:16px 20px;gap:12px 18px;max-width:760px;margin:28px 0 8px;color:#DDE5EB}
+.yt-inscreva .yt-ic{font-size:1.5rem}
+.yt-inscreva .yt-tx{flex:1;min-width:220px;display:flex;flex-direction:column;gap:2px}
+.yt-inscreva .yt-tx strong{color:#fff;font-size:1.02rem}
+.yt-inscreva .yt-tx span{font-size:.9rem;color:#C5D0D8}
+/* Artigos: caixa de busca */
+.busca-art{max-width:640px;margin:0 0 28px}
+.busca-art label{display:block;margin-bottom:8px;color:var(--navy);font-size:1.05rem}
+/* Legenda da imagem: pequena, logo abaixo */
+.page-fig{margin-bottom:24px}
+.page-fig figcaption{font-size:.76rem;color:#7A8691;margin-top:6px;text-align:left}
+.search svg{top:28px!important;transform:translateY(-50%)!important}

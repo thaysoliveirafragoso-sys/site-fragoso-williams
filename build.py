@@ -52,7 +52,8 @@ def read_md(path):
 def md(text):
     h = markdown.markdown(text, extensions=["tables", "attr_list", "sane_lists", "md_in_html"])
     # Tabelas largas rolam dentro da própria caixa, sem alargar a página no celular
-    return h.replace("<table>", '<div class="table-scroll"><table>').replace("</table>", "</table></div>")
+    return h.replace("<table>", '<div class="table-scroll"><table>').replace(
+        "</table>", '</table></div><p class="table-hint">Arraste para o lado para ver a tabela completa →</p>')
 
 
 def add_ids(h):
@@ -254,7 +255,7 @@ def main():
                         "url": site["url"] + "/", "inLanguage": "pt-BR"}, faq_schema(faq_home)]
             alert = [dict(r, url=by_slug[r["area"]]["url"]) for r in data["alertas"]]
             write("/", "home.html", page, schemas,
-                  extra=dict(faq_home=faq_home, alert_rows=alert, artigos_home=artigos[:3], bio_short=data["bio_curta"], bio_short_html=md(data["bio_curta"])),
+                  extra=dict(faq_home=faq_home, alert_rows=alert, artigos_home=artigos[:9], bio_short=data["bio_curta"], bio_short_html=md(data["bio_curta"])),
                   keywords="advogado plano de saude advogada")
             continue
         cr = crumbs((meta["menu"], url))
@@ -293,17 +294,26 @@ def main():
             continue
         write(url, "page.html", page, schemas, extra=extra, keywords=" ".join(meta.get("palavras_chave", [])))
 
-    # Lista de artigos, agrupada por tema
-    cr = crumbs(("Artigos", "/artigos/"))
-    cats = {}
-    for x in artigos:
-        cats.setdefault(x.get("categoria", "Outros temas"), []).append(x)
-    page = {"title": "Artigos sobre planos de saúde | Fragoso Williams", "h1": "Artigos e conteúdos",
-            "lead": "Entenda os seus direitos como beneficiário de plano de saúde. Explicações claras sobre contratação, reajustes, coberturas, carências e cancelamento, com base nas normas da ANS e nas decisões dos tribunais.",
-            "description": "Artigos sobre reajustes, falso coletivo, CASSI, negativas de cobertura, dependentes e cancelamento de planos de saúde, com base em decisões e normas oficiais.",
-            "crumbs": cr, "url": "/artigos/", "kind": "pagina", "template_extra": "artigos", "menu": "Artigos"}
-    write("/artigos/", "page.html", page, [org, crumb_schema(cr)], extra={"artigos_cats": cats},
-          keywords="artigos plano de saude noticias reajuste")
+    # Lista de artigos: 6 por página, do mais recente para o mais antigo
+    url = "/artigos/"
+    base_page = {"title": "Artigos sobre planos de saúde | Fragoso Williams", "h1": "Artigos e conteúdos",
+            "lead": "Entenda os seus direitos como beneficiário de plano de saúde.",
+            "description": "Artigos sobre contratação, reajustes, falso coletivo, CASSI, negativas de cobertura, dependentes e cancelamento de planos de saúde, com base em normas e decisões oficiais.",
+            "url": url, "kind": "pagina", "template_extra": "artigos", "menu": "Artigos"}
+    por = 6
+    total = max(1, -(-len(artigos) // por))
+    def aurl(n):
+        return url if n == 1 else f"{url}pagina/{n}/"
+    for n in range(1, total + 1):
+        pg = dict(base_page, url=aurl(n))
+        pg["crumbs"] = crumbs(("Artigos", url)) if n == 1 else crumbs(("Artigos", url), (f"Página {n}", aurl(n)))
+        if n > 1:
+            pg["title"] = base_page["title"].replace(" |", f" – página {n} |", 1)
+        ex = {"artigos_lista": artigos[(n - 1) * por:n * por],
+              "pag": {"atual": n, "total": total, "urls": [aurl(i) for i in range(1, total + 1)],
+                      "ant": aurl(n - 1) if n > 1 else None, "prox": aurl(n + 1) if n < total else None}}
+        write(aurl(n), "page.html", pg, [org, crumb_schema(pg["crumbs"])], extra=ex,
+              keywords="artigos plano de saude direitos beneficiario" if n == 1 else "")
 
     # 404
     page = {"title": "Página não encontrada | Fragoso Williams", "h1": "Página não encontrada",

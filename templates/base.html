@@ -30,7 +30,7 @@
 {% endfor %}
 <script>window.FW_CONFIG={{ tracking|tojson }};</script>
 </head>
-<body{% if page is defined and page.kind in ("artigo", "noticia") %} class="leitura"{% endif %}>
+<body{% if page is defined and page.kind in ("artigo", "noticia", "area") %} class="leitura"{% endif %}>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <div class="wrap">

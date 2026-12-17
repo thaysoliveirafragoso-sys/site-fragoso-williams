@@ -20,8 +20,8 @@ A Fragoso Williams Advocacia da Saúde nasceu dessa escolha: um escritório volt
 Graduada em Direito pela Universidade Católica de Pernambuco.
 
 - Pós-graduada em Direito Médico e da Saúde;
-- Especialização em direitos das pessoas com TEA e PCD;
-- Especialização em Reajuste de Plano de Saúde.
+- Especialista em direitos das pessoas com TEA e PCD;
+- Especialista em Reajuste de Plano de Saúde.
 
 ## Áreas de atuação
 
