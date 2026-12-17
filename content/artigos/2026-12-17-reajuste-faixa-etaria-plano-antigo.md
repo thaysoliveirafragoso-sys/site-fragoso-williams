@@ -20,7 +20,7 @@ relacionados: [reajuste-faixa-etaria-plano-antigo, reajuste-plano-de-saude-59-an
 imagem: "artigo-faixa-etaria-antigo"
 publicado: 2026-12-17
 atualizado: 2026-12-17
-status: revisao
+status: publicado
 faq:
   - q: "O plano antigo pode reajustar a mensalidade por idade?"
     a: "Pode, mas só se o contrato trouxer, de forma expressa, as faixas etárias e o percentual de aumento de cada uma. Essa é a primeira condição fixada pelo STJ no Tema 952 para que o reajuste por idade seja válido."

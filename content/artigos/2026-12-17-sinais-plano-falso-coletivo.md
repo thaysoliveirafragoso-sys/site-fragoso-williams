@@ -20,7 +20,7 @@ relacionados: [plano-de-saude-falso-coletivo, reajuste-plano-coletivo-por-adesao
 imagem: "artigo-falso-coletivo"
 publicado: 2026-12-17
 atualizado: 2026-12-17
-status: revisao
+status: publicado
 faq:
   - q: "O que é plano de saúde falso coletivo?"
     a: "É o plano contratado como coletivo empresarial, pelo CNPJ de uma empresa ou de um MEI, mas que na realidade atende apenas uma família, sem um grupo verdadeiro de empregados. Por estar formalmente no regime coletivo, ele não segue o teto anual de reajuste definido pela ANS para os planos individuais."
