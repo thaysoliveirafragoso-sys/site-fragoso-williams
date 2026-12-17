@@ -7,9 +7,19 @@
       {% for c in page.crumbs %}<li>{% if not loop.last %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</li>{% endfor %}
     </ol>
     <h1>{{ page.h1 }}</h1>
+    {% if page.kind == "artigo" %}
+    <a class="autora" href="/quem-somos/">{{ site.lawyer }}</a>
+    {% if page.lead %}<p class="subtitulo">{{ page.lead }}</p>{% endif %}
+    <p class="datas">{{ page.date_long }}{% if page.upd_long and page.upd_long != page.date_long %}<br>Atualizado em {{ page.upd_long }}{% endif %}</p>
+    {{ m.share(site, page) }}
+    {% elif page.kind == "noticia" %}
     {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
-    {% if page.kind == "noticia" %}<p class="meta"><span class="cat">{{ page.fonte }}</span> · Notícia de {{ page.data }} · Explicação por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }}</p>{% else %}
-    <p class="meta">{% if page.kind == "artigo" %}<span class="cat">{{ page.categoria }}</span> · {% endif %}Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · {% if page.kind == "artigo" %}Publicado{% else %}Atualizado{% endif %} em {{ page.date_human }}</p>{% endif %}
+    <p class="meta"><span class="cat">{{ page.fonte }}</span> · {{ page.tribunal }} · Notícia de {{ page.data }}</p>
+    {{ m.share(site, page) }}
+    {% else %}
+    {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
+    <p class="meta">Por <a href="/quem-somos/" style="color:var(--gold)">{{ site.lawyer }}</a>, OAB/PE {{ site.oab }} · Atualizado em {{ page.date_human }}</p>
+    {% endif %}
   </div>
 </section>
 <div class="wrap layout">
@@ -51,6 +61,7 @@
       {% for f in page.faq %}<details><summary>{{ f.q }}</summary><div>{{ f.a_html|safe }}</div></details>{% endfor %}
     </div>
     {% endif %}
+    {% if page.kind in ("artigo", "noticia") %}{{ m.share(site, page, "fim") }}{% endif %}
     <div class="cta-band">
       <div>
         <h3>{{ page.cta_title or "Quer entender se o seu caso merece análise?" }}</h3>

@@ -30,7 +30,7 @@
 {% endfor %}
 <script>window.FW_CONFIG={{ tracking|tojson }};</script>
 </head>
-<body>
+<body{% if page is defined and page.kind in ("artigo", "noticia") %} class="leitura"{% endif %}>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <div class="wrap">
@@ -67,26 +67,39 @@
 </main>
 <footer class="foot">
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <img src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="122" height="84" loading="lazy">
-        <p>Advocacia dedicada ao Direito da Saúde, na defesa de beneficiários de planos de saúde.</p>
-        <p>{{ site.lawyer }} · OAB/PE {{ site.oab }}</p>
-      </div>
-      {% for g in nav_groups %}<div>
+    <div class="cols5">
+      {% for g in nav_groups if g.name != "Pilar" %}<div>
         <h4>{{ g.name }}</h4>
         <ul>{% for p in g.pages %}<li><a href="{{ p.url }}">{{ p.menu }}</a></li>{% endfor %}</ul>
       </div>
       {% endfor %}
       <div>
-        <h4>Contato</h4>
+        <h4>O escritório</h4>
         <ul>
-          <li><a href="https://wa.me/{{ site.phone }}?text={{ site.wa_default|urlencode }}" data-wa="geral" data-pos="rodape" target="_blank" rel="noopener">WhatsApp {{ site.phone_display }}</a></li>
-          <li>Atendimento on-line em todo o Brasil</li>
-          {% for item in nav_main %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endfor %}
+          <li><a href="/acao-contra-plano-de-saude/">Ação contra plano de saúde</a></li>
+          <li><a href="/quem-somos/">Quem somos</a></li>
+          <li><a href="/como-funciona-o-atendimento/">Como funciona o atendimento</a></li>
+          <li><a href="/artigos/">Artigos</a></li>
+          <li><a href="/noticias-do-judiciario/">Notícias do Judiciário</a></li>
+          <li><a href="/videos/">YouTube</a></li>
+          <li><a href="/perguntas-frequentes/">Perguntas frequentes</a></li>
           <li><a href="/politica-de-privacidade/">Política de privacidade</a></li>
         </ul>
       </div>
+      <div>
+        <h4>FW nas redes</h4>
+        <div class="redes">
+          <a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ m.ico("instagram") }}</a>
+          <a href="{{ site.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{{ m.ico("facebook") }}</a>
+          <a href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ m.ico("youtube") }}</a>
+          <a href="https://wa.me/{{ site.phone }}?text={{ site.wa_default|urlencode }}" data-wa="geral" data-pos="rodape" target="_blank" rel="noopener" aria-label="WhatsApp">{{ m.ico("whatsapp") }}</a>
+        </div>
+        <p class="contato">WhatsApp <span style="white-space:nowrap">{{ site.phone_display }}</span><br>Atendimento on-line em todo o Brasil</p>
+      </div>
+    </div>
+    <div class="marca">
+      <img src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="122" height="84" loading="lazy">
+      <p>{{ site.lawyer }} · OAB/PE {{ site.oab }}</p>
     </div>
     <div class="legal">
       <p>© {{ year }} {{ site.name }}. Conteúdo de caráter exclusivamente informativo, nos termos do Provimento 205/2021 do Conselho Federal da OAB. As informações deste site não substituem a análise individual de cada caso e não representam promessa de resultado.</p>

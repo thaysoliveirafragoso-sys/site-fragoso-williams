@@ -14,3 +14,27 @@
 {%- set f = fotos.get(key) -%}
 Imagem meramente ilustrativa.
 {%- endmacro -%}
+
+{%- macro ico(name) -%}
+{%- if name == "facebook" -%}<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21h2.9z"/></svg>
+{%- elif name == "x" -%}<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.2L5.6 21h-3l7.1-8.1L2.3 3h6.2l4.3 5.7L17.8 3zm-1 16.2h1.7L7.3 4.7H5.5l11.3 14.5z"/></svg>
+{%- elif name == "linkedin" -%}<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.9 8.8H3.6V20h3.3V8.8zM5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.4 13.6c0-3-1.6-5-4.4-5-1.6 0-2.6.9-3 1.6V8.8H9.8V20h3.3v-5.6c0-1.5.3-2.9 2.1-2.9s1.9 1.7 1.9 3V20h3.3v-6.4z"/></svg>
+{%- elif name == "email" -%}<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+{%- elif name == "instagram" -%}<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+{%- elif name == "youtube" -%}<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg>
+{%- elif name == "whatsapp" -%}{{ wa_icon() }}
+{%- endif -%}
+{%- endmacro -%}
+
+{%- macro share(site, page, pos="topo") -%}
+{%- set u = (site.url ~ page.url) -%}
+{%- set t = page.h1 -%}
+<div class="share share-{{ pos }}">
+  <span class="share-l">{% if pos == "fim" %}Compartilhe este conteúdo{% else %}Compartilhar{% endif %}</span>
+  <a class="share-b" href="https://wa.me/?text={{ (t ~ ' ' ~ u)|urlencode }}" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp">{{ ico("whatsapp") }}</a>
+  <a class="share-b" href="https://www.facebook.com/sharer/sharer.php?u={{ u|urlencode }}" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook">{{ ico("facebook") }}</a>
+  <a class="share-b" href="https://twitter.com/intent/tweet?url={{ u|urlencode }}&amp;text={{ t|urlencode }}" target="_blank" rel="noopener" aria-label="Compartilhar no X">{{ ico("x") }}</a>
+  <a class="share-b" href="https://www.linkedin.com/sharing/share-offsite/?url={{ u|urlencode }}" target="_blank" rel="noopener" aria-label="Compartilhar no LinkedIn">{{ ico("linkedin") }}</a>
+  <a class="share-b" href="mailto:?subject={{ t|urlencode }}&amp;body={{ (t ~ ' – ' ~ u)|urlencode }}" aria-label="Compartilhar por e-mail">{{ ico("email") }}</a>
+</div>
+{%- endmacro -%}

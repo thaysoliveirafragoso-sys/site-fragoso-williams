@@ -33,6 +33,15 @@ def data_br(d):
     return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
 
 
+DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
+
+
+def data_longa(d):
+    if isinstance(d, str):
+        d = dt.date.fromisoformat(d)
+    return f"{DIAS[d.weekday()]}, {data_br(d)}"
+
+
 def read_md(path):
     raw = path.read_text(encoding="utf-8")
     _, fm, body = raw.split("---", 2)
@@ -193,6 +202,8 @@ def main():
                 pub = dt.date.fromisoformat(pub)
             meta["date_human"] = data_br(pub)
             meta.setdefault("atualizado", pub)
+            meta["date_long"] = data_longa(pub)
+            meta["upd_long"] = data_longa(meta["atualizado"])
             meta["area_page"] = by_slug.get(meta.get("area"))
             artigos.append(meta)
     artigos.sort(key=lambda x: str(x.get("publicado")), reverse=True)
@@ -210,6 +221,7 @@ def main():
                 d = dt.date.fromisoformat(d)
             meta["data_iso"] = d
             meta.setdefault("atualizado", d)
+            meta["date_long"] = data_longa(d)
             meta.setdefault("publicado", d)
             meta.setdefault("imagem", meta.get("img"))
             meta["area_page"] = by_slug.get(meta.get("area"))
@@ -287,7 +299,7 @@ def main():
     for x in artigos:
         cats.setdefault(x.get("categoria", "Outros temas"), []).append(x)
     page = {"title": "Artigos sobre planos de saúde | Fragoso Williams", "h1": "Artigos e conteúdos",
-            "lead": "Textos escritos pela advogada Thays Fragoso Williams a partir de decisões dos tribunais e normas da ANS, explicando o que muda na prática para quem tem plano de saúde.",
+            "lead": "Entenda os seus direitos como beneficiário de plano de saúde. Explicações claras sobre contratação, reajustes, coberturas, carências e cancelamento, com base nas normas da ANS e nas decisões dos tribunais.",
             "description": "Artigos sobre reajustes, falso coletivo, CASSI, negativas de cobertura, dependentes e cancelamento de planos de saúde, com base em decisões e normas oficiais.",
             "crumbs": cr, "url": "/artigos/", "kind": "pagina", "template_extra": "artigos", "menu": "Artigos"}
     write("/artigos/", "page.html", page, [org, crumb_schema(cr)], extra={"artigos_cats": cats},
