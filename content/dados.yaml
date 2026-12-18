@@ -53,10 +53,14 @@ alertas:
     sinal: "Recusa de atendimento de urgência ou emergência depois de 24 horas da contratação."
     acao: "Procure atendimento e peça a recusa por escrito; o caso é urgente."
     area: carencia-urgencia-emergencia-plano-de-saude
-  - sit: "Morte do titular, demissão ou aposentadoria"
-    sinal: "Operadora anuncia o fim do plano dos dependentes ou do ex-empregado."
-    acao: "Guarde o comunicado e não deixe de pagar as mensalidades."
+  - sit: "Morte do titular ou dependente excluído"
+    sinal: "Operadora anuncia o fim do plano dos dependentes ou exige prova de idade ou de dependência econômica para mantê-los."
+    acao: "Guarde o comunicado, anote o prazo e não deixe de pagar as mensalidades."
     area: manutencao-de-dependente-plano-de-saude
+  - sit: "Demissão ou aposentadoria"
+    sinal: "A empresa corta o plano ou oferece um contrato separado, mais caro, ao ex-empregado."
+    acao: "Peça por escrito as condições de permanência no plano da empresa."
+    area: plano-de-saude-apos-demissao-ou-aposentadoria
   - sit: "Plano recusou incluir filho, recém-nascido ou cônjuge"
     sinal: "Recusa de inscrição ou exigência de carência em hipóteses em que a lei a dispensa."
     acao: "Registre o pedido de inclusão e a resposta da operadora."
