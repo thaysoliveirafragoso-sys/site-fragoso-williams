@@ -20,7 +20,7 @@ relacionados: [plano-de-saude-falso-coletivo, reajuste-plano-coletivo-por-adesao
 imagem: "artigo-falso-coletivo"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "O que caracteriza o falso coletivo?"
     a: "Um contrato formalmente empresarial, com poucas vidas, em que os beneficiários são uma família e não um grupo de empregados. Nesse cenário, o contrato funciona, na prática, como um plano familiar."

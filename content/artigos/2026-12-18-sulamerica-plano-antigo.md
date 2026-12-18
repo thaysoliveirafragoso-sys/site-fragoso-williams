@@ -20,7 +20,7 @@ relacionados: [reajuste-faixa-etaria-plano-antigo, reajuste-plano-de-saude-59-an
 imagem: "idoso"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "Meu plano SulAmérica é antigo. A Lei 9.656/1998 se aplica?"
     a: "Pelo Tema 123 do STF, a Lei 9.656/1998 não se aplica aos contratos anteriores a ela que não foram adaptados. Valem as cláusulas do contrato, interpretadas pelo Código de Defesa do Consumidor."

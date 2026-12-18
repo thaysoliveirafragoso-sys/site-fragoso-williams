@@ -20,7 +20,7 @@ relacionados: [cassi-familia-1-reajuste, cassi-familia-2-reajuste, reajuste-faix
 imagem: "artigo-faixa-etaria-antigo"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "O meu contrato do CASSI Família I traz os percentuais de reajuste por idade?"
     a: "É o primeiro ponto a conferir. Em muitos contratos do Família I, há a previsão de faixas etárias, mas não do percentual de aumento de cada uma. Sem o percentual, o aumento por idade não cumpre o primeiro requisito do Tema 952 do STJ."

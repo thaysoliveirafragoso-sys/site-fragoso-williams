@@ -20,7 +20,7 @@ relacionados: [cassi-familia-2-reajuste, cassi-familia-1-reajuste, reajuste-plan
 imagem: "reajuste"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "Qual índice deve reajustar a mensalidade do CASSI Família II?"
     a: "O contrato prevê o índice FIPE Saúde para o reajuste anual, admitindo outro índice apenas na falta dele. Como o FIPE Saúde é apurado e divulgado regularmente, ele é o parâmetro a ser usado em todos os anos."

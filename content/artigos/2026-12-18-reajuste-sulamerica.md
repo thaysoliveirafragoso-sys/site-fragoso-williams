@@ -20,7 +20,7 @@ relacionados: [reajuste-faixa-etaria-plano-antigo, plano-de-saude-falso-coletivo
 imagem: "artigo-comparativo"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "Qual reajuste a SulAmérica pode aplicar no meu plano?"
     a: "Depende do contrato. Nos individuais regulamentados, o limite é o teto anual da ANS. Nos coletivos, vale o percentual do agrupamento (menos de 30 vidas) ou o negociado com a contratante (30 vidas ou mais). Nos antigos não adaptados, vale o que o contrato previu."

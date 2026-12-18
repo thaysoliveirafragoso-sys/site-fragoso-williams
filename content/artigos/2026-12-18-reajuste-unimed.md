@@ -20,7 +20,7 @@ relacionados: [reajuste-plano-de-saude-59-anos, plano-de-saude-falso-coletivo, r
 imagem: "notificacao"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "Como sei qual Unimed administra o meu plano?"
     a: "O nome da cooperativa aparece no contrato, na carteirinha e no boleto, junto com o número de registro na ANS. É esse registro que identifica a operadora responsável pelo seu reajuste."

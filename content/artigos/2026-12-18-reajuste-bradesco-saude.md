@@ -20,7 +20,7 @@ relacionados: [plano-de-saude-falso-coletivo, reajuste-faixa-etaria-plano-antigo
 imagem: "noticia-reajuste-ans"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "O Bradesco Saúde pode aplicar reajuste por sinistralidade?"
     a: "Nos planos coletivos com 30 vidas ou mais, o reajuste pode considerar a utilização do grupo, desde que a operadora demonstre o cálculo. Nos contratos com menos de 30 vidas, deve ser aplicado o percentual único do agrupamento de contratos."

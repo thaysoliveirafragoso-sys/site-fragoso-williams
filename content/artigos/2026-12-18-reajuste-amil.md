@@ -20,7 +20,7 @@ relacionados: [plano-de-saude-falso-coletivo, reajuste-plano-coletivo-por-adesao
 imagem: "reajuste"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "A ANS limita o reajuste do plano Amil?"
     a: "Só nos planos individuais e familiares contratados a partir de 1999, para os quais a ANS fixou o teto de 5,11% no ciclo de maio de 2026 a abril de 2027. Nos planos coletivos, o percentual é definido entre a operadora e a pessoa jurídica contratante."

@@ -20,7 +20,7 @@ relacionados: [reajuste-faixa-etaria-plano-antigo, reajuste-plano-de-saude-59-an
 imagem: "faixa-etaria"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "Como sei se o meu Bradesco Saúde é um plano antigo não adaptado?"
     a: "Pela data de contratação, anterior a 1999, e pela ausência de um termo de adaptação ou migração. Na dúvida, peça à operadora, por escrito, a confirmação da situação do contrato."

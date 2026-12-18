@@ -20,7 +20,7 @@ relacionados: [manutencao-de-dependente-plano-de-saude, plano-de-saude-cancelado
 imagem: "familia"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "A SulAmérica pode excluir um dependente que passou da idade do contrato?"
     a: "Depende do contrato e do caso. Se a cláusula não existir, a exclusão não tem base. Se existir, mas a operadora manteve o dependente por muitos anos depois da idade-limite, recebendo as mensalidades, tribunais têm reconhecido que a exclusão tardia contraria a boa-fé."

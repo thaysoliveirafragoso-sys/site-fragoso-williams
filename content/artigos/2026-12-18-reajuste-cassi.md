@@ -20,7 +20,7 @@ relacionados: [cassi-familia-2-reajuste, cassi-familia-1-reajuste, reajuste-plan
 imagem: "cassi"
 publicado: 2026-12-18
 atualizado: 2026-12-18
-status: revisao
+status: publicado
 faq:
   - q: "O teto da ANS vale para a CASSI?"
     a: "O teto anual da ANS é voltado aos planos individuais e familiares regulamentados. Os planos da CASSI Família seguem os critérios do próprio regulamento, que precisam ser respeitados."
