@@ -8,7 +8,7 @@ tag: "Guia"
 card_title: "Ação contra plano de saúde"
 card_text: "Os conflitos que levam à Justiça, a liminar, os prazos, os custos e a lista de documentos, em um só lugar."
 title: "Ação contra plano de saúde: guia da advogada | Fragoso Williams"
-description: "Guia da advogada Thays Fragoso Williams para quem pensa em processar o plano de saúde: liminar, papel da ANS, etapas do processo, honorários, custas e documentos."
+description: "Guia para quem pensa em processar o plano de saúde: liminar, papel da ANS, etapas do processo, honorários, custas e documentos necessários."
 h1: "Ação contra plano de saúde: o que saber antes de acionar a operadora na Justiça"
 lead: "Um roteiro para o beneficiário que já tentou resolver com a operadora e agora avalia o caminho judicial: o que costuma ser discutido, como a liminar funciona e o que reunir antes da primeira conversa."
 entenda: |

@@ -12,6 +12,8 @@
 {%- elif name == "idade59" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg>
 {%- elif name == "exame" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 11h2l1.5-2.5 2 5 1.5-2.5h2"/></svg>
 {%- elif name == "manter" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M15.5 12.5l2 2 4-4"/></svg>
+{%- elif name == "reembolso" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.01M18 15v.01"/></svg>
+{%- elif name == "trabalho" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg>
 {%- elif name == "seta" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 {%- elif name == "artigo" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg>
 {%- elif name == "noticia" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg>
@@ -25,9 +27,11 @@
   ("cirurgia", "Cirurgia negada", "/plano-de-saude-negou-cirurgia/"),
   ("remedio", "Medicamento negado", "/plano-de-saude-negou-medicamento/"),
   ("exame", "Exame negado", "/plano-de-saude-negou-exame/"),
+  ("reembolso", "Reembolso negado ou abaixo do pago", "/reembolso-plano-de-saude/"),
   ("cancelado", "Plano de saúde cancelado ou suspenso", "/plano-de-saude-cancelado/"),
   ("dependente", "Negativa à inclusão de dependente", "/inclusao-de-dependente-plano-de-saude/"),
   ("manter", "Manutenção de dependente excluído", "/manutencao-de-dependente-plano-de-saude/"),
+  ("trabalho", "Plano após demissão ou aposentadoria", "/plano-de-saude-apos-demissao-ou-aposentadoria/"),
 ] -%}
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -48,8 +52,10 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="image" type="image/webp" imagesrcset="/img/thays-bio-300.webp 300w, /img/thays-bio-540.webp 540w" imagesizes="(max-width:430px) 47vw, 190px" fetchpriority="high">
 <link rel="preload" href="/fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Source Serif 4";src:url(/fonts/sourceserif4.woff2) format("woff2");font-weight:200 900;font-display:swap}
 @font-face{font-family:"Playfair Display";src:url(/fonts/playfair-italic.woff2) format("woff2");font-style:italic;font-weight:400 900;font-display:swap}
@@ -65,8 +71,8 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 
 /* Seção 1: texto à esquerda, foto à direita */
 .hero{position:relative;margin:14px 14px 0;min-height:300px;border-radius:20px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(135deg,#FBF8EF 0%,#F1E9D2 100%);border:1px solid #E6D9AF;box-shadow:0 10px 28px rgba(3,38,59,.10)}
-.hero .foto{position:absolute;top:0;right:0;bottom:0;width:47%}
-.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:52% 14%;display:block}
+.hero .foto{position:absolute;top:0;right:0;bottom:0;width:47%;background:#C9D3D8 url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoMABQAPu1iqU2ppaOiMAgBMB2JZQAAVOnV49yPuojSt9wAAP7TPlm2AaueRZ4hYmFpMmqfytxwP/qXUzyAICDT/BiGrmonmCYuT21QGQJ10JLvaPBgvo50o+X/NVaeoySER7r11fEpt9Yog1eIAA==) center/cover no-repeat}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#F5EEDA 0%,rgba(245,238,218,0) 38%)}
 .hero .tx{position:relative;z-index:2;width:62%;padding:32px 0 32px 20px}
 .hero h1{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(1.3rem,6.4vw,1.62rem);line-height:1.08;color:var(--navy);letter-spacing:-.015em}
@@ -128,8 +134,8 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
     </div>
     <div class="foto">
       <picture>
-        <source type="image/webp" srcset="/img/thays-retrato-480.webp 480w, /img/thays-retrato-900.webp 900w" sizes="200px">
-        <img src="/img/thays-retrato-480.jpg" alt="Advogada Thays Fragoso Williams" width="480" height="720">
+        <source type="image/webp" srcset="/img/thays-bio-300.webp 300w, /img/thays-bio-540.webp 540w" sizes="(max-width:430px) 47vw, 190px">
+        <img src="/img/thays-bio-540.jpg" srcset="/img/thays-bio-300.jpg 300w, /img/thays-bio-540.jpg 540w" sizes="(max-width:430px) 47vw, 190px" alt="Advogada Thays Fragoso Williams" width="540" height="900" fetchpriority="high" decoding="async">
       </picture>
     </div>
   </section>

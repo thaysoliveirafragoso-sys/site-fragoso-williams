@@ -123,11 +123,14 @@ videos:
     url: "https://www.youtube.com/shorts/l4X-1d2vFVc"
     vertical: true
     titulo: "O que os planos de saúde não querem que você saiba – Parte 1"
+    descricao: "Primeira parte da série sobre direitos do beneficiário de plano de saúde que costumam passar despercebidos no dia a dia."
   - id: "xWrgNydZp8I"
     url: "https://www.youtube.com/shorts/xWrgNydZp8I"
     vertical: true
     titulo: "O que os planos de saúde não querem que você saiba – Parte 2"
+    descricao: "Segunda parte da série, com mais pontos que o beneficiário deve conhecer na relação com a operadora."
   - id: "tZUPAeCF_nU"
     url: "https://www.youtube.com/shorts/tZUPAeCF_nU"
     vertical: true
     titulo: "O que os planos de saúde não querem que você saiba – Parte 3"
+    descricao: "Terceira parte da série, que fecha os pontos de atenção e indica quando vale buscar uma análise do caso."

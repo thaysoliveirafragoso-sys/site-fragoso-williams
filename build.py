@@ -110,6 +110,9 @@ def main():
     areas = []
     for p in sorted((ROOT / "content" / "areas").glob("*.md")):
         meta, body = read_md(p)
+        st = meta.get("status", "publicado")
+        if not (st == "publicado" or (PREVIEW and st == "revisao")):
+            continue
         meta["url"] = f"/{meta['slug']}/"
         meta["body"] = body
         areas.append(meta)
@@ -123,6 +126,7 @@ def main():
     for k, f in fotos.items():
         f["ok"] = (ROOT / "static" / "img" / "fotos" / f"{k}-1200.webp").exists()
     common = dict(site=site, tracking=tracking, nav_groups=nav_groups, nav_main=data["nav_main"],
+                  local_page=by_slug.get("advogada-plano-de-saude-recife-pernambuco"),
                   year=today.year, build_id=build_id, decisions=[], fotos=fotos)
 
     if DIST.exists():
@@ -284,7 +288,9 @@ def main():
             for n in range(1, total + 1):
                 pg = dict(page, url=purl(n))
                 if n > 1:
-                    pg["title"] = meta["title"].replace(" |", f" – página {n} |", 1)
+                    pg["title"] = (meta["title"].replace(" sobre planos de saúde |", f" – página {n} |", 1)
+                                   if " sobre planos de saúde |" in meta["title"] else meta["title"].replace(" |", f" – página {n} |", 1))
+                    pg["description"] = f"Página {n} das notícias do Judiciário sobre planos de saúde: decisões anteriores do STJ e dos Tribunais de Justiça, com link oficial de cada processo."
                     pg["crumbs"] = crumbs((meta["menu"], url), (f"Página {n}", purl(n)))
                 ex = dict(extra, noticias_lista=lista[(n - 1) * por:n * por],
                           pag={"atual": n, "total": total, "urls": [purl(i) for i in range(1, total + 1)],
@@ -298,7 +304,7 @@ def main():
     url = "/artigos/"
     base_page = {"title": "Artigos sobre planos de saúde | Fragoso Williams", "h1": "Artigos e conteúdos",
             "lead": "Entenda os seus direitos como beneficiário de plano de saúde.",
-            "description": "Artigos sobre contratação, reajustes, falso coletivo, CASSI, negativas de cobertura, dependentes e cancelamento de planos de saúde, com base em normas e decisões oficiais.",
+            "description": "Artigos sobre contratação, reajustes, falso coletivo, negativas de cobertura e dependentes no plano de saúde, com base em normas e decisões oficiais.",
             "url": url, "kind": "pagina", "template_extra": "artigos", "menu": "Artigos"}
     por = 6
     total = max(1, -(-len(artigos) // por))
@@ -308,7 +314,8 @@ def main():
         pg = dict(base_page, url=aurl(n))
         pg["crumbs"] = crumbs(("Artigos", url)) if n == 1 else crumbs(("Artigos", url), (f"Página {n}", aurl(n)))
         if n > 1:
-            pg["title"] = base_page["title"].replace(" |", f" – página {n} |", 1)
+            pg["title"] = base_page["title"].replace(" sobre planos de saúde |", f" – página {n} |", 1)
+            pg["description"] = f"Página {n} dos artigos sobre planos de saúde: reajustes, contratação, negativas de cobertura e direitos do beneficiário."
         ex = {"artigos_lista": artigos[(n - 1) * por:n * por],
               "pag": {"atual": n, "total": total, "urls": [aurl(i) for i in range(1, total + 1)],
                       "ant": aurl(n - 1) if n > 1 else None, "prox": aurl(n + 1) if n < total else None}}

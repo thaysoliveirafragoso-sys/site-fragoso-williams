@@ -30,7 +30,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css?v={{ build_id }}">
 {% if site.gsc_verification %}<meta name="google-site-verification" content="{{ site.gsc_verification }}">{% endif %}
@@ -86,6 +86,7 @@
           <li><a href="/acao-contra-plano-de-saude/">Ação contra plano de saúde</a></li>
           <li><a href="/quem-somos/">Quem somos</a></li>
           <li><a href="/como-funciona-o-atendimento/">Como funciona o atendimento</a></li>
+          {% if local_page %}<li><a href="{{ local_page.url }}">Atendimento em Pernambuco</a></li>{% endif %}
           <li><a href="/artigos/">Artigos</a></li>
           <li><a href="/noticias-do-judiciario/">Notícias do Judiciário</a></li>
           <li><a href="/videos/">YouTube</a></li>
