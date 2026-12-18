@@ -7,7 +7,7 @@ description: "Reajuste alto na CASSI? Entenda por que as regras de autogestão s
 h1: "Reajuste da CASSI: o índice que está no contrato pode não ser o que você está pagando"
 lead: "A CASSI é uma autogestão. O Código de Defesa do Consumidor não se aplica, mas o regulamento do plano obriga a CASSI a seguir os critérios de reajuste que ela mesma estabeleceu."
 entenda: |
-  O desconto da CASSI aumentou de novo, e o comunicado fala em equilíbrio do plano ou em decisão dos órgãos da entidade. Para quem está há anos na CASSI Família, a mensalidade foi crescendo sem que ficasse claro qual índice foi usado em cada ano.
+  O desconto da CASSI aumentou de novo, e o comunicado só informa o novo valor, sem comparar o percentual com o índice escrito no contrato. Para quem está há anos na CASSI Família, a mensalidade foi crescendo sem que ficasse claro qual índice foi usado em cada ano.
 
   Este artigo explica como funcionam os reajustes na CASSI, o que muda por ser uma autogestão e por onde começar a conferência.
 wa_msg: "Olá! Li o artigo sobre reajuste da CASSI no site. Sou beneficiário(a) e gostaria de uma análise dos reajustes do meu plano."
@@ -27,7 +27,7 @@ faq:
   - q: "Se o CDC não se aplica, ainda dá para questionar o reajuste?"
     a: "Sim. A discussão se apoia no regulamento do plano, na Lei dos Planos de Saúde e no Código Civil, que exige boa-fé e cumprimento do que foi pactuado."
   - q: "Qual é a diferença entre a CASSI Família I e a Família II?"
-    a: "São planos com contratos próprios. No Família I, discutem-se o reajuste anual e o reajuste por idade sem percentual definido. No Família II, a discussão é apenas o reajuste anual, que deve seguir o IPC-FIPE Saúde previsto no contrato."
+    a: "São planos com contratos próprios. No Família I, discutem-se o reajuste anual e o reajuste por idade sem percentual definido. No Família II, a discussão é o reajuste anual, que deve seguir o índice FIPE Saúde previsto no contrato."
 fontes:
   - t: "Lei 9.656/1998 – Lei dos Planos de Saúde (Planalto)"
     u: "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm"
@@ -53,11 +53,11 @@ Entidades de autogestão ficam fora do alcance do Código de Defesa do Consumido
 
 ## O que se discute em cada plano
 
-**CASSI Família II: só o reajuste anual.** O contrato divide o reajuste anual em duas parcelas: a **financeira**, pela variação do **IPC Saúde da FIPE**, e a **atuarial**, pela variação de custos do plano. O comunicado traz um único percentual, sem separar as duas. Diversas decisões têm limitado o reajuste ao índice quando a CASSI não demonstra, com dados, a variação de custos.
+**CASSI Família II: o reajuste anual.** O contrato determina que a mensalidade seja reajustada todo ano pelo **índice FIPE Saúde**. Quando os percentuais cobrados ficam acima dele, o Tribunal de Justiça de Pernambuco tem considerado o excesso abusivo e determinado o recálculo e a restituição.
 
-**CASSI Família I: reajuste anual e reajuste por idade.** Além do reajuste anual, que nas decisões tem sido conferido com base no índice FIPE Saúde, há contratos antigos que previam aumentos por faixa etária **sem informar o percentual**, o que não atende ao Tema 952 do STJ.
+**CASSI Família I: o reajuste anual e o reajuste por idade.** O contrato também prevê o **FIPE Saúde** para o reajuste anual. Além disso, muitos contratos antigos preveem faixas etárias **sem informar o percentual** de aumento de cada uma, o que não atende ao Tema 952 do STJ.
 
-Em ambos os casos, a régua é a mesma: um índice de preços de saúde medido pela FIPE e divulgado publicamente, o que torna possível conferir cada reajuste com números oficiais.
+Em ambos os casos, a régua é um índice público, calculado pela FIPE e divulgado todos os meses, o que torna possível conferir cada reajuste com números oficiais.
 
 ## Por que a diferença cresce com o tempo
 
@@ -69,7 +69,7 @@ Os percentuais se multiplicam, e não se somam: o aumento de cada ano recai sobr
 
 1. Identifique o seu plano: **CASSI Família I** ou **CASSI Família II**.
 2. Reúna o **regulamento** e os **extratos ou contracheques** com os descontos.
-3. Levante a **variação oficial do IPC-FIPE Saúde** em cada período, nas séries públicas.
+3. Levante a **variação oficial do índice FIPE Saúde** em cada período anual do contrato.
 4. Compare, ano a ano, o percentual cobrado com o percentual devido.
 
 ## O que pode ser pedido
