@@ -54,7 +54,7 @@
 @font-face{font-family:"Source Serif 4";src:url(/fonts/sourceserif4.woff2) format("woff2");font-weight:200 900;font-display:swap}
 @font-face{font-family:"Playfair Display";src:url(/fonts/playfair-italic.woff2) format("woff2");font-style:italic;font-weight:400 900;font-display:swap}
 @font-face{font-family:"DM Sans";src:url(/fonts/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
-:root{--navy:#03263B;--navy2:#0A3654;--gold:#D8C87A;--gold-ink:#7A6830;--wa:#22A447;--ink:#1B2731;--muted:#66727C;--line:#E6E2D6;--bg:#F7F4EC}
+:root{--navy:#03263B;--navy2:#0A3654;--gold:#D8C87A;--gold-ink:#7A6830;--wa:#22A447;--ink:#1B2731;--muted:#66727C;--line:#E6E2D6;--bg:#FFFFFF;--azul-claro:#EEF3F7}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased;font-size:15px}
@@ -68,18 +68,18 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .id .cargo{font-size:.74rem;color:var(--muted);margin-top:1px}
 
 /* Seção 1: texto à esquerda, foto à direita */
-.hero{position:relative;margin:16px 14px 0;min-height:236px;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#FBF8EF 0%,#F1E9D2 100%);border:1px solid #E6D9AF;box-shadow:0 10px 28px rgba(3,38,59,.10)}
+.hero{position:relative;margin:16px 14px 0;min-height:236px;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#F4F8FB 0%,#DCE7EF 100%);border:1px solid #CCDCE7;box-shadow:0 10px 28px rgba(3,38,59,.10)}
 .hero .foto{position:absolute;top:0;right:0;bottom:0;width:47%}
 .hero .foto img{width:100%;height:100%;object-fit:cover;object-position:52% 14%;display:block}
-.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#F5EEDA 0%,rgba(245,238,218,0) 38%)}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#E4EDF3 0%,rgba(228,237,243,0) 38%)}
 .hero .tx{position:relative;z-index:2;width:62%;padding:24px 0 22px 20px}
 .hero h1{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(1.3rem,6.4vw,1.62rem);line-height:1.08;color:var(--navy);letter-spacing:-.015em}
 .hero h1 em{display:block;font-family:"Playfair Display","Source Serif 4",Georgia,serif;font-style:italic;font-weight:600;color:var(--gold-ink);margin-top:2px}
 .hero p{font-size:.84rem;line-height:1.4;color:#3D4A54;margin-top:10px;text-wrap:pretty}
-.cta{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:var(--wa);color:#fff;border-radius:11px;padding:11px 15px;font-weight:700;font-size:.82rem;white-space:nowrap;animation:pulsa 2.6s ease-out infinite}
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:var(--wa);color:#fff;border-radius:11px;padding:11px 15px;font-weight:700;font-size:.82rem;white-space:nowrap;animation:halo 2s ease-out infinite}
 .cta svg{width:17px;height:17px}
-@keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(34,164,71,.45),0 6px 14px rgba(34,164,71,.25)}70%{box-shadow:0 0 0 9px rgba(34,164,71,0),0 6px 14px rgba(34,164,71,.25)}100%{box-shadow:0 0 0 0 rgba(34,164,71,0),0 6px 14px rgba(34,164,71,.25)}}
-@media (prefers-reduced-motion:reduce){.cta{animation:none;box-shadow:0 6px 14px rgba(34,164,71,.25)}}
+@keyframes halo{0%{box-shadow:0 0 0 0 rgba(34,164,71,.5)}70%{box-shadow:0 0 0 10px rgba(34,164,71,0)}100%{box-shadow:0 0 0 0 rgba(34,164,71,0)}}
+@media (prefers-reduced-motion:reduce){.cta,.wa{animation:none!important}}
 
 /* Seções */
 .secao{padding:24px 18px 0}
@@ -97,8 +97,17 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .todas{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:10px;font-size:.8rem;color:var(--navy);font-weight:600}
 .todas svg{width:14px;height:14px}
 
+.problemas{background:var(--navy);margin-top:22px;padding:24px 16px 20px;border-radius:24px}
+.problemas h2{color:#fff}
+.problemas .intro{color:#B9C7D2}
+.problemas .lista{border:0;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.problemas .todas{color:var(--gold)}
+.linha .ico{background:var(--azul-claro)!important}
+.direitos{background:var(--azul-claro);border-left:4px solid var(--navy);border-radius:16px;margin:22px 14px 0;padding:18px 14px 14px}
+.direitos .lista{border-color:#DCE6EE}
+
 /* WhatsApp */
-.wa{display:flex;align-items:center;gap:12px;margin:20px 18px 0;background:var(--wa);color:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 6px 16px rgba(34,164,71,.22)}
+.wa{display:flex;align-items:center;gap:12px;margin:20px 18px 0;background:var(--wa);color:#fff;border-radius:14px;padding:12px 14px;animation:halo 2s ease-out infinite;animation-delay:1s}
 .wa .ico{flex:0 0 34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center}
 .wa .ico svg{width:19px;height:19px}
 .wa .tx{flex:1}
@@ -108,7 +117,9 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 
 /* Redes e rodapé */
 .redes{display:flex;justify-content:center;gap:10px;padding:24px 0 8px}
-.redes a{width:36px;height:36px;border-radius:50%;border:1px solid #CFD6DC;color:var(--navy);display:flex;align-items:center;justify-content:center;background:#fff}
+.redes a{width:38px;height:38px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center}
+.redes .ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.redes .yt{background:#FF0000}.redes .in{background:#0A66C2}.redes .fb{background:#1877F2}
 .redes a svg{width:16px;height:16px}
 .rodape{text-align:center;padding:6px 20px 28px;color:var(--muted);font-size:.72rem;line-height:1.6}
 .rodape a{text-decoration:underline}
@@ -130,7 +141,7 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
     </div>
   </section>
 
-  <section class="secao" aria-labelledby="problemas">
+  <section class="secao problemas" aria-labelledby="problemas">
     <h2 id="problemas" class="serif">Problemas com o plano de saúde</h2>
     <p class="intro">Escolha a situação mais próxima da sua e entenda os seus direitos.</p>
     <div class="lista">
@@ -146,7 +157,7 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
     <span class="go">{{ ic("seta") }}</span>
   </a>
 
-  <section class="secao" aria-labelledby="conteudos">
+  <section class="direitos" aria-labelledby="conteudos">
     <h2 id="conteudos" class="serif">Entenda os seus direitos</h2>
     <div class="lista">
       <a class="linha" href="/artigos/{{ utm }}"><span class="ico">{{ ic("artigo") }}</span><span class="tx">Artigos<small>Contratação, reajustes, carências e coberturas</small></span><span class="go">{{ ic("seta") }}</span></a>
@@ -156,10 +167,10 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
   </section>
 
   <nav class="redes" aria-label="Redes sociais">
-    <a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ m.ico("instagram") }}</a>
-    <a href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ m.ico("youtube") }}</a>
-    <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">{{ m.ico("linkedin") }}</a>
-    <a href="{{ site.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{{ m.ico("facebook") }}</a>
+    <a href="{{ site.instagram }}" target="_blank" rel="noopener" class="ig" aria-label="Instagram">{{ m.ico("instagram") }}</a>
+    <a href="{{ site.youtube }}" target="_blank" rel="noopener" class="yt" aria-label="YouTube">{{ m.ico("youtube") }}</a>
+    <a href="{{ site.linkedin }}" target="_blank" rel="noopener" class="in" aria-label="LinkedIn">{{ m.ico("linkedin") }}</a>
+    <a href="{{ site.facebook }}" target="_blank" rel="noopener" class="fb" aria-label="Facebook">{{ m.ico("facebook") }}</a>
   </nav>
   <footer class="rodape">
     Fragoso Williams · Advocacia da Saúde<br>
