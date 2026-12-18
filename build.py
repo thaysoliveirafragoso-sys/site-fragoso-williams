@@ -315,6 +315,9 @@ def main():
         write(aurl(n), "page.html", pg, [org, crumb_schema(pg["crumbs"])], extra=ex,
               keywords="artigos plano de saude direitos beneficiario" if n == 1 else "")
 
+    # Página de links da bio do Instagram (só celular, fora do Google e do mapa do site)
+    write("/bio/", "bio.html", {"title": "Bio", "description": "", "url": "/bio/", "noindex": True}, [], index=False)
+
     # 404
     page = {"title": "Página não encontrada | Fragoso Williams", "h1": "Página não encontrada",
             "description": "A página procurada não existe.", "url": "/404.html", "noindex": True,

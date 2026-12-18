@@ -1,0 +1,175 @@
+{% import "macros.html" as m %}
+{%- set utm = "?utm_source=instagram&utm_medium=social&utm_content=link_na_bio" -%}
+{%- macro ic(name) -%}
+{%- if name == "reajuste" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+{%- elif name == "idade" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>
+{%- elif name == "cirurgia" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/><path d="M12 10v5M9.5 12.5h5"/></svg>
+{%- elif name == "remedio" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)"/><path d="M9 9l6 6"/></svg>
+{%- elif name == "tea" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h4v4a2 2 0 1 0 4 0V3h4v6h-4a2 2 0 1 0 0 4h4v8h-6v-4a2 2 0 1 0-4 0v4H3v-6h4a2 2 0 1 0 0-4H3V3h6z"/></svg>
+{%- elif name == "homecare" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M12 11v6M9 14h6"/></svg>
+{%- elif name == "cancelado" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M9.5 13.5l5 3M14.5 13.5l-5 3"/></svg>
+{%- elif name == "dependente" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M18 8v6M15 11h6"/></svg>
+{%- elif name == "seta" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+{%- elif name == "artigo" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg>
+{%- elif name == "noticia" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg>
+{%- elif name == "site" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+{%- else -%}{{ m.ico(name) }}
+{%- endif -%}
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thays Fragoso Williams | Advogada especialista em plano de saúde</title>
+<meta name="description" content="Links da advogada Thays Fragoso Williams: análise de reajuste, negativas de cobertura, dependentes e cancelamento de plano de saúde. Atendimento on-line pelo WhatsApp.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="{{ site.url }}/bio/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Thays Fragoso Williams | Advocacia da Saúde">
+<meta property="og:description" content="Advogada especialista em ações contra planos de saúde. Atendimento on-line para beneficiários de qualquer estado.">
+<meta property="og:url" content="{{ site.url }}/bio/">
+<meta property="og:image" content="{{ site.url }}/img/og-fragoso-williams.jpg">
+<meta name="theme-color" content="#03263B">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Source Serif 4";src:url(/fonts/sourceserif4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/fonts/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--navy:#03263B;--navy2:#0B3550;--gold:#D8C87A;--gold-ink:#7A6830;--wa:#25B04B;--ink:#17222C;--muted:#5B6873;--line:#E3E7EB;--bg:#F5F1E6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--navy);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.page{max-width:480px;margin:0 auto;min-height:100vh;background:var(--bg)}
+/* Topo */
+.topo{background:var(--navy);color:#fff;text-align:center;padding:26px 22px 30px;border-radius:0 0 28px 28px;position:relative}
+.topo .logo{height:46px;width:auto;margin:0 auto 18px;display:block}
+.topo .foto{width:118px;height:118px;border-radius:50%;object-fit:cover;object-position:50% 16%;border:3px solid var(--gold);display:block;margin:0 auto 14px;background:#0B3550}
+.topo h1{font-family:"Source Serif 4",Georgia,serif;font-weight:650;font-size:1.5rem;line-height:1.2;letter-spacing:-.005em}
+.topo .cargo{color:var(--gold);font-size:.95rem;margin-top:6px;font-weight:500}
+.topo .sub{color:#C9D3DB;font-size:.86rem;font-style:italic;margin-top:4px}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px}
+.selos span{font-size:.72rem;color:#E6EBEF;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:4px 10px}
+/* Corpo */
+.corpo{padding:22px 18px 8px;display:flex;flex-direction:column;gap:14px}
+.btn{display:flex;align-items:center;gap:14px;border-radius:16px;padding:16px 16px;min-height:72px;box-shadow:0 6px 18px rgba(3,38,59,.08);transition:transform .12s}
+.btn:active{transform:scale(.98)}
+.btn .ico{flex:0 0 44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.btn .ico svg{width:24px;height:24px}
+.btn .tx{flex:1;min-width:0}
+.btn .tx strong{display:block;font-size:1.02rem;line-height:1.25}
+.btn .tx span{display:block;font-size:.84rem;margin-top:2px;opacity:.85}
+.btn .go{flex:0 0 20px;opacity:.7}.btn .go svg{width:20px;height:20px}
+.btn-destaque{background:var(--navy);color:#fff;border:2px solid var(--gold)}
+.btn-destaque .ico{background:var(--gold);color:var(--navy)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa .ico{background:rgba(255,255,255,.18);color:#fff}
+/* Problemas com o plano */
+.bloco{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 16px 18px;margin-top:6px}
+.bloco .rot{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);font-weight:700;margin-bottom:6px;text-align:center}
+.bloco h2{font-family:"Source Serif 4",Georgia,serif;font-weight:650;color:var(--navy);font-size:1.28rem;line-height:1.25;text-align:center}
+.bloco .intro{color:var(--muted);font-size:.9rem;text-align:center;margin:6px 4px 16px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.item{display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#F7F9FA;border:1px solid var(--line);border-radius:14px;padding:12px 12px 13px;min-height:96px}
+.item .ico{width:36px;height:36px;border-radius:10px;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center}
+.item .ico svg{width:20px;height:20px}
+.item strong{font-size:.88rem;line-height:1.25;color:var(--navy)}
+.btn-linha{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;border:2px solid var(--navy);color:var(--navy);border-radius:12px;padding:13px 14px;font-weight:700;font-size:.9rem;letter-spacing:.02em}
+.btn-linha svg{width:18px;height:18px}
+/* Conteúdos */
+.lista{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.link{display:flex;align-items:center;gap:12px;background:#F7F9FA;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.link .ico{flex:0 0 36px;height:36px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--navy);display:flex;align-items:center;justify-content:center}
+.link .ico svg{width:20px;height:20px}
+.link .tx{flex:1}
+.link .tx strong{display:block;font-size:.93rem;color:var(--navy)}
+.link .tx span{display:block;font-size:.8rem;color:var(--muted)}
+.link .go{color:var(--muted)}.link .go svg{width:18px;height:18px}
+/* Redes e rodapé */
+.redes{display:flex;justify-content:center;gap:12px;padding:20px 0 6px}
+.redes a{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center}
+.redes a svg{width:20px;height:20px}
+.rodape{text-align:center;padding:10px 22px 30px;color:var(--muted);font-size:.76rem;line-height:1.55}
+.rodape strong{display:block;color:var(--navy);font-size:.86rem;margin-bottom:2px}
+.rodape a{text-decoration:underline}
+.rodape .aviso{font-style:italic;margin-top:10px;font-size:.72rem}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="topo">
+    <img class="logo" src="/img/logo-fw.webp" alt="Fragoso Williams Advocacia da Saúde" width="93" height="64">
+    <picture>
+      <source type="image/webp" srcset="/img/thays-retrato-480.webp">
+      <img class="foto" src="/img/thays-retrato-480.jpg" alt="Advogada Thays Fragoso Williams" width="118" height="118">
+    </picture>
+    <h1>Thays Fragoso Williams</h1>
+    <p class="cargo">Advogada especialista em ações contra planos de saúde</p>
+    <p class="sub">Atendimento on-line para beneficiários de qualquer estado.</p>
+    <div class="selos"><span>Atuação 100% em Direito da Saúde</span><span>OAB/PE {{ site.oab }}</span></div>
+  </header>
+
+  <main class="corpo">
+    <a class="btn btn-destaque" href="/plano-de-saude-falso-coletivo/{{ utm }}&amp;utm_campaign=reajuste">
+      <span class="ico">{{ ic("reajuste") }}</span>
+      <span class="tx"><strong>Analise o reajuste do seu plano</strong><span>A mensalidade subiu demais? Veja quando o aumento pode ser revisto.</span></span>
+      <span class="go">{{ ic("seta") }}</span>
+    </a>
+
+    <a class="btn btn-wa" href="https://wa.me/{{ site.phone }}?text={{ 'Olá! Vim pelo Instagram e gostaria de uma análise do meu plano de saúde.'|urlencode }}" target="_blank" rel="noopener" data-wa="bio" data-pos="bio">
+      <span class="ico">{{ m.wa_icon() }}</span>
+      <span class="tx"><strong>Fale pelo WhatsApp</strong><span>Converse direto com a advogada sobre o seu caso.</span></span>
+      <span class="go">{{ ic("seta") }}</span>
+    </a>
+
+    <section class="bloco" aria-labelledby="problemas">
+      <span class="rot">Problemas com o plano</span>
+      <h2 id="problemas">O plano falhou com você?</h2>
+      <p class="intro">Escolha a situação mais próxima da sua e entenda os seus direitos.</p>
+      <div class="grade">
+        <a class="item" href="/plano-de-saude-falso-coletivo/{{ utm }}"><span class="ico">{{ ic("reajuste") }}</span><strong>Reajuste alto no plano pelo CNPJ</strong></a>
+        <a class="item" href="/reajuste-plano-de-saude-59-anos/{{ utm }}"><span class="ico">{{ ic("idade") }}</span><strong>Aumento por mudança de idade</strong></a>
+        <a class="item" href="/plano-de-saude-negou-cirurgia/{{ utm }}"><span class="ico">{{ ic("cirurgia") }}</span><strong>Cirurgia negada</strong></a>
+        <a class="item" href="/plano-de-saude-negou-medicamento/{{ utm }}"><span class="ico">{{ ic("remedio") }}</span><strong>Medicamento de alto custo negado</strong></a>
+        <a class="item" href="/tratamento-autismo-tea-plano-de-saude/{{ utm }}"><span class="ico">{{ ic("tea") }}</span><strong>Terapias para autismo (TEA)</strong></a>
+        <a class="item" href="/home-care-plano-de-saude/{{ utm }}"><span class="ico">{{ ic("homecare") }}</span><strong>Home care negado</strong></a>
+        <a class="item" href="/plano-de-saude-cancelado/{{ utm }}"><span class="ico">{{ ic("cancelado") }}</span><strong>Plano cancelado ou suspenso</strong></a>
+        <a class="item" href="/inclusao-de-dependente-plano-de-saude/{{ utm }}"><span class="ico">{{ ic("dependente") }}</span><strong>Dependente recusado</strong></a>
+      </div>
+      <a class="btn-linha" href="/{{ utm }}#areas">Ver todas as áreas de atuação {{ ic("seta") }}</a>
+    </section>
+
+    <section class="bloco" aria-labelledby="conteudos">
+      <span class="rot">Entenda os seus direitos</span>
+      <h2 id="conteudos">Conteúdo gratuito</h2>
+      <p class="intro">Explicações claras, com base nas normas da ANS e nas decisões dos tribunais.</p>
+      <div class="lista">
+        <a class="link" href="/artigos/{{ utm }}"><span class="ico">{{ ic("artigo") }}</span><span class="tx"><strong>Artigos</strong><span>Contratação, reajustes, carências e coberturas</span></span><span class="go">{{ ic("seta") }}</span></a>
+        <a class="link" href="/noticias-do-judiciario/{{ utm }}"><span class="ico">{{ ic("noticia") }}</span><span class="tx"><strong>Notícias do Judiciário</strong><span>O que o STJ e os tribunais têm decidido</span></span><span class="go">{{ ic("seta") }}</span></a>
+        <a class="link" href="{{ site.youtube }}" target="_blank" rel="noopener"><span class="ico">{{ ic("youtube") }}</span><span class="tx"><strong>Vídeos no YouTube</strong><span>Inscreva-se e ative as notificações</span></span><span class="go">{{ ic("seta") }}</span></a>
+        <a class="link" href="/{{ utm }}"><span class="ico">{{ ic("site") }}</span><span class="tx"><strong>Site do escritório</strong><span>fragosowilliamsadvocacia.com.br</span></span><span class="go">{{ ic("seta") }}</span></a>
+      </div>
+    </section>
+
+    <nav class="redes" aria-label="Redes sociais">
+      <a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ m.ico("instagram") }}</a>
+      <a href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{{ m.ico("youtube") }}</a>
+      <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">{{ m.ico("linkedin") }}</a>
+      <a href="{{ site.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{{ m.ico("facebook") }}</a>
+    </nav>
+  </main>
+
+  <footer class="rodape">
+    <strong>Fragoso Williams · Advocacia da Saúde</strong>
+    {{ site.lawyer }} · OAB/PE {{ site.oab }}<br>
+    <a href="/politica-de-privacidade/">Política de privacidade</a>
+    <p class="aviso">Conteúdo informativo, nos termos do Provimento 205/2021 do Conselho Federal da OAB. Não constitui promessa de resultado.</p>
+  </footer>
+</div>
+</body>
+</html>
