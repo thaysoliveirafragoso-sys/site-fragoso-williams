@@ -2,9 +2,9 @@
 slug: reajuste-plano-de-saude-unimed
 categoria: "Reajuste e mensalidade"
 menu: "Reajuste do plano Unimed"
-title: "Reajuste Unimed alto? Saiba como conferir o aumento"
+title: "Reajuste Unimed alto? Veja quando dá para rever"
 description: "Seu plano Unimed teve um reajuste alto? Entenda por que cada Unimed tem regras próprias, como identificar o seu contrato e quando o aumento pode ser revisto."
-h1: "Reajuste do plano Unimed: como conferir o aumento da mensalidade"
+h1: "Sua Unimed aumentou mais do que deveria? Entenda por que e quando o reajuste pode ser revisto"
 lead: "Unimed não é uma única operadora. Cada cooperativa tem registro próprio na ANS, contratos próprios e reajustes próprios. Por isso, o primeiro passo é saber qual Unimed administra o seu plano e qual é o tipo de contrato."
 entenda: |
   O plano é Unimed, mas o aumento recebido é diferente do que um parente ou um vizinho, também da Unimed, recebeu. A explicação está, muitas vezes, no fato de cada Unimed ser uma operadora separada, com carteira, contratos e cálculos próprios.

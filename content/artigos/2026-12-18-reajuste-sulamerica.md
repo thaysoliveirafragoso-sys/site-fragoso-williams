@@ -2,9 +2,9 @@
 slug: reajuste-sulamerica-saude
 categoria: "Reajuste e mensalidade"
 menu: "Reajuste SulAmérica Saúde"
-title: "Reajuste SulAmérica Saúde: entenda e confira o aumento"
+title: "Reajuste SulAmérica alto? Descubra se tem base"
 description: "Recebeu um reajuste alto da SulAmérica Saúde? Saiba quais regras valem para cada tipo de contrato e como conferir se o aumento pode ser revisto."
-h1: "Reajuste da SulAmérica Saúde: como entender e conferir o aumento"
+h1: "A SulAmérica aumentou sua mensalidade? Descubra se o reajuste tem base ou se você está pagando a mais"
 lead: "Na SulAmérica, o reajuste pode vir de três fontes diferentes: o reajuste anual do contrato, a mudança de faixa etária e, nos coletivos, o cálculo feito sobre o grupo. Separar cada uma é o primeiro passo."
 entenda: |
   A carta da SulAmérica avisou o novo valor, mas não explicou de onde saiu o percentual. Em alguns contratos, o aumento chega todo ano acima da inflação; em outros, um salto aparece quando alguém da família muda de idade.

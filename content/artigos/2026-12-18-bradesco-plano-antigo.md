@@ -2,9 +2,9 @@
 slug: bradesco-saude-plano-antigo-reajuste-faixa-etaria
 categoria: "Reajuste e mensalidade"
 menu: "Bradesco Saúde antigo sem percentual por idade"
-title: "Bradesco Saúde antigo: aumento por idade sem percentual"
+title: "Bradesco Saúde antigo: aumento por idade sem base"
 description: "Plano Bradesco Saúde contratado antes de 1999 subiu por idade, mas o contrato não traz os percentuais? Saiba por que o aumento pode ser afastado."
-h1: "Plano Bradesco Saúde antigo: reajuste por faixa etária sem percentual definido"
+h1: "Bradesco Saúde antigo: se o contrato não diz quanto sobe por idade, o aumento pode ser afastado"
 lead: "Muitos contratos antigos do Bradesco Saúde preveem que a mensalidade muda com a idade, mas não informam quanto. Para o STJ, o aumento por idade só se sustenta com percentuais expressos."
 entenda: |
   O seu plano Bradesco Saúde é dos anos 1990, ou até anterior, e nunca foi adaptado. Em algumas idades, a mensalidade subiu de forma brusca, e a operadora afirma que o contrato autoriza. Ao ler o documento, porém, não aparece a tabela de faixas nem os percentuais de cada aumento.

@@ -2,9 +2,9 @@
 slug: reajuste-plano-de-saude-amil
 categoria: "Reajuste e mensalidade"
 menu: "Reajuste do plano Amil"
-title: "Reajuste do plano Amil alto? Como conferir o aumento"
+title: "Reajuste Amil alto? Veja se o aumento tem base legal"
 description: "A mensalidade do seu plano Amil subiu muito? Veja como identificar o tipo de contrato, quais regras valem para cada reajuste e quando o aumento pode ser revisto."
-h1: "Reajuste do plano de saúde Amil: como saber se o aumento está correto"
+h1: "A Amil aumentou sua mensalidade de novo? Veja se o reajuste respeitou as regras do seu contrato"
 lead: "O reajuste de um plano Amil segue regras diferentes conforme o tipo de contrato. Antes de qualquer conclusão, é preciso saber se o plano é individual, coletivo por adesão ou empresarial, e quantas vidas o contrato reúne."
 entenda: |
   O boleto do plano Amil chegou com um aumento bem acima do esperado. A carta de reajuste fala em "variação de custos" ou "sinistralidade", sem mostrar a conta. Em alguns casos, o aumento coincide com a mudança de idade de alguém da família, e os dois percentuais se somam no mesmo mês.

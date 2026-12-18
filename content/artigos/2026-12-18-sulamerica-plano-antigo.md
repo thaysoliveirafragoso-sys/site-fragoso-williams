@@ -2,9 +2,9 @@
 slug: sulamerica-plano-antigo-reajuste-faixa-etaria
 categoria: "Reajuste e mensalidade"
 menu: "SulAmérica antigo sem percentual por idade"
-title: "SulAmérica antigo: reajuste por idade sem percentual"
+title: "SulAmérica antigo: aumento por idade sem base"
 description: "Plano SulAmérica antigo com aumento por idade, mas sem percentuais no contrato? Veja o que exige o Tema 952 do STJ e como conferir a sua apólice."
-h1: "Plano SulAmérica antigo: aumento por idade sem percentual no contrato"
+h1: "Plano SulAmérica antigo: o aumento por idade que o seu contrato nunca explicou pode ser revisto"
 lead: "Em apólices antigas da SulAmérica, é comum encontrar a previsão de que o prêmio muda com a idade, sem a tabela de quanto ele sobe em cada faixa. Sem esses percentuais, o aumento por idade não cumpre o que o STJ exige."
 entenda: |
   A apólice da SulAmérica foi contratada há muitos anos, antes de 1999, e nunca foi adaptada à nova lei. A cada mudança de idade, o valor do seguro deu um salto. Quando você procura no contrato quanto deveria subir, encontra apenas uma menção genérica à faixa etária.

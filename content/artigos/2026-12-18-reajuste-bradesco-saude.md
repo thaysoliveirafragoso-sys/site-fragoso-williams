@@ -2,9 +2,9 @@
 slug: reajuste-bradesco-saude
 categoria: "Reajuste e mensalidade"
 menu: "Reajuste Bradesco Saúde"
-title: "Reajuste Bradesco Saúde: quando o aumento pode ser revisto"
+title: "Reajuste Bradesco Saúde alto? Saiba se é abusivo"
 description: "Reajuste alto no Bradesco Saúde? Entenda as regras para planos empresariais, por adesão e antigos, e os pontos que costumam tornar o aumento revisável."
-h1: "Reajuste do Bradesco Saúde: o que conferir quando a mensalidade dispara"
+h1: "Bradesco Saúde subiu de novo? Saiba quando o reajuste passa do limite e pode ser revisto"
 lead: "No Bradesco Saúde, a regra do reajuste depende de o contrato ser empresarial, por adesão ou um plano individual antigo. Cada um desses formatos tem pontos próprios de conferência."
 entenda: |
   A mensalidade do Bradesco Saúde subiu num ritmo que não acompanha a renda da família. A comunicação da operadora fala em reajuste técnico, variação de custos médicos ou sinistralidade do grupo. Em planos antigos, o aumento pode vir junto com a mudança de idade de um beneficiário.

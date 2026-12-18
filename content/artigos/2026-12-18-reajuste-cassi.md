@@ -2,9 +2,9 @@
 slug: reajuste-cassi
 categoria: "Reajuste e mensalidade"
 menu: "Reajuste da CASSI"
-title: "Reajuste da CASSI: como conferir o aumento do seu plano"
+title: "Reajuste da CASSI: você pode estar pagando a mais"
 description: "Reajuste alto na CASSI? Entenda por que as regras de autogestão são diferentes, o que o regulamento prevê e como conferir os reajustes da CASSI Família."
-h1: "Reajuste da CASSI: o que conferir quando a mensalidade sobe"
+h1: "Reajuste da CASSI: o índice que está no contrato pode não ser o que você está pagando"
 lead: "A CASSI é uma autogestão. O Código de Defesa do Consumidor não se aplica, mas o regulamento do plano obriga a CASSI a seguir os critérios de reajuste que ela mesma estabeleceu."
 entenda: |
   O desconto da CASSI aumentou de novo, e o comunicado fala em equilíbrio do plano ou em decisão dos órgãos da entidade. Para quem está há anos na CASSI Família, a mensalidade foi crescendo sem que ficasse claro qual índice foi usado em cada ano.
@@ -27,7 +27,7 @@ faq:
   - q: "Se o CDC não se aplica, ainda dá para questionar o reajuste?"
     a: "Sim. A discussão se apoia no regulamento do plano, na Lei dos Planos de Saúde e no Código Civil, que exige boa-fé e cumprimento do que foi pactuado."
   - q: "Qual é a diferença entre a CASSI Família I e a Família II?"
-    a: "São planos com regulamentos próprios. No Família I, além do reajuste anual, costuma haver discussão sobre o reajuste por idade sem percentuais definidos. No Família II, a discussão central é a aplicação do índice IPC-FIPE Saúde previsto para o reajuste anual."
+    a: "São planos com contratos próprios. No Família I, discutem-se o reajuste anual e o reajuste por idade sem percentual definido. No Família II, a discussão é apenas o reajuste anual, que deve seguir o IPC-FIPE Saúde previsto no contrato."
 fontes:
   - t: "Lei 9.656/1998 – Lei dos Planos de Saúde (Planalto)"
     u: "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm"
@@ -35,8 +35,10 @@ fontes:
     u: "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
   - t: "STJ – Reajuste por idade é válido desde que previsto em contrato e em percentual razoável (Tema 952)"
     u: "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-03-01_08-12_Reajuste-de-plano-de-saude-por-idade-e-valido-desde-que-previsto-em-contrato-e-em-percentual-razoavel.aspx"
-  - t: "Banco Central – Sistema Gerenciador de Séries Temporais (SGS)"
-    u: "https://www3.bcb.gov.br/sgspub/"
+  - t: "CASSI – Contrato do CASSI Família II (cláusula 25)"
+    u: "https://www.cassi.com.br/wp-content/uploads/2022/11/CASSI-FAMILIA-II.pdf"
+  - t: "JusBrasil – Decisões sobre reajuste da CASSI e o índice FIPE Saúde"
+    u: "https://www.jusbrasil.com.br/jurisprudencia/busca?q=reajuste+plano+de+sa%C3%BAde+cassi+fipe+sa%C3%BAde"
 ---
 A CASSI (Caixa de Assistência dos Funcionários do Banco do Brasil) não funciona como as operadoras de mercado. Ela é uma **autogestão**, e isso muda a forma de analisar os reajustes, mas não deixa o beneficiário sem proteção.
 
@@ -49,11 +51,13 @@ Entidades de autogestão ficam fora do alcance do Código de Defesa do Consumido
 - o dever de **boa-fé** e de cumprimento do pactuado, previsto no Código Civil;
 - as condições do **Tema 952 do STJ** sempre que houver aumento por idade.
 
-## Os dois reajustes que mais geram dúvida
+## O que se discute em cada plano
 
-**Reajuste anual.** Nos planos CASSI Família, o regulamento indica um índice de referência de preços de saúde, o **IPC-FIPE Saúde**. A conferência compara o percentual cobrado em cada ano com a variação desse índice no período.
+**CASSI Família II: só o reajuste anual.** O contrato divide o reajuste anual em duas parcelas: a **financeira**, pela variação do **IPC Saúde da FIPE**, e a **atuarial**, pela variação de custos do plano. O comunicado traz um único percentual, sem separar as duas. Diversas decisões têm limitado o reajuste ao índice quando a CASSI não demonstra, com dados, a variação de custos.
 
-**Reajuste por faixa etária.** Só é válido se o regulamento trouxer as faixas e os percentuais de cada uma, respeitar as normas aplicáveis e não usar percentuais desarrazoados.
+**CASSI Família I: reajuste anual e reajuste por idade.** Além do reajuste anual, que nas decisões tem sido conferido com base no índice FIPE Saúde, há contratos antigos que previam aumentos por faixa etária **sem informar o percentual**, o que não atende ao Tema 952 do STJ.
+
+Em ambos os casos, a régua é a mesma: um índice de preços de saúde medido pela FIPE e divulgado publicamente, o que torna possível conferir cada reajuste com números oficiais.
 
 ## Por que a diferença cresce com o tempo
 

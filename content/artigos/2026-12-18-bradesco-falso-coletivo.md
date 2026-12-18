@@ -2,9 +2,9 @@
 slug: bradesco-saude-empresarial-falso-coletivo
 categoria: "Reajuste e mensalidade"
 menu: "Bradesco Saúde empresarial usado pela família"
-title: "Bradesco Saúde empresarial usado só pela família"
+title: "Bradesco Saúde no CNPJ da família: reajuste alto"
 description: "Plano Bradesco Saúde no CNPJ, mas usado só pela família? Veja quando ele pode ser tratado como plano familiar e seguir o reajuste da ANS."
-h1: "Plano Bradesco Saúde empresarial usado só pela família: o falso coletivo"
+h1: "Plano Bradesco no CNPJ, mas só a família usa? Você pode estar pagando reajuste de empresa"
 lead: "Muitas famílias contrataram o Bradesco Saúde pelo CNPJ de uma pequena empresa ou de um MEI, porque era o caminho oferecido. Quando o contrato reúne poucas vidas de um mesmo núcleo familiar, ele pode receber o tratamento de plano familiar."
 entenda: |
   O plano Bradesco Saúde está no nome da sua empresa, mas quem usa é a família: o casal, os filhos, às vezes os pais. A cada aniversário do contrato, o reajuste vem bem acima do que um plano familiar teria, com a justificativa de sinistralidade ou de reajuste do agrupamento.

@@ -2,9 +2,9 @@
 slug: sulamerica-exclusao-de-dependente-maioridade
 categoria: "Dependentes e cancelamento"
 menu: "SulAmérica excluiu dependente"
-title: "SulAmérica excluiu dependente por idade ou renda? Entenda"
+title: "SulAmérica quer excluir seu dependente? Entenda"
 description: "A SulAmérica quer excluir filho ou dependente por maioridade ou falta de dependência financeira? Veja o que dizem o contrato, os tribunais e a ANS."
-h1: "SulAmérica excluiu dependente por maioridade ou dependência financeira: o que fazer"
+h1: "Recebeu carta da SulAmérica para excluir seu filho do plano? Veja o que pode ser feito antes do prazo"
 lead: "Muitos beneficiários de planos antigos da SulAmérica recebem cartas pedindo prova de dependência econômica dos filhos, sob pena de exclusão. Se a exclusão é possível depende do que o contrato prevê e de como a operadora agiu ao longo dos anos."
 entenda: |
   Chegou uma carta da SulAmérica pedindo comprovantes de que o filho, ou outro dependente, depende financeiramente do titular. Se a prova não for enviada, o dependente será excluído. Em muitos casos, esse dependente está no plano há décadas, já passou há muito tempo da idade indicada no contrato e sempre pagou normalmente.
