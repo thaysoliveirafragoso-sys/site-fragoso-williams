@@ -123,14 +123,20 @@ videos:
     url: "https://www.youtube.com/shorts/l4X-1d2vFVc"
     vertical: true
     titulo: "O que os planos de saúde não querem que você saiba – Parte 1"
-    descricao: "Primeira parte da série sobre direitos do beneficiário de plano de saúde que costumam passar despercebidos no dia a dia."
+    descricao: "Carências maiores do que a lei permite, cancelamentos sem aviso e negativas de exames e tratamentos com a justificativa de que não estão no Rol da ANS: práticas que pegam o beneficiário de surpresa."
+    data: "2026-06-02"
+    duracao: "PT2M19S"
   - id: "xWrgNydZp8I"
     url: "https://www.youtube.com/shorts/xWrgNydZp8I"
     vertical: true
     titulo: "O que os planos de saúde não querem que você saiba – Parte 2"
-    descricao: "Segunda parte da série, com mais pontos que o beneficiário deve conhecer na relação com a operadora."
+    descricao: "A mensalidade só aumenta e ninguém explica o porquê. O vídeo mostra que muitos desses reajustes podem ser questionados, sem que o beneficiário precise ter medo de perder o plano."
+    data: "2026-06-02"
+    duracao: "PT2M53S"
   - id: "tZUPAeCF_nU"
     url: "https://www.youtube.com/shorts/tZUPAeCF_nU"
     vertical: true
     titulo: "O que os planos de saúde não querem que você saiba – Parte 3"
-    descricao: "Terceira parte da série, que fecha os pontos de atenção e indica quando vale buscar uma análise do caso."
+    descricao: "O médico prescreve, mas o plano diz não: exame, medicamento, terapia ou cirurgia. O vídeo explica que muitas dessas negativas podem ser questionadas."
+    data: "2026-06-02"
+    duracao: "PT1M23S"

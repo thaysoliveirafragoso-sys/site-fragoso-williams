@@ -104,12 +104,14 @@ def main():
         "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Inscrição profissional",
                           "name": f"OAB/PE {site['oab']}"},
         "worksFor": {"@id": site["url"] + "/#escritorio"},
+        "sameAs": site.get("same_as", []),
     }
 
     # Áreas
     areas = []
     for p in sorted((ROOT / "content" / "areas").glob("*.md")):
         meta, body = read_md(p)
+        meta["_src"] = [p]
         st = meta.get("status", "publicado")
         if not (st == "publicado" or (PREVIEW and st == "revisao")):
             continue
@@ -148,6 +150,23 @@ def main():
                                 "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", f["a_html"])}}
                                for f in faqs]}
 
+    import subprocess
+    _gd = {}
+    def gitdate(paths):
+        """Data da última mudança registrada dos arquivos de origem (hoje, se houver mudança ainda não registrada)."""
+        best = None
+        for p in paths:
+            p = str(p)
+            if p not in _gd:
+                dirty = subprocess.run(["git", "status", "--porcelain", "--", p], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+                if dirty:
+                    _gd[p] = today.isoformat()
+                else:
+                    out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", p], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+                    _gd[p] = out or today.isoformat()
+            best = max(best or _gd[p], _gd[p])
+        return best
+
     def write(url, tpl, page, schemas, extra=None, index=True, keywords="", tipo=None):
         out = DIST / url.strip("/") / "index.html" if url != "/" else DIST / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -157,7 +176,7 @@ def main():
         out.write_text(env.get_template(tpl).render(**ctx), encoding="utf-8")
         if index and not page.get("noindex"):
             pages_out.append({"u": url, "t": page.get("h1") or page["title"], "d": page["description"],
-                              "k": keywords, "lastmod": page.get("lastmod", today.isoformat()), "tipo": tipo})
+                              "k": keywords, "lastmod": gitdate(page["_src"]) if page.get("_src") else None, "tipo": tipo})
 
     def prep_faq(items):
         return [dict(f, a_html=md(f["a"])) for f in (items or [])]
@@ -198,6 +217,7 @@ def main():
     artigos = []
     for p in sorted((ROOT / "content" / "artigos").glob("*.md")):
         meta, body = read_md(p)
+        meta["_src"] = [p]
         status = meta.get("status", "rascunho")
         if status == "publicado" or (PREVIEW and status == "revisao"):
             meta["url"] = f"/artigos/{meta['slug']}/"
@@ -217,6 +237,7 @@ def main():
     noticias = []
     for p in sorted((ROOT / "content" / "noticias").glob("*.md")):
         meta, body = read_md(p)
+        meta["_src"] = [p]
         status = meta.get("status", "rascunho")
         if status == "publicado" or (PREVIEW and status == "revisao"):
             meta["url"] = f"/noticias-do-judiciario/{meta['slug']}/"
@@ -249,8 +270,12 @@ def main():
     # Páginas institucionais
     for p in sorted((ROOT / "content" / "paginas").glob("*.md")):
         meta, body = read_md(p)
+        meta["_src"] = [p]
         url = "/" if meta["slug"] == "inicio" else f"/{meta['slug']}/"
         meta["url"] = url
+        if meta["slug"] == "inicio" or meta.get("template_extra") in ("decisoes", "artigos", "areas"):
+            # Páginas que listam conteúdo: mudam sempre que um artigo, notícia ou área muda
+            meta["_src"] = [meta["_src"][0]] + sorted((ROOT / "content").glob("*/*.md"))
         if meta["slug"] == "inicio":
             faq_home = prep_faq(data["faq_home"])
             page = dict(meta, kind="home")
@@ -271,13 +296,26 @@ def main():
             for g in data["faq_grupos"]:
                 groups.append({"name": g["nome"], "id": slugify(g["nome"]), "itens": prep_faq(g["itens"])})
             extra["faq_groups"] = groups
+            page["_src"] = page["_src"] + [ROOT / "content" / "dados.yaml"]
             schemas.append(faq_schema([f for g in groups for f in g["itens"]]))
         if meta["slug"] == "quem-somos":
             schemas = [org, person, crumb_schema(cr)]
         if meta.get("template_extra") == "videos":
+            page["_src"] = page["_src"] + [ROOT / "content" / "dados.yaml"]
             extra["videos"] = data.get("videos") or []
             for v in extra["videos"]:
                 v["area_page"] = by_slug.get(v.get("area"))
+            # Marcação de vídeo (VideoObject) para o Google reconhecer os vídeos da página
+            vids = [v for v in extra["videos"] if v.get("data")]
+            if vids:
+                schemas.append({"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1, "item": {
+                        "@type": "VideoObject", "name": v["titulo"], "description": v.get("descricao", v["titulo"]),
+                        "thumbnailUrl": [f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"],
+                        "uploadDate": v["data"] + "T12:00:00-03:00", "duration": v.get("duracao"),
+                        "contentUrl": f"https://www.youtube.com/watch?v={v['id']}",
+                        "embedUrl": f"https://www.youtube.com/embed/{v['id']}",
+                        "author": {"@id": person["@id"]}}} for i, v in enumerate(vids)]})
         if meta.get("template_extra") == "decisoes":
             # Notícias em páginas de 9, da mais recente para a mais antiga
             por = 9
@@ -346,6 +384,10 @@ def main():
              for p in pages_out if p.get("tipo") in rotulo]
     busca.sort(key=lambda x: x["c"] != "Área de atuação")
     (DIST / "busca.json").write_text(json.dumps(busca, ensure_ascii=False), encoding="utf-8")
+    _ult = max(p["lastmod"] for p in pages_out if p["lastmod"])
+    for p in pages_out:
+        if not p["lastmod"]:
+            p["lastmod"] = _ult
     urls = "".join(f"<url><loc>{site['url']}{p['u']}</loc><lastmod>{p['lastmod']}</lastmod></url>" for p in pages_out)
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>'
                                       f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
