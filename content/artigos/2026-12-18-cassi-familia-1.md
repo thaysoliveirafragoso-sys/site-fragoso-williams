@@ -2,9 +2,9 @@
 slug: cassi-familia-1-reajuste-faixa-etaria-fipe-saude
 categoria: "Reajuste e mensalidade"
 menu: "CASSI Família I: reajuste por idade e anual"
-title: "CASSI Família I: reajuste por idade e anual abusivos"
+title: "CASSI Família I: aumento por idade e reajuste acima do FIPE"
 description: "No CASSI Família I, o aumento por idade sem percentual no contrato e o reajuste anual acima do FIPE Saúde podem ser revistos. Veja o que decide o TJPE."
-h1: "CASSI Família I: o contrato não diz quanto sobe por idade e manda reajustar pelo FIPE Saúde. A sua mensalidade respeitou isso?"
+h1: "CASSI Família I: aumento por idade sem percentual no contrato e reajuste anual acima do FIPE Saúde"
 lead: "No CASSI Família I, contratado em regra nos anos 1990, a mensalidade pode ter subido por dois caminhos sem a base exigida: aumentos por faixa etária sem percentual definido no contrato e reajustes anuais acima do índice FIPE Saúde, que o próprio contrato prevê."
 entenda: |
   Você está no CASSI Família I desde o fim dos anos 1990. A mensalidade cresceu todo ano e, em certas idades, deu saltos. Ao procurar no contrato quanto deveria subir em cada faixa de idade, não encontra percentual nenhum. E nunca ninguém comparou o reajuste anual com o índice FIPE Saúde, escrito no mesmo contrato.

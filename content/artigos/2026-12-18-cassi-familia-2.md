@@ -4,7 +4,7 @@ categoria: "Reajuste e mensalidade"
 menu: "CASSI Família II: reajuste acima do FIPE Saúde"
 title: "CASSI Família II: reajuste acima do FIPE Saúde"
 description: "O contrato do CASSI Família II prevê reajuste anual pelo índice FIPE Saúde, mas a mensalidade costuma subir mais. Veja o que decide o TJPE e como conferir."
-h1: "CASSI Família II: o contrato manda reajustar pelo FIPE Saúde. A sua mensalidade seguiu esse índice?"
+h1: "CASSI Família II: reajuste anual acima do índice FIPE Saúde previsto no contrato"
 lead: "O contrato do CASSI Família II escolheu um índice público e objetivo para o reajuste anual: o FIPE Saúde. Quando a mensalidade sobe acima dele, ano após ano, o beneficiário passa a pagar um valor que o contrato não autoriza, quase sempre sem perceber."
 entenda: |
   Você está no CASSI Família II há muitos anos e paga a mensalidade em dia. Todo ano chega um novo valor, e ninguém compara o percentual aplicado com o índice escrito no contrato. A diferença parece pequena em cada reajuste, mas se acumula e, depois de uma década, pode representar centenas de reais a mais por mês.
