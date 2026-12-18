@@ -1,6 +1,6 @@
 ---
 slug: reembolso-plano-de-saude
-status: revisao
+status: publicado
 grupo: 1
 grupo_nome: "Negativas e coberturas"
 ordem: 8

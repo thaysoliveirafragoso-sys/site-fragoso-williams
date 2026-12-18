@@ -52,32 +52,28 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preload" as="image" type="image/webp" imagesrcset="/img/thays-bio-300.webp 300w, /img/thays-bio-540.webp 540w" imagesizes="(max-width:430px) 47vw, 190px" fetchpriority="high">
-<link rel="preload" href="/fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/playfair-italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Source Serif 4";src:url(/fonts/sourceserif4.woff2) format("woff2");font-weight:200 900;font-display:swap}
-@font-face{font-family:"Playfair Display";src:url(/fonts/playfair-italic.woff2) format("woff2");font-style:italic;font-weight:400 900;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(/fonts/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url({{ bio.serif }}) format("woff2");font-weight:700;font-display:block}
+@font-face{font-family:"Playfair Display";src:url({{ bio.italico }}) format("woff2");font-style:italic;font-weight:600;font-display:block}
+@font-face{font-family:"DM Sans";src:url({{ bio.dmsans }}) format("woff2");font-weight:400 700;font-display:block}
 :root{--navy:#03263B;--navy2:#0A3654;--gold:#D8C87A;--gold-ink:#7A6830;--wa:#22A447;--ink:#1B2731;--muted:#66727C;--line:#E6E2D6;--bg:#F6F3EC;--azul-claro:#EEF3F7}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased;font-size:15px}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .page{max-width:430px;margin:0 auto;min-height:100vh}
-.serif{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.01em}
+.serif{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:-.01em}
 
 
 /* Seção 1: texto à esquerda, foto à direita */
 .hero{position:relative;margin:14px 14px 0;min-height:300px;border-radius:20px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(135deg,#FBF8EF 0%,#F1E9D2 100%);border:1px solid #E6D9AF;box-shadow:0 10px 28px rgba(3,38,59,.10)}
-.hero .foto{position:absolute;top:0;right:0;bottom:0;width:47%;background:#C9D3D8 url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoMABQAPu1iqU2ppaOiMAgBMB2JZQAAVOnV49yPuojSt9wAAP7TPlm2AaueRZ4hYmFpMmqfytxwP/qXUzyAICDT/BiGrmonmCYuT21QGQJ10JLvaPBgvo50o+X/NVaeoySER7r11fEpt9Yog1eIAA==) center/cover no-repeat}
+.hero .foto{position:absolute;top:0;right:0;bottom:0;width:47%;background:#C9D3D8}
 .hero .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#F5EEDA 0%,rgba(245,238,218,0) 38%)}
-.hero .tx{position:relative;z-index:2;width:62%;padding:32px 0 32px 20px}
-.hero h1{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(1.3rem,6.4vw,1.62rem);line-height:1.08;color:var(--navy);letter-spacing:-.015em}
+.hero .tx{position:relative;z-index:2;width:64%;padding:32px 0 32px 20px}
+.hero h1{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(1.6rem,7.9vw,2rem);line-height:1.04;color:var(--navy);letter-spacing:-.015em}
 .hero h1 em{display:block;font-family:"Playfair Display","Source Serif 4",Georgia,serif;font-style:italic;font-weight:600;color:var(--gold-ink);margin-top:2px}
-.hero p{font-size:.84rem;line-height:1.4;color:#3D4A54;margin-top:12px;text-wrap:pretty}
+.hero p{font-size:.84rem;line-height:1.4;color:#3D4A54;margin-top:12px;text-wrap:pretty;max-width:88%}
 .cta{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--wa);color:#fff;border-radius:11px;padding:11px 15px;font-weight:700;font-size:.82rem;white-space:nowrap;animation:halo 1.8s ease-in-out infinite}
 .cta svg{width:17px;height:17px}
 @keyframes halo{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 0 0 0 rgba(37,211,102,0)}50%{box-shadow:0 0 0 2px rgba(37,211,102,.22),0 0 14px 2px rgba(37,211,102,.4)}}
@@ -133,10 +129,7 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
       <a class="cta" href="https://wa.me/{{ site.phone }}?text={{ 'Olá! Vim pelo Instagram e quero reduzir a mensalidade do meu plano de saúde.'|urlencode }}" target="_blank" rel="noopener">{{ m.wa_icon() }}Quero reduzir minha mensalidade</a>
     </div>
     <div class="foto">
-      <picture>
-        <source type="image/webp" srcset="/img/thays-bio-300.webp 300w, /img/thays-bio-540.webp 540w" sizes="(max-width:430px) 47vw, 190px">
-        <img src="/img/thays-bio-540.jpg" srcset="/img/thays-bio-300.jpg 300w, /img/thays-bio-540.jpg 540w" sizes="(max-width:430px) 47vw, 190px" alt="Advogada Thays Fragoso Williams" width="540" height="900" fetchpriority="high" decoding="async">
-      </picture>
+      <img src="{{ bio.foto }}" alt="Advogada Thays Fragoso Williams" width="540" height="900">
     </div>
   </section>
 

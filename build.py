@@ -323,7 +323,14 @@ def main():
               keywords="artigos plano de saude direitos beneficiario" if n == 1 else "")
 
     # Página de links da bio do Instagram (só celular, fora do Google e do mapa do site)
-    write("/bio/", "bio.html", {"title": "Bio", "description": "", "url": "/bio/", "noindex": True}, [], index=False)
+    # Tudo embutido no próprio HTML (fontes reduzidas e foto), para a página abrir de uma vez só
+    import base64
+    def _data(nome, mime):
+        return f"data:{mime};base64," + base64.b64encode((ROOT / "assets" / "bio" / nome).read_bytes()).decode()
+    bio_assets = {"dmsans": _data("dmsans.woff2", "font/woff2"), "serif": _data("sourceserif4.woff2", "font/woff2"),
+                  "italico": _data("playfair-italic.woff2", "font/woff2"), "foto": _data("foto.webp", "image/webp")}
+    write("/bio/", "bio.html", {"title": "Bio", "description": "", "url": "/bio/", "noindex": True}, [], index=False,
+          extra={"bio": bio_assets})
 
     # 404
     page = {"title": "Página não encontrada | Fragoso Williams", "h1": "Página não encontrada",

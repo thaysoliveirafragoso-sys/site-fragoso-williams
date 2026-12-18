@@ -1,6 +1,6 @@
 ---
 slug: advogada-plano-de-saude-recife-pernambuco
-status: revisao
+status: publicado
 grupo: 90
 grupo_nome: "Local"
 ordem: 0

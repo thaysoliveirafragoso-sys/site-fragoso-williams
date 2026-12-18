@@ -1,6 +1,6 @@
 ---
 slug: plano-de-saude-apos-demissao-ou-aposentadoria
-status: revisao
+status: publicado
 grupo: 2
 grupo_nome: "Dependentes e cancelamento"
 ordem: 5
