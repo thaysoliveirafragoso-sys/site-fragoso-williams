@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fragosowilliamsadvocacia.com.br/sitemap.xml
