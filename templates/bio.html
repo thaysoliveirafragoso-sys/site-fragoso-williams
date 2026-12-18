@@ -9,6 +9,9 @@
 {%- elif name == "homecare" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M12 11v6M9 14h6"/></svg>
 {%- elif name == "cancelado" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M9.5 13.5l5 3M14.5 13.5l-5 3"/></svg>
 {%- elif name == "dependente" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M18 8v6M15 11h6"/></svg>
+{%- elif name == "idade59" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg>
+{%- elif name == "exame" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 11h2l1.5-2.5 2 5 1.5-2.5h2"/></svg>
+{%- elif name == "manter" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M15.5 12.5l2 2 4-4"/></svg>
 {%- elif name == "seta" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 {%- elif name == "artigo" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg>
 {%- elif name == "noticia" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg>
@@ -16,14 +19,15 @@
 {%- endif -%}
 {%- endmacro -%}
 {%- set problemas = [
-  ("reajuste", "Reajuste alto no plano pelo CNPJ", "/plano-de-saude-falso-coletivo/"),
-  ("idade", "Aumento por mudança de idade", "/reajuste-plano-de-saude-59-anos/"),
+  ("reajuste", "Revisão de plano pelo CNPJ", "/plano-de-saude-falso-coletivo/"),
+  ("idade", "Aumento por mudança de idade em plano antigo", "/reajuste-faixa-etaria-plano-antigo/"),
+  ("idade59", "Reajuste aos 59 anos ou mais", "/reajuste-plano-de-saude-59-anos/"),
   ("cirurgia", "Cirurgia negada", "/plano-de-saude-negou-cirurgia/"),
-  ("remedio", "Medicamento de alto custo negado", "/plano-de-saude-negou-medicamento/"),
-  ("tea", "Terapias para autismo (TEA)", "/tratamento-autismo-tea-plano-de-saude/"),
-  ("homecare", "Home care negado", "/home-care-plano-de-saude/"),
-  ("cancelado", "Plano cancelado ou suspenso", "/plano-de-saude-cancelado/"),
-  ("dependente", "Dependente recusado no plano", "/inclusao-de-dependente-plano-de-saude/"),
+  ("remedio", "Medicamento negado", "/plano-de-saude-negou-medicamento/"),
+  ("exame", "Exame negado", "/plano-de-saude-negou-exame/"),
+  ("cancelado", "Plano de saúde cancelado ou suspenso", "/plano-de-saude-cancelado/"),
+  ("dependente", "Negativa à inclusão de dependente", "/inclusao-de-dependente-plano-de-saude/"),
+  ("manter", "Manutenção de dependente excluído", "/manutencao-de-dependente-plano-de-saude/"),
 ] -%}
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -48,6 +52,7 @@
 <link rel="preload" href="/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Source Serif 4";src:url(/fonts/sourceserif4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(/fonts/playfair-italic.woff2) format("woff2");font-style:italic;font-weight:400 900;font-display:swap}
 @font-face{font-family:"DM Sans";src:url(/fonts/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
 :root{--navy:#03263B;--navy2:#0A3654;--gold:#D8C87A;--gold-ink:#7A6830;--wa:#22A447;--ink:#1B2731;--muted:#66727C;--line:#E6E2D6;--bg:#F7F4EC}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -57,24 +62,25 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .page{max-width:430px;margin:0 auto;min-height:100vh}
 .serif{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.01em}
 
-/* Topo: identidade + dor principal */
-.topo{background:radial-gradient(120% 80% at 50% 0%,#0B3B5C 0%,var(--navy) 60%);color:#fff;padding:22px 20px 24px;border-radius:0 0 24px 24px}
-.perfil{display:flex;align-items:center;gap:12px}
-.perfil img.foto{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;box-shadow:0 0 0 2px var(--navy),0 0 0 3.5px var(--gold)}
-.perfil .nome{font-size:1.05rem;line-height:1.2}
-.perfil .cargo{font-size:.76rem;color:#C7D2DA;margin-top:2px}
-.perfil .logo{margin-left:auto;height:30px;width:auto;opacity:.95}
-.dor{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
-.dor .rot{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
-.dor h1{font-size:1.38rem;line-height:1.22;margin-top:6px}
-.dor p{font-size:.86rem;color:#C9D3DB;margin-top:8px}
-.cta{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;background:var(--gold);color:var(--navy);border-radius:12px;padding:12px 14px;font-weight:700;font-size:.9rem}
-.cta svg{width:18px;height:18px}
-.saiba{display:inline-flex;align-items:center;gap:4px;margin-top:10px;font-size:.8rem;color:#DCE4EA;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:1px}
-.saiba svg{width:14px;height:14px}
+/* Identificação */
+.id{text-align:center;padding:18px 20px 12px}
+.id .nome{font-size:1.02rem;color:var(--navy)}
+.id .cargo{font-size:.74rem;color:var(--muted);margin-top:1px}
+
+/* Seção 1: texto à esquerda, foto à direita */
+.hero{position:relative;margin:0 14px;min-height:236px;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#FBF8EF 0%,#F1E9D2 100%);border:1px solid #E6D9AF;box-shadow:0 10px 28px rgba(3,38,59,.10)}
+.hero .foto{position:absolute;top:0;right:0;bottom:0;width:47%}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:52% 14%;display:block}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#F5EEDA 0%,rgba(245,238,218,0) 38%)}
+.hero .tx{position:relative;z-index:2;width:62%;padding:24px 0 22px 20px}
+.hero h1{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(1.3rem,6.4vw,1.62rem);line-height:1.08;color:var(--navy);letter-spacing:-.015em}
+.hero h1 em{display:block;font-family:"Playfair Display","Source Serif 4",Georgia,serif;font-style:italic;font-weight:600;color:var(--gold-ink);margin-top:2px}
+.hero p{font-size:.84rem;line-height:1.4;color:#3D4A54;margin-top:10px;text-wrap:pretty}
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:var(--navy);color:#fff;border-radius:11px;padding:11px 15px;font-weight:600;font-size:.82rem;white-space:nowrap;box-shadow:0 6px 14px rgba(3,38,59,.22)}
+.cta svg{width:15px;height:15px}
 
 /* Seções */
-.secao{padding:22px 18px 0}
+.secao{padding:24px 18px 0}
 .secao h2{font-size:1.08rem;color:var(--navy)}
 .secao .intro{font-size:.82rem;color:var(--muted);margin-top:3px}
 .lista{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
@@ -108,27 +114,24 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 </head>
 <body>
 <div class="page">
-  <header class="topo">
-    <div class="perfil">
-      <picture>
-        <source type="image/webp" srcset="/img/thays-retrato-480.webp">
-        <img class="foto" src="/img/thays-retrato-480.jpg" alt="Advogada Thays Fragoso Williams" width="56" height="56">
-      </picture>
-      <div>
-        <p class="nome serif">Thays Fragoso Williams</p>
-        <p class="cargo">Advogada especialista em ações contra planos de saúde</p>
-      </div>
-      <a href="/{{ utm }}" aria-label="Site da Fragoso Williams"><img class="logo" src="/img/logo-fw.webp" alt="Fragoso Williams" width="44" height="30"></a>
-    </div>
-
-    <div class="dor">
-      <p class="rot">Reajuste de plano de saúde</p>
-      <h1 class="serif">A mensalidade do seu plano de saúde não para de subir?</h1>
-      <p>Reajustes acima do permitido podem ser revistos, com a devolução do que foi pago a mais nos últimos anos.</p>
-      <a class="cta" href="https://wa.me/{{ site.phone }}?text={{ 'Olá! Vim pelo Instagram e quero analisar o reajuste do meu plano de saúde.'|urlencode }}" target="_blank" rel="noopener">{{ m.wa_icon() }}Quero analisar o meu reajuste</a>
-      <a class="saiba" href="/plano-de-saude-falso-coletivo/{{ utm }}&amp;utm_campaign=reajuste">Entenda quando o reajuste é abusivo {{ ic("seta") }}</a>
-    </div>
+  <header class="id">
+    <p class="nome serif">Thays Fragoso Williams</p>
+    <p class="cargo">Advogada especialista em ações contra planos de saúde</p>
   </header>
+
+  <section class="hero" aria-labelledby="dor">
+    <div class="tx">
+      <h1 id="dor">Sua mensalidade <em>não para de subir?</em></h1>
+      <p>Reajuste acima do permitido pode ser revisto, com devolução do que foi pago a mais.</p>
+      <a class="cta" href="https://wa.me/{{ site.phone }}?text={{ 'Olá! Vim pelo Instagram e quero reduzir a mensalidade do meu plano de saúde.'|urlencode }}" target="_blank" rel="noopener">Quero reduzir minha mensalidade {{ ic("seta") }}</a>
+    </div>
+    <div class="foto">
+      <picture>
+        <source type="image/webp" srcset="/img/thays-retrato-480.webp 480w, /img/thays-retrato-900.webp 900w" sizes="200px">
+        <img src="/img/thays-retrato-480.jpg" alt="Advogada Thays Fragoso Williams" width="480" height="720">
+      </picture>
+    </div>
+  </section>
 
   <section class="secao" aria-labelledby="problemas">
     <h2 id="problemas" class="serif">Problemas com o plano de saúde</h2>
