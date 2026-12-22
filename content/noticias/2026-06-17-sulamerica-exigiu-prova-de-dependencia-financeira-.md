@@ -7,7 +7,7 @@ data_iso: '2026-06-17'
 titulo: SulAmérica exigiu prova de dependência financeira de filhos adultos, e o TJPE barrou a exclusão
 resumo: O TJPE manteve dois filhos adultos, de 32 e 29 anos, no seguro saúde individual da mãe, contratado em 1991, depois de a operadora exigir prova de dependência financeira.
 description: TJPE impede SulAmérica de excluir filhos adultos de plano antigo por falta de prova de dependência financeira. Contrato sem cláusula clara e anos de pagamento.
-img: noticia-tema-1047
+img: noticia-filhos-adultos
 area: manutencao-de-dependente-plano-de-saude
 wa_msg: Olá! Li no site a decisão do TJPE sobre exclusão de filhos adultos em plano antigo e gostaria de uma análise do meu caso.
 wa_tema: noticia-dependente-adulto-plano-antigo

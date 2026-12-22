@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp a data de entrada no plano, a idade dos benef
 palavras_chave: ["cassi familia 1 reajuste", "cassi familia i faixa etaria", "cassi familia i fipe saude", "cassi reajuste por idade", "cassi plano antigo reajuste", "cassi reajuste abusivo", "cassi familia i acao"]
 area: cassi-familia-1-reajuste
 relacionados: [cassi-familia-1-reajuste, cassi-familia-2-reajuste, reajuste-faixa-etaria-plano-antigo]
-imagem: "artigo-faixa-etaria-antigo"
+imagem: "artigo-cassi-1"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado

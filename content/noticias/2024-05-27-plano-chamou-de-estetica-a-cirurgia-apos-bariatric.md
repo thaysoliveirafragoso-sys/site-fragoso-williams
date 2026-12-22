@@ -9,7 +9,7 @@ data_iso: '2024-05-27'
 titulo: Plano chamou de estética a cirurgia após bariátrica e terá de cobrir
 resumo: O TJSP obrigou o plano a custear as cirurgias reparadoras de uma paciente que perdeu peso após a bariátrica e manteve indenização de R$ 10 mil pela negativa.
 description: TJSP obriga plano a cobrir cirurgia reparadora pós-bariátrica negada como estética e mantém dano moral de R$ 10 mil. Veja o Tema 1.069 do STJ.
-img: noticia-cirurgia
+img: noticia-pos-bariatrica
 area: plano-de-saude-negou-cirurgia
 url_fonte: https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=99334
 wa_msg: Olá! Li no site a decisão do TJSP sobre cirurgia reparadora após bariátrica e gostaria de uma análise do meu caso.

@@ -7,7 +7,7 @@ data_iso: '2026-07-17'
 titulo: SulAmérica tentou excluir dependente que estava no plano desde o nascimento, e o TJPE impediu
 resumo: O TJPE manteve no plano familiar um dependente incluído ao nascer, em 1995, depois de a operadora exigir prova de dependência econômica em 60 dias.
 description: TJPE impede SulAmérica de excluir dependente que estava no plano antigo desde 1995. Exigir prova de dependência depois de décadas viola a boa-fé.
-img: acao-contra-plano
+img: noticia-carta-dependente
 area: manutencao-de-dependente-plano-de-saude
 wa_msg: Olá! Li no site a decisão do TJPE sobre dependente excluído de plano antigo e gostaria de uma análise do meu caso.
 wa_tema: noticia-dependente-desde-nascimento

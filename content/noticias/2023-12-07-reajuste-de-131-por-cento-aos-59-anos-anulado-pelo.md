@@ -9,7 +9,7 @@ data_iso: '2023-12-07'
 titulo: Justiça anula reajuste de 131% aplicado aos 59 anos e manda devolver o excesso
 resumo: O TJSP considerou abusivos o aumento por idade e o reajuste anual cobrados de um casal, porque a operadora não comprovou a base dos percentuais.
 description: TJSP anula reajuste de 131,73% aos 59 anos e reajuste anual de 22%, aplica índices da ANS e manda devolver o excesso. Entenda a decisão.
-img: noticia-59-anos
+img: noticia-131-59-anos
 area: reajuste-plano-de-saude-59-anos
 url_fonte: https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=95750
 wa_msg: Olá! Li no site a decisão do TJSP sobre reajuste aos 59 anos e gostaria de uma análise do meu plano.

@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp a carta, o contrato (ou a cláusula de depend
 palavras_chave: ["sulamerica exclusao dependente", "sulamerica dependencia economica", "sulamerica excluir filho plano", "exclusao dependente maioridade plano de saude", "sulamerica carta dependencia economica", "dependente excluido plano de saude", "plano antigo dependente idade limite"]
 area: manutencao-de-dependente-plano-de-saude
 relacionados: [manutencao-de-dependente-plano-de-saude, plano-de-saude-cancelado, inclusao-de-dependente-plano-de-saude]
-imagem: "familia"
+imagem: "artigo-sulamerica-dependente"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado

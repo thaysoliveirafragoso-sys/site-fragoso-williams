@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp qual é a sua Unimed, o tipo de plano e os bo
 palavras_chave: ["reajuste unimed", "reajuste plano unimed", "unimed aumento mensalidade", "reajuste unimed 2026", "unimed reajuste abusivo", "unimed recife reajuste", "unimed caruaru reajuste", "unimed faixa etaria"]
 area: reajuste-plano-de-saude-59-anos
 relacionados: [reajuste-plano-de-saude-59-anos, plano-de-saude-falso-coletivo, reajuste-plano-coletivo-por-adesao]
-imagem: "notificacao"
+imagem: "artigo-reajuste-unimed"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado

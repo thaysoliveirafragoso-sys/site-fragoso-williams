@@ -9,7 +9,7 @@ data_iso: '2022-03-31'
 titulo: Plano não pode cobrar percentual do paciente no home care
 resumo: O STJ decidiu que a coparticipação em percentual é ilegal quando a internação domiciliar substitui a internação hospitalar.
 description: STJ decide que é ilegal cobrar coparticipação em percentual no home care que substitui a internação hospitalar. Entenda a decisão e as exceções.
-img: noticia-home-care
+img: noticia-coparticipacao
 area: home-care-plano-de-saude
 url_fonte: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/31032022-E-ilegal-a-cobranca-de-percentual-de-coparticipacao-em-home-care--decide-Terceira-Turma.aspx
 wa_msg: Olá! Li no site a decisão do STJ sobre coparticipação no home care e gostaria de uma análise do meu caso.

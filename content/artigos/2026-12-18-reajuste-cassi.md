@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp qual é o seu plano (Família I ou II), a dat
 palavras_chave: ["reajuste cassi", "cassi reajuste 2026", "cassi aumento mensalidade", "cassi familia reajuste", "cassi fipe saude", "cassi reajuste abusivo", "cassi autogestao"]
 area: cassi-familia-2-reajuste
 relacionados: [cassi-familia-2-reajuste, cassi-familia-1-reajuste, reajuste-plano-de-saude-59-anos]
-imagem: "cassi"
+imagem: "artigo-reajuste-cassi"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado

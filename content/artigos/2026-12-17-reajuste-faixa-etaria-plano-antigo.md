@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp o contrato (ou fotos da cláusula de reajuste
 palavras_chave: ["reajuste faixa etaria plano antigo", "plano antigo sem percentual faixa etaria", "reajuste por idade abusivo", "tema 952 stj", "plano de saude anterior a 1999", "plano nao adaptado reajuste idade", "clausula faixa etaria sem percentual", "aumento plano de saude por idade"]
 area: reajuste-faixa-etaria-plano-antigo
 relacionados: [reajuste-faixa-etaria-plano-antigo, reajuste-plano-de-saude-59-anos, cassi-familia-1-reajuste]
-imagem: "artigo-faixa-etaria-antigo"
+imagem: "artigo-faixa-etaria-aniversario"
 publicado: 2026-12-17
 atualizado: 2026-12-17
 status: publicado

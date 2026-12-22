@@ -7,7 +7,7 @@ data_iso: '2026-12-15'
 titulo: Mensalidade subiu 125% em plano pelo CNPJ que só cobria pai e filhas, e o TJPE reverteu a sentença
 resumo: O TJPE reformou uma sentença de primeiro grau e reconheceu como falso coletivo um plano da Amil contratado por empresa individual sem empregados, só para o pai e duas filhas.
 description: TJPE reverte sentença e reconhece falso coletivo em plano Amil pelo CNPJ que cobria só pai e filhas. Reajustes da ANS e devolução do excesso.
-img: falso-coletivo
+img: noticia-calculadora
 area: plano-de-saude-falso-coletivo
 wa_msg: Olá! Li no site a decisão do TJPE sobre plano pelo CNPJ que cobre só a família e gostaria de uma análise do meu plano.
 wa_tema: noticia-falso-coletivo-pai-filhas

@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp o tipo de plano, a carta de reajuste e os bol
 palavras_chave: ["reajuste amil", "reajuste plano amil", "amil aumento mensalidade", "reajuste amil 2026", "amil reajuste abusivo", "plano amil empresarial reajuste", "amil faixa etaria reajuste"]
 area: plano-de-saude-falso-coletivo
 relacionados: [plano-de-saude-falso-coletivo, reajuste-plano-coletivo-por-adesao, reajuste-plano-de-saude-59-anos]
-imagem: "reajuste"
+imagem: "artigo-reajuste-amil"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado

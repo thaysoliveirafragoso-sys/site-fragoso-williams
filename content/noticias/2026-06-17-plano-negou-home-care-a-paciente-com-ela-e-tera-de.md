@@ -9,7 +9,7 @@ data_iso: '2026-06-17'
 titulo: Plano negou home care a paciente com ELA e terá de custear enfermagem 24 horas
 resumo: 'O TJSP manteve a obrigação de o plano custear o tratamento domiciliar de uma paciente com ELA em estágio avançado, com enfermagem 24 horas e equipe multiprofissional.'
 description: TJSP obriga plano a custear home care com enfermagem 24 horas para paciente com ELA. Negar atendimento domiciliar com indicação médica é abusivo.
-img: noticia-home-care
+img: noticia-ela-home-care
 area: home-care-plano-de-saude
 url_fonte: https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=114540
 wa_msg: Olá! Li no site a decisão do TJSP sobre home care negado a paciente com ELA e gostaria de uma análise do meu caso.

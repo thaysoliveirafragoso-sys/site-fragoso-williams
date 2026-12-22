@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp quem são os beneficiários, desde quando o p
 palavras_chave: ["bradesco saude falso coletivo", "bradesco saude empresarial familia", "bradesco saude cnpj familia reajuste", "bradesco saude pme reajuste", "bradesco saude mei", "falso coletivo bradesco", "bradesco saude reajuste empresarial abusivo"]
 area: plano-de-saude-falso-coletivo
 relacionados: [plano-de-saude-falso-coletivo, reajuste-plano-coletivo-por-adesao, plano-de-saude-cancelado]
-imagem: "artigo-falso-coletivo"
+imagem: "artigo-bradesco-falso-coletivo"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado

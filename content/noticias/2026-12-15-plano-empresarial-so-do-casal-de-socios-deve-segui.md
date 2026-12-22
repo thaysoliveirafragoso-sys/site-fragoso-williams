@@ -7,7 +7,7 @@ data_iso: '2026-12-15'
 titulo: Casal de sócios pagava reajustes de plano empresarial, e o TJPE mandou aplicar o índice da ANS
 resumo: O TJPE manteve o reconhecimento de falso coletivo em plano empresarial da Amil que cobria só o casal de sócios, com reajustes pela ANS e devolução do excesso.
 description: "TJPE reconhece falso coletivo em plano Amil que cobria só o casal de sócios: reajuste anual pela ANS e devolução, sem mudar a modalidade do contrato."
-img: noticia-reajuste-ans
+img: noticia-casal-socios
 area: plano-de-saude-falso-coletivo
 wa_msg: Olá! Li no site a decisão do TJPE sobre plano empresarial que cobre só o casal de sócios e gostaria de uma análise do meu plano.
 wa_tema: noticia-falso-coletivo-casal-socios

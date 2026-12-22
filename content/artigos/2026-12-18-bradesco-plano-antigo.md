@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp o contrato ou as condições gerais, o ano de
 palavras_chave: ["bradesco saude plano antigo reajuste", "bradesco saude faixa etaria sem percentual", "bradesco saude contrato antigo idade", "bradesco saude nao adaptado", "reajuste por idade bradesco abusivo", "bradesco saude anterior a 1999", "tema 952 bradesco"]
 area: reajuste-faixa-etaria-plano-antigo
 relacionados: [reajuste-faixa-etaria-plano-antigo, reajuste-plano-de-saude-59-anos, inclusao-de-dependente-plano-de-saude]
-imagem: "faixa-etaria"
+imagem: "artigo-bradesco-antigo"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado

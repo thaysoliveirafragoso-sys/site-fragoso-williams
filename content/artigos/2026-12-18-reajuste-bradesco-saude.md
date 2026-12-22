@@ -17,7 +17,7 @@ cta_mid_text: "Envie pelo WhatsApp o tipo de contrato, o ano de contratação e 
 palavras_chave: ["reajuste bradesco saude", "bradesco saude aumento", "reajuste bradesco saude 2026", "bradesco saude reajuste abusivo", "bradesco saude empresarial reajuste", "bradesco saude sinistralidade", "bradesco saude plano antigo reajuste"]
 area: plano-de-saude-falso-coletivo
 relacionados: [plano-de-saude-falso-coletivo, reajuste-faixa-etaria-plano-antigo, reajuste-plano-de-saude-59-anos]
-imagem: "noticia-reajuste-ans"
+imagem: "artigo-reajuste-bradesco"
 publicado: 2026-12-18
 atualizado: 2026-12-18
 status: publicado
