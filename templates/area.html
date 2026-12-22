@@ -40,9 +40,9 @@
         <li><strong>Tribunal:</strong> {{ page.tribunal }}</li>
         {% if page.orgao %}<li><strong>Órgão julgador:</strong> {{ page.orgao }}</li>{% endif %}
         {% if page.processo %}<li><strong>Processo:</strong> {{ page.processo }}</li>{% endif %}
-        <li><strong>Notícia publicada em:</strong> {{ page.data }}</li>
+        <li><strong>{{ page.rotulo_data or "Notícia publicada em" }}:</strong> {{ page.data }}</li>
       </ul>
-      <a class="btn btn-line" href="{{ page.url_fonte }}" target="_blank" rel="noopener">Ler a notícia completa no site do {{ page.fonte }} ↗</a>
+      <a class="btn btn-line" href="{{ page.url_fonte }}" target="_blank" rel="noopener">{{ page.rotulo_link or ("Ler a notícia completa no site do " ~ page.fonte) }} ↗</a>
       <p class="conferir-n">A decisão vale para o caso julgado. Ela mostra como o tribunal tem interpretado o tema, mas o resultado de outro processo depende do contrato, dos documentos e das circunstâncias de cada beneficiário.</p>
     </section>
     {% endif %}
