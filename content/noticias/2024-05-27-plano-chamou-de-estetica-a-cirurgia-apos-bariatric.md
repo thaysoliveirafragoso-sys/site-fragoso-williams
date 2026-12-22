@@ -20,7 +20,7 @@ entenda: 'Depois da cirurgia bariátrica, uma paciente ficou com excesso de pele
 h1: Plano chamou de estética a cirurgia após bariátrica e terá de cobrir
 title: 'Cirurgia pós-bariátrica negada como estética: TJSP obriga plano'
 menu: Plano chamou de estética a cirurgia após bariátrica e terá de cobrir
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

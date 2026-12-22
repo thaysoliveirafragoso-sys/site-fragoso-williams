@@ -20,7 +20,7 @@ entenda: 'Uma criança com distrofia muscular de Duchenne recebeu do neuropediat
 h1: Plano recusou remédio para criança com Duchenne e terá de custear o tratamento
 title: 'Remédio para Duchenne negado: TJSP obriga o plano'
 menu: Plano recusou remédio para criança com Duchenne e terá de custear o tratamento
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu

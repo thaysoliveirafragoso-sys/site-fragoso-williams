@@ -20,7 +20,7 @@ entenda: 'Uma paciente com Esclerose Lateral Amiotrófica (ELA) em estágio avan
 h1: Plano negou home care a paciente com ELA e terá de custear enfermagem 24 horas
 title: 'Home care negado a paciente com ELA: TJSP obriga o plano'
 menu: Plano negou home care a paciente com ELA e terá de custear enfermagem 24 horas
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu
