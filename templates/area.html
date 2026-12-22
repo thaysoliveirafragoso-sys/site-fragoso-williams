@@ -14,7 +14,7 @@
     {{ m.share(site, page) }}
     {% elif page.kind == "noticia" %}
     {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}
-    <p class="meta"><span class="cat">{{ page.fonte }}</span> · {{ page.tribunal }} · Notícia de {{ page.data }}</p>
+    <p class="meta"><span class="cat">{{ page.fonte }}</span> · {{ page.tribunal }} · {{ "Julgado em" if page.rotulo_data else "Notícia de" }} {{ page.data }}</p>
     {{ m.share(site, page) }}
     {% else %}
     {% if page.lead %}<p>{{ page.lead }}</p>{% endif %}

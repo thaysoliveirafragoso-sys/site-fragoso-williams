@@ -22,7 +22,7 @@ tribunal: Tribunal de Justiça de Pernambuco
 url_fonte: https://consultajurisprudencia.app.tjpe.jus.br/
 rotulo_data: Julgado em
 rotulo_link: Consultar o acórdão no site do TJPE (busque pelo número do processo)
-status: revisao
+status: publicado
 ---
 
 ## O que aconteceu
